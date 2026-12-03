@@ -1,0 +1,208 @@
+.segmentation-page .seg-metric-card {
+    border-left: 3px solid var(--bs-primary);
+}
+
+.segmentation-page .seg-metric-card.seg-score-card {
+    border-left-color: var(--bs-success);
+}
+
+.segmentation-page .seg-metric-value {
+    font-size: 1.65rem;
+    font-weight: 650;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+.segmentation-page .seg-formula {
+    font-family: Georgia, serif;
+    font-size: 1.05rem;
+}
+
+.segmentation-page .seg-chart-container {
+    position: relative;
+    width: 100%;
+    height: 340px;
+    min-width: 0;
+}
+
+.segmentation-page .seg-table-wrap {
+    max-height: 32rem;
+    overflow: auto;
+}
+
+.segmentation-page .seg-snippet {
+    min-width: 16rem;
+    max-width: 38rem;
+    white-space: normal;
+}
+
+.segmentation-page .seg-reason-badge {
+    display: inline-block;
+    margin: 0 .2rem .2rem 0;
+    padding: .15rem .4rem;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 3px;
+    font-size: .75rem;
+}
+
+.segmentation-page .seg-recent-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: .75rem;
+}
+
+.segmentation-page .seg-run-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: .7rem;
+    padding: 1rem;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 4px;
+    background: var(--bs-body-bg);
+}
+
+.segmentation-page .seg-run-heading,
+.segmentation-page .seg-run-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+}
+
+.segmentation-page .seg-run-id,
+.segmentation-page .seg-run-date {
+    color: var(--bs-secondary-color);
+    font-size: .8rem;
+}
+
+.segmentation-page .seg-run-name {
+    margin: .15rem 0 0;
+    font-size: 1rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.segmentation-page .seg-run-stage {
+    margin-top: -.5rem;
+    font-size: .8rem;
+}
+
+.segmentation-page .seg-run-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .5rem;
+    margin: 0;
+}
+
+.segmentation-page .seg-run-metrics dt {
+    color: var(--bs-secondary-color);
+    font-size: .75rem;
+    font-weight: 400;
+}
+
+.segmentation-page .seg-run-metrics dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+}
+
+.segmentation-page .seg-run-actions {
+    justify-content: flex-start;
+    margin-top: auto;
+}
+
+.segmentation-page .seg-chunk-item {
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.segmentation-page .seg-chunk-summary {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .45rem .7rem;
+    padding: .8rem 1rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.segmentation-page .seg-chunk-summary::-webkit-details-marker {
+    display: none;
+}
+
+.segmentation-page .seg-chunk-item[open] {
+    background: var(--bs-tertiary-bg);
+}
+
+.segmentation-page .seg-chunk-id {
+    flex: 0 1 15rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.segmentation-page .seg-chunk-doc {
+    flex: 1 1 12rem;
+    min-width: 0;
+    overflow: hidden;
+    color: var(--bs-secondary-color);
+    font-size: .82rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.segmentation-page .seg-chunk-size {
+    color: var(--bs-secondary-color);
+    font-size: .8rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.segmentation-page .seg-chunk-signals {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: .15rem;
+}
+
+.segmentation-page .seg-chunk-chevron {
+    color: var(--bs-secondary-color);
+    transition: transform .15s ease;
+}
+
+.segmentation-page .seg-chunk-item[open] .seg-chunk-chevron {
+    transform: rotate(90deg);
+}
+
+.segmentation-page .seg-chunk-detail {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(13rem, 1fr);
+    gap: 1rem;
+    padding: 0 1rem 1rem;
+}
+
+.segmentation-page .seg-chunk-excerpt {
+    margin: .35rem 0 0;
+    padding-left: .75rem;
+    border-left: 3px solid var(--bs-info);
+    font-size: .9rem;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.segmentation-page .seg-chunk-judgement {
+    padding-left: .75rem;
+    border-left: 1px solid var(--bs-border-color);
+}
+
+@media (max-width: 576px) {
+    .segmentation-page .seg-chart-container {
+        height: 290px;
+    }
+
+    .segmentation-page .seg-chunk-detail {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .segmentation-page .seg-chunk-id {
+        flex-basis: calc(100% - 2rem);
+    }
+}

@@ -1,0 +1,145 @@
+:root {
+    --bg-page: #f8fafc;
+    --bg-white: #ffffff;
+    --border-subtle: #e2e8f0;
+    --text-primary: #0f172a;
+    --text-muted: #64748b;
+    --primary-blue: #2563eb;
+    --primary-light: #eff6ff;
+    --sidebar-w: 260px;
+    --topbar-h: 70px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body.dashboard-body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    overflow-x: hidden;
+}
+
+.app-container {
+    display: flex;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: var(--sidebar-w);
+    background: var(--bg-white);
+    border-right: 1px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar-brand {
+    height: var(--topbar-h);
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--primary-blue);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.sidebar-menu {
+    padding: 1.25rem 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    overflow-y: auto;
+}
+
+.sidebar-section-title {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin: 0.8rem 0.4rem 0.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+/* Link di Navigazione */
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 0.85rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #475569;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.15s ease;
+}
+
+.nav-item i {
+    font-size: 1.05rem;
+    color: #94a3b8;
+}
+
+.nav-item:hover {
+    background-color: #f1f5f9;
+    color: var(--primary-blue);
+}
+
+.nav-item:hover i {
+    color: var(--primary-blue);
+}
+
+.nav-item.active {
+    background-color: var(--primary-light);
+    color: var(--primary-blue);
+    font-weight: 700;
+}
+
+.nav-item.active i {
+    color: var(--primary-blue);
+}
+
+/* Card Strumenti Usati */
+.tool-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.65rem 0.8rem;
+    background: #f8fafc;
+    border: 1px solid #f1f5f9;
+    border-radius: 10px;
+    margin-bottom: 0.35rem;
+}
+
+.tool-box i {
+    font-size: 1.15rem;
+    margin-top: 0.1rem;
+    flex-shrink: 0;
+}
+
+.tool-meta {
+    display: flex;
+    flex-direction: column;
+}
+
+.tool-meta strong {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.2;
+}
+
+.tool-meta small {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    margin-top: 0.15rem;
+}

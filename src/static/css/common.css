@@ -1,0 +1,108 @@
+
+var {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-style: italic;
+    font-size: 1.05em;
+    padding: 0 1px;
+}
+
+/* 1. Posiziona il contenitore nell'angolo in basso a sinistra */
+#alerts, #segAlerts {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    z-index: 1055;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 430px;
+    width: calc(100vw - 48px);
+    pointer-events: none;
+}
+
+/* 2. Stile "Toast" moderno con layout flex per ospitare l'icona */
+#alerts .alert, #segAlerts .alert {
+    position: relative;
+    overflow: hidden; /* Taglia la barra di avanzamento ai bordi arrotondati */
+    pointer-events: auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 0;
+    padding: 14px 18px 17px 16px; /* Un po' più di spazio sotto per la barra */
+    border-radius: 12px;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.14), 0 4px 10px rgba(15, 23, 42, 0.06);
+    border: 1px solid rgba(245, 158, 11, 0.35);
+    border-left: 5px solid #f59e0b;
+    background-color: #fffbeb;
+    color: #78350f;
+
+    /* Durata totale: 6.5 secondi */
+    animation: toastSlideInOut 6.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* 3. Icona automatica di avviso (usa Bootstrap Icons già presente nella pagina) */
+#alerts .alert::before, #segAlerts .alert::before {
+    content: "\F33A"; /* Codice icona bi-exclamation-triangle-fill */
+    font-family: "bootstrap-icons";
+    font-size: 1.15rem;
+    color: #d97706;
+    line-height: 1.2;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+/* 4. Barra di avanzamento in fondo che si svuota col tempo */
+#alerts .alert::after, #segAlerts .alert::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 100%;
+    background-color: #f59e0b;
+    transform-origin: left;
+    /* Sincronizzata con la durata di permanenza (parte dopo l'entrata e finisce prima dell'uscita) */
+    animation: toastProgress 5.2s linear 0.5s forwards;
+}
+
+/* Pausa sia la scomparsa sia la barra di avanzamento al passaggio del mouse */
+#alerts .alert:hover,
+#alerts .alert:hover::after, #segAlerts .alert:hover,
+#segAlerts .alert:hover::after {
+    animation-play-state: paused;
+}
+
+/* 5. Animazione entrata/uscita del toast */
+@keyframes toastSlideInOut {
+    0% {
+        opacity: 0;
+        transform: translateX(-120%);
+    }
+    8% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    88% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    100% {
+        opacity: 0;
+        transform: translateX(-120%);
+        visibility: hidden;
+        pointer-events: none;
+    }
+}
+
+/* 6. Animazione svuotamento barra (scaleX da 1 a 0 = fluido a 60fps) */
+@keyframes toastProgress {
+    0% {
+        transform: scaleX(1);
+    }
+    100% {
+        transform: scaleX(0);
+    }
+}

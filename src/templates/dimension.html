@@ -1,0 +1,172 @@
+{% extends "layout.html" %}
+
+{% block style %}
+    <link rel="stylesheet" href="/static/css/dimension.css">
+{% endblock %}
+
+{% block title %}Le dimensioni{% endblock %}
+
+{% block contents %}
+    <section class="metric-header">
+        <h1 class="head-title"><i class="bi bi-award-fill"></i> Dimensioni di qualità per una Knowledge Base</h1>
+        <span class="head-subs">Nei sistemi Retrieval-Augmented Generation (RAG), l'accuratezza dell'output di un LLM dipende direttamente 
+            dalla qualità del materiale conservato.</span>
+        <span class="head-text">File obsoleti, frammentati, ridondanti o contraddittori degradano silenziosamente la risposta senza 
+            innescare arresti anomali del sistema o errori di runtime. Questo quadro scompone la qualità in dimensioni 
+            analitiche indipendenti, trasformando gli standard astratti in formule oggettive, ripetibili e verificabili.</span>
+        
+        <div class="badges-row">
+            <span class="badge badge-inline">A Product Perspective on TDQM, Wang R.Y. ('98)</span>
+            <span class="badge badge-inline">Beyond Accuracy: What Data Quality Means to Data Consumers, Wang & Strong ('96)</span>
+            <span class="badge badge-inline">ISO/IEC 25012:2008</span>
+            <span class="badge badge-inline">ISO/IEC 25024:2015</span>
+        </div>
+    </section>
+
+    <article class="row group-content">
+        <section class="group-description">
+            <h4 class="description-title">Integrità semantica e portata</h4>
+            <span class="description-subs">Valutazione della copertura tematica, della duplicazione dei contenuti e della coerenza fattuale.</span>
+            <p class="description-text">Queste metriche verificano che la Knowledge Base copra i domini richiesti senza punti ciechi, eviti blocchi 
+                duplicati rumorosi e mantenga fatti coerenti tra i documenti.</p>
+        </section>
+        
+        <article class="dimension-card">
+            <span class="dim-header">
+                <i class="bi bi-pie-chart-fill"></i><span class="dim-index">01</span><h3 class="dim-title">Copertura tematica</h3>
+            </span>
+            <section class="dim-body">
+                <span class="dim-field">
+                    <span class="label">Definizione concettuale</span>
+                    <p class="value">Ampiezza con cui la base copre gli argomenti rilevanti per le area aziendali.</p>
+                </span>
+                <div class="dim-field">
+                    <span class="label">Metrica</span>
+                    <p class="value">Distribuzione dei contenuti su una mappa tematica derivata dal clustering dello spazio semantico; 
+                        identificazione precisa delle aree scoperte (lacune tematiche).</p>
+                </div>
+            </section>
+            <div class="dim-footer"><span class="source-tag"><i class="bi bi-database me-1"></i> Sorgente: Embedding, tassonomia delle aree</span></div>
+        </article>
+        
+        <article class="dimension-card">
+            <span class="dim-header">
+                <i class="bi bi-files"></i><span class="dim-index">02</span><h3 class="dim-title">Ridondanza</h3>
+            </span>
+            <section class="dim-body">
+                <span class="dim-field">
+                    <span class="label">Definizione concettuale</span>
+                    <p class="value">Presenza di contenuti sovrapposti che moltiplicano le versioni concorrenti delle stesse informazioni e portano a sprecare contesto.</p>
+                </span>
+                <div class="dim-field">
+                    <span class="label">Metrica</span>
+                    <p class="value">Quota di unità informative con cosine similarity superiore a una soglia calibrata; calcolo della cardinalità e della dimensione dei gruppi duplicati.</p>
+                </div>
+            </section>
+            <div class="dim-footer"><span class="source-tag"><i class="bi bi-database me-1"></i> Sorgente: Indice vettoriale</span></div>
+        </article>
+
+        <article class="dimension-card">
+            <span class="dim-header">
+                <i class="bi bi-shuffle"></i><span class="dim-index">03</span><h3 class="dim-title">Coerenza informativa</h3>
+            </span>
+            <section class="dim-body">
+                <span class="dim-field">
+                    <span class="label">Definizione concettuale</span>
+                    <p class="value">Assenza di affermazioni contrastanti o logicamente incompatibili che facciano riferimento alla stessa entità o processo aziendale.</p>
+                </span>
+                <div class="dim-field">
+                    <span class="label">Metrica</span>
+                    <p class="value">Rilevamento automatico delle contraddizioni su coppie di unità con elevata similarità semantica mediante giudici basati sull'approccio LLM as a Judge.</p>
+                </div>
+            </section>
+            <div class="dim-footer"><span class="source-tag"><i class="bi bi-database me-1"></i> Sorgente: Indice vettoriale, LLM</span></div>
+        </article>
+    </article>
+
+    <article class="row group-lifecycle">
+        <section class="group-description">
+            <h4 class="description-title">Chunking</h4>
+            <span class="description-subs">Tracciamento della qualità della segmentazione strutturale.</span>
+            <p class="description-text">Queste metriche garantiscono che i documenti siano correttamente suddivisi in blocchi coerenti e autonomi per un recupero accurato.</p>
+        </section>
+
+        <article class="dimension-card">
+            <span class="dim-header">
+                <i class="bi bi-file-earmark-ruled"></i><span class="dim-index">04</span><h3 class="dim-title">Qualità della segmentazione</h3>
+            </span>
+            <section class="dim-body">
+                <span class="dim-field">
+                    <span class="label">Definizione concettuale</span>
+                    <p class="value">Adeguatezza delle unità informative (chunk) in termini di autocoerenza semantica, leggibilità e completezza rispetto al documento originale.</p>
+                </span>
+                <div class="dim-field">
+                    <span class="label">Metrica</span>
+                    <p class="value">Distribuzione della lunghezza dei pezzi; incidenza di troncamenti e frammenti orfani privati di contesto.</p>
+                </div>
+            </section>
+            <div class="dim-footer"><span class="source-tag"><i class="bi bi-database me-1"></i> Sorgente: Archivio documentale, esito dell'acquisizione, LLM</span></div>
+        </article>
+    </article>
+
+    <div class="maybe-area">
+        <article class="row group-usage">
+            <section class="group-description">
+                <h4 class="description-title">Lifecycle, Retrieval & Faithfulness</h4>
+                <span class="description-subs">Monitoraggio della freschezza dei contenuti, misurazione della reperibilità delle informazioni e dell'affidabilità delle risposte fattuali.</span>
+                <p class="description-text">Queste metriche permettono che i documenti rimangano aggiornati nel tempo, valutano la facilità con cui il sistema recupera i blocchi rilevanti per le query degli utenti e verificano che le risposte generate rimangano strettamente ancorate alle prove di origine.</p>
+            </section>
+
+            <article class="dimension-card">
+                <span class="dim-header">
+                    <i class="bi bi-clock-history"></i><span class="dim-index">05</span><h3 class="dim-title">Attualità</h3>
+                </span>
+                <section class="dim-body">
+                    <span class="dim-field">
+                        <span class="label">Definizione concettuale</span>
+                        <p class="value">L'attualità delle informazioni archiviate pesata sulla pertinenza e sull'impatto effettivo del contenuto sulle operazioni quotidiane.</p>
+                    </span>
+                    <div class="dim-field">
+                        <span class="label">Metrica</span>
+                        <p class="value">Età media del documento ponderata in base alla frequenza di recupero; quota percentuale di contenuto che supera la soglia critica di obsolescenza.</p>
+                    </div>
+                </section>
+                <div class="dim-footer"><span class="source-tag"><i class="bi bi-database me-1"></i> Sorgenti: Metadati del documenti, log di recupero</span></div>
+            </article>
+
+            <article class="dimension-card">
+                <span class="dim-header">
+                    <i class="bi bi-search-heart"></i><span class="dim-index">06</span><h3 class="dim-title">Recuperabilità</h3>
+                </span>
+                <section class="dim-body">
+                    <span class="dim-field">
+                        <span class="label">Definizione concettuale</span>
+                        <p class="value">Raggiungibilità effettiva del contenuto da parte del motore di ricerca semantico (assenza di "zone morte" all'interno del corpus).</p>
+                    </span>
+                    <div class="dim-field">
+                        <span class="label">Metrica</span>
+                        <p class="value">Frazione di unità informative che non sono mai apparse nei risultati del retriever; indice di concentrazione del recupero su un sottoinsieme ristretto della base.</p>
+                    </div>
+                </section>
+                <div class="dim-footer"><span class="source-tag"><i class="bi bi-database me-1"></i> Sorgente: Log di recupero</span></div>
+            </article>
+
+            <article class="dimension-card">
+                <span class="dim-header">
+                    <i class="bi bi-check2-all"></i><span class="dim-index">07</span><h3 class="dim-title">Fondatezza delle risposte</h3>
+                </span>
+                <section class="dim-body">
+                    <span class="dim-field">
+                        <span class="label">Definizione concettuale</span>
+                        <p class="value">Grado in cui le risposte fornite all'utente sono supportate dai passaggi della Knowledge Base recuperati e non basate sulla conoscenza parametrica del modello.</p>
+                    </span>
+                    <div class="dim-field">
+                        <span class="label">Metrica</span>
+                        <p class="value">Quota di affermazioni fattuali atomiche verificabili sui passaggi documentari citati, misurate in modo casuale sulle interazioni operative effettive.</p>
+                    </div>
+                </section>
+                <div class="dim-footer"><span class="source-tag"><i class="bi bi-database me-1"></i> Sorgente: Storico delle conversazioni, fatti citati, LLM</span></div>
+            </article>
+        </article>
+    </div>
+{% endblock %}

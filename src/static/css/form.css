@@ -1,0 +1,268 @@
+/* Contenitore principale della card (target tramite la presenza di #runForm o struttura) */
+.card.mb-4:has(#runForm), .card.mb-4:has(.alert-warning) {
+    background: #ffffff;
+    border: 1px solid var(--border-subtle, #e2e8f0);
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.03);
+    overflow: hidden;
+}
+
+/* Header della Card ("Parametri dell'analisi") */
+.card.mb-4:has(#runForm) .card-header, .card.mb-4:has(.alert-warning) .card-header {
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1rem 1.75rem;
+    font-size: 0.95rem;
+    color: #0f172a;
+}
+
+.card.mb-4:has(#runForm) .card-header strong, .card.mb-4:has(.alert-warning) .card-header strong {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 700;
+}
+
+.card.mb-4:has(#runForm) .card-header i, .card.mb-4:has(.alert-warning) .card-header i {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    background: #eff6ff;
+    color: #2563eb;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+/* Corpo del form */
+.card.mb-4:has(#runForm) .card-body, .card.mb-4:has(.alert-warning) .card-body {
+    padding: 1.75rem 2rem;
+}
+
+/* Separatori orizzontali tra le sezioni */
+#runForm hr {
+    margin: 1.65rem 0;
+    border-color: #e2e8f0;
+    opacity: 0.8;
+}
+
+#runForm h3.h6 {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #2563eb;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+#runForm h3.h6::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #2563eb;
+}
+
+/* Etichette dei campi */
+#runForm .form-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 0.35rem;
+}
+
+/* Campi Input, Select e Textarea */
+#runForm .form-control, #runForm .form-select {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    color: #0f172a;
+    padding: 0.5rem 0.85rem;
+    transition: all 0.15s ease;
+}
+
+#runForm .form-control:focus, #runForm .form-select:focus {
+    background-color: #ffffff;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+#runForm textarea.form-control {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.8rem;
+    line-height: 1.45;
+}
+
+/* Testi di aiuto sotto gli input */
+#runForm .form-text {
+    font-size: 0.75rem;
+    color: #64748b;
+    margin-top: 0.35rem;
+    line-height: 1.4;
+}
+
+#runForm .form-text code {
+    background: #f1f5f9;
+    color: #1d4ed8;
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.72rem;
+}
+
+/* Switch / Checkbox stilizzati */
+#runForm .form-check.form-switch {
+    padding-bottom: 0.35rem;
+}
+
+#runForm .form-check-input {
+    width: 2.35em;
+    height: 1.25em;
+    cursor: pointer;
+    border-color: #cbd5e1;
+}
+
+#runForm .form-check-input:checked {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+#runForm .form-check-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #1e293b;
+    cursor: pointer;
+    padding-left: 0.35rem;
+}
+
+/* Dettagli / Opzioni avanzate */
+#runForm details {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+}
+
+#runForm details summary {
+    font-weight: 600;
+    color: #475569 !important;
+    cursor: pointer;
+    user-select: none;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+#runForm details summary::-webkit-details-marker {
+    display: none;
+}
+
+#runForm details summary::before {
+    content: "\F282"; /* Icona chevron-down di Bootstrap Icons */
+    font-family: "bootstrap-icons";
+    font-size: 0.75rem;
+    transition: transform 0.2s ease;
+}
+
+#runForm details[open] summary::before {
+    transform: rotate(180deg);
+}
+
+#runForm details[open] summary {
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Pulsante di Invio ("Avvia analisi") */
+#runForm #submitBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: #2563eb;
+    border: none;
+    border-radius: 10px;
+    padding: 0.6rem 1.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    transition: all 0.2s ease;
+}
+
+#runForm #submitBtn:hover:not(:disabled) {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+}
+
+#runForm #submitBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Stato disabilitato del fieldset durante l'esecuzione */
+#formFields:disabled {
+    opacity: 0.65;
+    pointer-events: none;
+}
+
+#paramsAccordion .accordion-item {
+    background: #ffffff;
+    border: 1px solid var(--border-subtle, #e2e8f0);
+    border-radius: 16px !important;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.03);
+    overflow: hidden;
+}
+
+/* Pulsante Header dell'Accordion */
+#paramsAccordion .accordion-button {
+    background: #f8fafc;
+    color: #0f172a;
+    padding: 1rem 1.75rem;
+    font-size: 0.95rem;
+    box-shadow: none !important;
+    transition: background-color 0.15s ease;
+}
+
+#paramsAccordion .accordion-button:hover {
+    background: #f1f5f9;
+}
+
+/* Stato aperto */
+#paramsAccordion .accordion-button:not(.collapsed) {
+    background: #f8fafc;
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Testo e icona dentro al bottone */
+#paramsAccordion .accordion-button strong {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 700;
+}
+
+#paramsAccordion .accordion-button strong i {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    background: #eff6ff;
+    color: #2563eb;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+/* Corpo espanso */
+#paramsAccordion .accordion-body {
+    padding: 1.75rem 2rem;
+    background: #ffffff;
+}

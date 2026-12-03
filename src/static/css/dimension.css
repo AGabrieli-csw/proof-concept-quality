@@ -1,0 +1,336 @@
+/* 1. Header Principale (.metric-header) */
+.metric-header {
+    background: #ffffff;
+    border: 1px solid var(--border-subtle, #e2e8f0);
+    border-radius: 16px;
+    padding: 2rem 2.25rem;
+    margin-bottom: 2.25rem;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.03);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.metric-header .head-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    letter-spacing: -0.02em;
+}
+
+.metric-header .head-title i {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #eff6ff;
+    color: #2563eb;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.metric-header .head-subs {
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: #334155;
+    line-height: 1.5;
+    max-width: 85ch;
+}
+
+.metric-header .head-text {
+    font-size: 0.9rem;
+    color: #64748b;
+    line-height: 1.6;
+    max-width: 90ch;
+}
+
+.group-content, .group-lifecycle, .group-usage {
+    /* Reset del margin/flex di .row di Bootstrap per usare CSS Grid pulito */
+    --bs-gutter-x: 0;
+    margin: 0 0 2.75rem 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 1.35rem;
+    align-items: stretch;
+}
+
+/* Intestazione del singolo gruppo (occupa tutta la riga sopra le card) */
+.group-description {
+    grid-column: 1 / -1;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 0.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.group-description .description-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.group-description .description-title::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2563eb;
+}
+
+.group-description .description-subs {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.group-description .description-text {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin: 0.15rem 0 0 0;
+    max-width: 85ch;
+}
+
+/* 3. Card Singola Dimensione (.dimension-card) */
+.dimension-card {
+    background: #ffffff;
+    border: 1px solid var(--border-subtle, #e2e8f0);
+    border-radius: 14px;
+    padding: 1.4rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.dimension-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px -6px rgba(15, 23, 42, 0.08);
+    border-color: #cbd5e1;
+}
+
+/* Header Card */
+.dim-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding-bottom: 0.9rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.dim-header i {
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+/* Colori icone per gruppo */
+.group-content .dim-header i   { background: #eff6ff; color: #2563eb; }
+.group-lifecycle .dim-header i { background: #fffbeb; color: #d97706; }
+
+.dim-index {
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: #94a3b8;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 0.15rem 0.45rem;
+    border-radius: 6px;
+    letter-spacing: 0.04em;
+}
+
+.dim-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+    line-height: 1.25;
+}
+
+/* Body & Campi */
+.dim-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+}
+
+.dim-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.dim-field .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
+}
+
+.dim-field .value {
+    font-size: 0.86rem;
+    color: #334155;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Footer Card */
+.dim-footer {
+    margin-top: 1.25rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid #f8fafc;
+}
+
+.dim-footer .source-tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: #64748b;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 0.3rem 0.65rem;
+    border-radius: 6px;
+}
+
+.maybe-area {
+    position: relative;
+    background: rgba(248, 250, 252, 0.75);
+    border: 1.5px dashed #cbd5e1;
+    border-radius: 18px;
+    padding: 1.75rem 1.75rem 0.5rem 1.75rem;
+    margin-top: 1rem;
+}
+
+/* Etichetta visiva "Optional / Future Scope" in alto a destra */
+.maybe-area::before {
+    content: "Optional · Future Scope";
+    position: absolute;
+    top: -11px;
+    right: 24px;
+    background: #f1f5f9;
+    border: 1px dashed #94a3b8;
+    color: #64748b;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0.15rem 0.75rem;
+    border-radius: 9999px;
+}
+
+.maybe-area .group-usage {
+    margin-bottom: 1.25rem;
+}
+
+.maybe-area .group-description {
+    border-bottom-color: #e2e8f0;
+}
+
+.maybe-area .group-description .description-title {
+    color: #475569;
+}
+
+.maybe-area .group-description .description-title::before {
+    background: #94a3b8;
+}
+
+/* Card più chiare/attenuate dentro .maybe-area */
+.maybe-area .dimension-card {
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px dashed #cbd5e1;
+    box-shadow: none;
+    opacity: 0.88;
+    transition: opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.maybe-area .dimension-card:hover {
+    opacity: 1;
+    background: #ffffff;
+    border-style: solid;
+    border-color: #94a3b8;
+    transform: translateY(-2px);
+}
+
+.maybe-area .dim-header i {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.maybe-area .dim-title {
+    color: #334155;
+}
+
+.maybe-area .dim-field .value {
+    color: #64748b;
+}
+
+.maybe-area .dim-footer .source-tag {
+    background: transparent;
+    border-style: dashed;
+    color: #94a3b8;
+}
+/* Contenitore che affianca i due badge 50% e 50% */
+.badges-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Esattamente |---1---|---2---| */
+    gap: 12px; /* Spazio tra i due badge */
+    margin: 1rem 0;
+}
+
+/* Stile dei singoli badge */
+.badge.badge-inline {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+    /* Sovrascrive Bootstrap per permettere al testo lungo di andare a capo bene */
+    white-space: normal; 
+    line-height: 1.4;
+    
+    /* Estetica moderna */
+    padding: 10px 16px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #1e293b;
+    background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #4f46e5; /* Dettaglio colorato a sinistra tipo citazione accademica */
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+/* Effetto al passaggio del mouse */
+.badge.badge-inline:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.12);
+    border-color: #818cf8;
+}
+
+/* Su schermi piccoli (smartphone) li mette uno sotto l'altro per leggibilità */
+@media (max-width: 768px) {
+    .badges-row {
+        grid-template-columns: 1fr;
+    }
+}

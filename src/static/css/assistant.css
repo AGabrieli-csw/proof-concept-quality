@@ -1,0 +1,346 @@
+.chat-widget-container {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    pointer-events: none;
+}
+
+.chat-fab-btn {
+    width: 58px;
+    height: 58px;
+    pointer-events: auto;
+    border-radius: 50%;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 8px 24px -4px rgba(37, 99, 235, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.45rem;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.25s cubic-bezier(0.3, 1, 0.4, 1);
+}
+
+.chat-fab-btn:hover {
+    background: #1d4ed8;
+    transform: scale(1.06);
+    box-shadow: 0 12px 28px -4px rgba(37, 99, 235, 0.55);
+}
+
+.chat-fab-btn .chat-icon-close {
+    display: none;
+    font-size: 1.25rem;
+}
+
+.chat-widget-container.is-open .chat-fab-btn .chat-icon-open {
+    display: none;
+}
+
+.chat-widget-container.is-open .chat-fab-btn .chat-icon-close {
+    display: block;
+}
+
+.chat-badge-dot {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 13px;
+    height: 13px;
+    background-color: #22c55e;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+}
+
+.chat-widget-container.is-open .chat-badge-dot {
+    display: none;
+}
+
+/* 2. Finestra Chat Rettangolare */
+.chat-popup {
+    width: 360px;
+    height: 480px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vh - 110px);
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.18);
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 14px;
+    overflow: hidden;
+    
+    /* Animazione di comparsa */
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+/* Mostra finestra con toggle classe */
+.chat-widget-container.is-open .chat-popup {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+/* Header */
+.chat-header {
+    background: #ffffff;
+    padding: 0.9rem 1.15rem;
+    border-bottom: 1px solid #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.chat-header-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.chat-avatar {
+    width: 38px;
+    height: 38px;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.chat-title {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.chat-status {
+    font-size: 0.72rem;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.status-pulse {
+    width: 7px;
+    height: 7px;
+    background-color: #22c55e;
+    border-radius: 50%;
+}
+
+.btn-chat-close {
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 4px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+}
+
+.btn-chat-close:hover {
+    color: #0f172a;
+    background: #f1f5f9;
+}
+
+/* Corpo Messaggi */
+.chat-messages {
+    flex: 1;
+    padding: 1.15rem;
+    overflow-y: auto;
+    background: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.chat-bubble {
+    max-width: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.chat-bubble.assistant {
+    align-self: flex-start;
+}
+
+.chat-bubble.user {
+    align-self: flex-end;
+}
+
+.bubble-sender {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #94a3b8;
+    text-transform: uppercase;
+}
+
+.chat-bubble.user .bubble-sender {
+    text-align: right;
+    color: #2563eb;
+}
+
+.bubble-text {
+    padding: 0.65rem 0.9rem;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    border-radius: 12px;
+}
+
+.chat-bubble.assistant .bubble-text {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #1e293b;
+    border-top-left-radius: 2px;
+}
+
+.chat-bubble.user .bubble-text {
+    background: #2563eb;
+    color: #ffffff;
+    border-top-right-radius: 2px;
+}
+
+.bubble-time {
+    font-size: 0.65rem;
+    color: #94a3b8;
+}
+
+.chat-bubble.user .bubble-time {
+    text-align: right;
+}
+
+/* Input Area */
+.chat-input-area {
+    padding: 0.75rem 1rem;
+    background: #ffffff;
+    border-top: 1px solid #f1f5f9;
+}
+
+.chat-input-wrapper {
+    display: flex;
+    align-items: center;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 2px 4px 2px 10px;
+    transition: all 0.15s ease;
+}
+
+.chat-input-wrapper:focus-within {
+    background: #ffffff;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.chat-input-wrapper input {
+    border: none;
+    background: transparent;
+    box-shadow: none !important;
+    font-size: 0.85rem;
+    color: #0f172a;
+    padding-left: 0;
+}
+
+.chat-input-wrapper input::placeholder {
+    color: #94a3b8;
+}
+
+.btn-chat-submit {
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.btn-chat-submit:hover {
+    background: #1d4ed8;
+}
+
+.chat-bubble .bubble-text { 
+    white-space: pre-wrap; 
+    overflow-wrap: anywhere; 
+}
+
+.chat-bubble.error .bubble-text { 
+    opacity: .75; 
+    font-style: italic; 
+}
+
+.bubble-text.is-streaming::after { 
+    content: "▍"; 
+    animation: chat-cursor 1s steps(2) infinite; 
+}
+
+.typing-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 1em;
+}
+
+.typing-indicator span {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: .35;
+    animation: chat-typing .9s ease-in-out infinite;
+}
+
+.typing-indicator span:nth-child(2) {
+    animation-delay: .15s;
+}
+
+.typing-indicator span:nth-child(3) {
+    animation-delay: .3s;
+}
+
+@keyframes chat-typing {
+    30% {
+        opacity: 1;
+        transform: translateY(-4px);
+    }
+    60%, 100% {
+        opacity: .35;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .typing-indicator span {
+        animation: none;
+        opacity: .65;
+    }
+}
+
+@keyframes chat-cursor { 
+    50% { 
+        opacity: 0; 
+    } 
+}
+
+.btn-chat-submit:disabled { 
+    opacity: .5; 
+    cursor: not-allowed; 
+}

@@ -1,0 +1,86 @@
+{% extends "layout.html" %}
+
+{% block style %}
+    <link rel="stylesheet" href="/static/css/index.css">
+    <link rel="stylesheet" href="/static/css/persistence.css">
+{% endblock %}
+
+{% block title %}Esplora la piattaforma{% endblock %}
+
+{% block contents %}
+    <section class="intro-hero-card mb-4">
+        <div class="row align-items-center g-4">
+            <div class="col-12 col-lg-7">
+                <div class="intro-pill-badge mb-2"><i class="bi bi-shield-check"></i><span>Knowledge Quality Suite</span></div>
+                
+                <h1 class="intro-title">Monitora e analizza la tua <span>Knowledge Base</span></h1>                
+                <p class="intro-lead">Benvenuto nella dashboard di controllo di <strong>KB Framework</strong>. Qui puoi verificare 
+                    in tempo reale l'affidabilità semantica e strutturale dei tuoi documenti aziendali, 
+                    individuando buchi tematici, contenuti duplicati e contraddizioni prima dell'alimentazione del motore RAG.</p>
+
+                <div class="intro-highlights">
+                    <div class="highlight-item">
+                        <i class="bi bi-diagram-3-fill text-primary"></i><span>Analisi Spazio Latente</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="bi bi-shuffle text-warning"></i><span>Rilevamento Contraddizioni</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="bi bi-layers-half text-info"></i><span>Controllo Ridondanza</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="bi bi-file-earmark-check-fill text-success"></i><span>Qualità Segmentazione</span>
+                    </div>
+                </div>
+
+                <div class="intro-actions mt-4">
+                    <a href="/dimension" class="btn btn-hero-start"><i class="bi bi-play-circle-fill"></i> Esplora le Dimensioni</a>
+                    <a href="#kpi-section" class="btn btn-hero-outline"><i class="bi bi-speedometer2"></i> Andamento metriche</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-5 text-center">
+                <div class="intro-image-wrapper">
+                    <img src="/static/images/knowledge-base.jpg" alt="Panoramica Qualità Knowledge Base" class="intro-banner-img img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trend-section mb-4" id="kpi-section">
+        <div class="trend-card">        
+            <div class="trend-card-header">
+                <div>
+                    <div class="trend-eyebrow"><i class="bi bi-graph-up-arrow"></i><span>Monitoraggio Storico</span></div>
+                    <h3 class="trend-title">Andamento del CCR score</h3>
+                    <p class="trend-subtitle">Segnale sintetico per seguire nel tempo le analisi della Knowledge Base; i singoli indicatori restano consultabili nei risultati di ogni run.</p>
+                </div>
+                <div class="trend-header-badges"><span class="badge bg-light text-secondary border">Prodotto dei 3 indicatori</span></div>
+            </div>
+
+            <div class="trend-empty-state" id="trendEmptyState">
+                <div class="empty-icon-wrapper"><i class="bi bi-activity"></i></div>
+                <h4 class="empty-title">Indice non ancora disponibile</h4>
+                <p class="empty-text">L'indice compare quando un'esecuzione completata contiene tutti e tre i valori: copertura, ridondanza e coerenza.</p>
+                <a href="/contents" class="btn btn-empty-action"><i class="bi bi-play-fill"></i> Vai alle analisi</a>
+            </div>
+
+            <div class="trend-chart-wrapper" id="trendChartWrapper" hidden>
+                <div class="trend-chart-controls">
+                    <label for="trendKbSelect">Knowledge Base</label>
+                    <select class="form-select form-select-sm" id="trendKbSelect" aria-label="Seleziona la Knowledge Base"></select>
+                    <strong id="trendCurrentValue" aria-live="polite"></strong>
+                </div>
+                <div class="chart-canvas-container"><canvas id="trendChart"></canvas></div>
+                <div class="trend-chart-footer">
+                    <small class="text-muted"><i class="bi bi-info-circle me-1"></i> Prodotto di Copertura, 1 - Ridondanza e Coerenza, usata come "semaforo". Sono incluse solo le esecuzioni con tutti e tre i valori disponibili.</small>
+                    <small class="text-muted d-block mt-1" id="trendExcludedRuns"></small>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
+
+{% block script %}
+    <script src="/static/javascript/index.js"></script>
+{% endblock %}

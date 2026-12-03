@@ -1,0 +1,895 @@
+pc1,pc2,pc3,doc_id,mode,chunk_id
+0.14014478,0.044746336,-0.20546813,Airbus A350.pdf,fixed,Airbus A350.pdf::0000
+0.08931439,-0.17732143,-0.2890309,Airbus A350.pdf,fixed,Airbus A350.pdf::0001
+0.09599524,-0.15888366,-0.30735064,Airbus A350.pdf,fixed,Airbus A350.pdf::0002
+0.009058657,-0.19936787,-0.3150257,Airbus A350.pdf,fixed,Airbus A350.pdf::0003
+0.21884958,-0.048572384,-0.32506216,Airbus A350.pdf,fixed,Airbus A350.pdf::0004
+0.16673514,0.05838166,-0.12233195,Airbus A350.pdf,fixed,Airbus A350.pdf::0005
+-0.2648307,-0.094828986,-0.1943181,Airbus A380.pdf,fixed,Airbus A380.pdf::0000
+-0.14235106,-0.12448247,-0.23427048,Airbus A380.pdf,fixed,Airbus A380.pdf::0001
+0.09491512,-0.22098781,-0.25599244,Airbus A380.pdf,fixed,Airbus A380.pdf::0002
+-0.037830498,-0.31455603,-0.3085658,Airbus A380.pdf,fixed,Airbus A380.pdf::0003
+-0.10791719,-0.20104058,-0.29363847,Airbus A380.pdf,fixed,Airbus A380.pdf::0004
+-0.12165365,-0.33153906,-0.23844655,Airbus A380.pdf,fixed,Airbus A380.pdf::0005
+0.25051767,0.120463654,-0.09423833,Armed Forces Discount Program.pdf,fixed,Armed Forces Discount Program.pdf::0000
+0.06359916,-0.02059353,0.013095803,Armed Forces Discount Program.pdf,fixed,Armed Forces Discount Program.pdf::0001
+0.13558576,-0.045131195,0.0962804,Armed Forces Discount Program.pdf,fixed,Armed Forces Discount Program.pdf::0002
+0.016721915,-0.087798454,-0.081382245,Armed Forces Discount Program.pdf,fixed,Armed Forces Discount Program.pdf::0003
+0.28384578,0.009069501,-0.078222595,Armed Forces Discount Program.pdf,fixed,Armed Forces Discount Program.pdf::0004
+0.29885948,0.21841748,-0.13045363,Awards & Recognitions.pdf,fixed,Awards & Recognitions.pdf::0000
+-0.2612978,0.114109986,-0.1540863,Awards & Recognitions.pdf,fixed,Awards & Recognitions.pdf::0001
+-0.15440395,0.08373319,-0.17573114,Awards & Recognitions.pdf,fixed,Awards & Recognitions.pdf::0002
+0.24645251,0.09759109,-0.09881353,Awards & Recognitions.pdf,fixed,Awards & Recognitions.pdf::0003
+0.25603604,-0.14699817,0.120257884,Baggage Allowance.pdf,fixed,Baggage Allowance.pdf::0000
+-0.043744255,-0.2075226,0.20283487,Baggage Allowance.pdf,fixed,Baggage Allowance.pdf::0001
+0.31216136,-0.15878226,0.26257932,Baggage Allowance.pdf,fixed,Baggage Allowance.pdf::0002
+-0.018966217,-0.23713593,0.4200951,Baggage Allowance.pdf,fixed,Baggage Allowance.pdf::0003
+0.2971082,-0.11637181,0.34593734,Baggage Allowance.pdf,fixed,Baggage Allowance.pdf::0004
+0.25971487,0.103733465,0.102525875,Boarding Process.pdf,fixed,Boarding Process.pdf::0000
+0.03979492,-0.024915269,0.171068,Boarding Process.pdf,fixed,Boarding Process.pdf::0001
+0.2742443,0.12072263,0.084701985,Boarding Process.pdf,fixed,Boarding Process.pdf::0002
+0.0014865197,-0.049458805,-0.045964446,Boarding Process.pdf,fixed,Boarding Process.pdf::0003
+0.2231742,-0.13538368,0.03472587,Boarding Process.pdf,fixed,Boarding Process.pdf::0004
+0.3039205,0.08583623,0.08452275,Boarding Process.pdf,fixed,Boarding Process.pdf::0005
+0.2396155,0.18560104,-0.02147046,Boarding Process.pdf,fixed,Boarding Process.pdf::0006
+0.10066831,-0.008637313,-0.185624,Boeing 787 Dreamliner.pdf,fixed,Boeing 787 Dreamliner.pdf::0000
+0.31875935,-0.034520682,-0.17319013,Boeing 787 Dreamliner.pdf,fixed,Boeing 787 Dreamliner.pdf::0001
+0.22082637,-0.16887964,-0.24647935,Boeing 787 Dreamliner.pdf,fixed,Boeing 787 Dreamliner.pdf::0002
+0.03283386,-0.20854776,-0.2834822,Boeing 787 Dreamliner.pdf,fixed,Boeing 787 Dreamliner.pdf::0003
+0.21239914,-0.19199567,-0.23778348,Boeing 787 Dreamliner.pdf,fixed,Boeing 787 Dreamliner.pdf::0004
+0.37929943,0.2262094,0.10817949,Cancel Your Booking.pdf,fixed,Cancel Your Booking.pdf::0000
+0.31703874,0.18465161,0.15132001,Cancel Your Booking.pdf,fixed,Cancel Your Booking.pdf::0001
+-0.11124344,-0.007131624,0.16743462,Cancel Your Booking.pdf,fixed,Cancel Your Booking.pdf::0002
+0.04635366,0.100410715,0.1248659,Cancel Your Booking.pdf,fixed,Cancel Your Booking.pdf::0003
+0.39258754,0.1649855,0.07222933,Cancel Your Booking.pdf,fixed,Cancel Your Booking.pdf::0004
+0.16275261,0.18654169,-0.24928541,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0000
+0.24451225,0.0037234246,-0.3065381,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0001
+-0.24638751,-0.15384713,-0.35498068,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0002
+-0.3908741,0.08146467,-0.20603281,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0003
+0.21743113,0.11880579,-0.26996768,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0004
+0.26137972,0.12648812,-0.25209364,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0005
+-0.012992625,0.13234611,-0.2801368,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0006
+-0.35576922,-0.22701934,-0.3591114,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0007
+-0.35745093,-0.049402136,-0.22095636,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0008
+-0.46042684,-0.14609651,-0.2742,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0009
+-0.4451903,-0.16333656,-0.29645997,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0010
+-0.36825272,-0.020121912,-0.25561273,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0011
+-0.34319323,-0.18412656,-0.31206885,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0012
+-0.43286628,0.026839182,-0.29578942,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0013
+-0.4393898,-0.06302884,-0.3099129,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0014
+-0.38423586,-0.030436913,-0.3213872,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0015
+-0.30491623,0.023940796,-0.24752039,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0016
+-0.4337296,-0.15368368,-0.42210746,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0017
+-0.3919601,-0.07010798,-0.30191728,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0018
+0.018389361,0.04837403,-0.19552496,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0019
+-0.3908227,0.022186583,-0.2225919,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0020
+-0.40523893,-0.18862417,-0.16580668,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0021
+-0.42198664,-0.10955766,-0.15562777,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0022
+-0.3401238,-0.34180382,-0.2986028,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0023
+-0.39242023,-0.13617063,-0.18308713,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0024
+0.095318794,-0.15220116,-0.29285783,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0025
+-0.3560843,-0.04718419,-0.2799509,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0026
+-0.4100251,-0.07865237,-0.14213604,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0027
+0.15590826,-0.18001492,-0.2689583,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0028
+-0.08604786,-0.29003325,-0.20071702,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0029
+0.021288188,0.008459025,-0.25946808,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0030
+-0.42848787,-0.1865872,-0.16557084,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0031
+-0.35974103,-0.20123321,-0.0814221,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0032
+-0.42083398,-0.28185305,-0.241012,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0033
+-0.29021984,-0.22321448,-0.08139656,Careers at CloudWay 24.pdf,fixed,Careers at CloudWay 24.pdf::0034
+0.3453114,0.018752819,-0.115154244,Change Your Seat.pdf,fixed,Change Your Seat.pdf::0000
+-0.025807207,0.05594025,-0.052399054,Change Your Seat.pdf,fixed,Change Your Seat.pdf::0001
+0.30292663,-0.018193077,-0.15522592,Change Your Seat.pdf,fixed,Change Your Seat.pdf::0002
+0.31281894,0.054999113,-0.10549532,Change Your Seat.pdf,fixed,Change Your Seat.pdf::0003
+0.39390093,0.17519026,-0.05210017,Change Your Seat.pdf,fixed,Change Your Seat.pdf::0004
+0.07497091,0.17429845,0.1556913,Check Your Visa and Passport Requirements.pdf,fixed,Check Your Visa and Passport Requirements.pdf::0000
+-0.39110938,-0.030944588,0.24370396,Check Your Visa and Passport Requirements.pdf,fixed,Check Your Visa and Passport Requirements.pdf::0001
+-0.40808207,0.055100944,0.1416538,Check Your Visa and Passport Requirements.pdf,fixed,Check Your Visa and Passport Requirements.pdf::0002
+-0.36031106,-0.044812582,0.09235781,Check Your Visa and Passport Requirements.pdf,fixed,Check Your Visa and Passport Requirements.pdf::0003
+-0.43201166,0.11056096,0.12508963,Check Your Visa and Passport Requirements.pdf,fixed,Check Your Visa and Passport Requirements.pdf::0004
+-0.3053032,0.09310918,0.14258489,Check Your Visa and Passport Requirements.pdf,fixed,Check Your Visa and Passport Requirements.pdf::0005
+0.06762543,0.032170713,0.27856433,Check Your Visa and Passport Requirements.pdf,fixed,Check Your Visa and Passport Requirements.pdf::0006
+0.39969635,-0.010396447,0.006449189,CloudWay 24 – Passenger Rights.pdf,fixed,CloudWay 24 – Passenger Rights.pdf::0000
+-0.059420183,-0.06369972,0.15196262,CloudWay 24 – Passenger Rights.pdf,fixed,CloudWay 24 – Passenger Rights.pdf::0001
+0.18532068,-0.070928045,0.10903798,CloudWay 24 – Passenger Rights.pdf,fixed,CloudWay 24 – Passenger Rights.pdf::0002
+-0.04287757,-0.11518803,0.2112646,CloudWay 24 – Passenger Rights.pdf,fixed,CloudWay 24 – Passenger Rights.pdf::0003
+-0.10292574,-0.35717565,0.26009095,CloudWay 24 – Passenger Rights.pdf,fixed,CloudWay 24 – Passenger Rights.pdf::0004
+0.36498645,-0.096915305,0.046945017,CloudWay 24 – Passenger Rights.pdf,fixed,CloudWay 24 – Passenger Rights.pdf::0005
+0.4522241,0.02997226,0.12275668,CloudWay 24 – Passenger Rights.pdf,fixed,CloudWay 24 – Passenger Rights.pdf::0006
+0.3648337,0.09592382,-0.1554519,Co-brand Credit Cards.pdf,fixed,Co-brand Credit Cards.pdf::0000
+0.37162307,0.057517845,-0.13850616,Co-brand Credit Cards.pdf,fixed,Co-brand Credit Cards.pdf::0001
+0.42675856,0.09122086,-0.08849416,Co-brand Credit Cards.pdf,fixed,Co-brand Credit Cards.pdf::0002
+0.4070973,0.097167425,-0.050787546,Co-brand Credit Cards.pdf,fixed,Co-brand Credit Cards.pdf::0003
+0.12996736,-0.19892234,0.4491736,Damaged Baggage Policy.pdf,fixed,Damaged Baggage Policy.pdf::0000
+0.06262602,-0.23589633,0.37206164,Damaged Baggage Policy.pdf,fixed,Damaged Baggage Policy.pdf::0001
+0.23988467,-0.07192973,0.3663167,Damaged Baggage Policy.pdf,fixed,Damaged Baggage Policy.pdf::0002
+0.20602,-0.21121429,0.3819278,Damaged Baggage Policy.pdf,fixed,Damaged Baggage Policy.pdf::0003
+0.09650791,-0.19453023,0.42750594,Damaged Baggage Policy.pdf,fixed,Damaged Baggage Policy.pdf::0004
+0.18067382,-0.116866276,0.21997264,Damaged Baggage Policy.pdf,fixed,Damaged Baggage Policy.pdf::0005
+0.10553123,-0.31048444,0.37190336,Dangerous Goods Policy.pdf,fixed,Dangerous Goods Policy.pdf::0000
+-0.22738102,-0.37679103,0.5120636,Dangerous Goods Policy.pdf,fixed,Dangerous Goods Policy.pdf::0001
+-0.2995024,-0.38135612,0.424846,Dangerous Goods Policy.pdf,fixed,Dangerous Goods Policy.pdf::0002
+-0.21930808,-0.26545405,0.37009522,Dangerous Goods Policy.pdf,fixed,Dangerous Goods Policy.pdf::0003
+-0.3085777,-0.39183578,0.29387462,Dangerous Goods Policy.pdf,fixed,Dangerous Goods Policy.pdf::0004
+-0.25057644,-0.3239727,0.28677776,Dangerous Goods Policy.pdf,fixed,Dangerous Goods Policy.pdf::0005
+-0.29596964,-0.3513549,0.38964385,Dangerous Goods Policy.pdf,fixed,Dangerous Goods Policy.pdf::0006
+0.061358113,-0.23653625,0.5118415,Dangerous Goods Policy.pdf,fixed,Dangerous Goods Policy.pdf::0007
+0.23011126,0.06809081,0.30474547,Delayed Baggage.pdf,fixed,Delayed Baggage.pdf::0000
+0.15960845,-0.08672454,0.29468724,Delayed Baggage.pdf,fixed,Delayed Baggage.pdf::0001
+0.31736833,0.079344176,0.31808177,Delayed Baggage.pdf,fixed,Delayed Baggage.pdf::0002
+0.1919184,-0.17043953,0.44868886,Delayed Baggage.pdf,fixed,Delayed Baggage.pdf::0003
+0.193884,-0.18746205,0.3486731,Delayed Baggage.pdf,fixed,Delayed Baggage.pdf::0004
+0.3220089,-0.08829439,-0.15057005,Employee Free Tickets & Discounts Policy.pdf,fixed,Employee Free Tickets & Discounts Policy.pdf::0000
+0.2208697,0.017695332,-0.05389215,Employee Free Tickets & Discounts Policy.pdf,fixed,Employee Free Tickets & Discounts Policy.pdf::0001
+0.28702295,-0.06566938,-0.15729351,Employee Free Tickets & Discounts Policy.pdf,fixed,Employee Free Tickets & Discounts Policy.pdf::0002
+0.36037305,0.025163852,-0.12240619,Employee Free Tickets & Discounts Policy.pdf,fixed,Employee Free Tickets & Discounts Policy.pdf::0003
+0.30134445,-0.0077576935,0.059466895,Employee Free Tickets & Discounts Policy.pdf,fixed,Employee Free Tickets & Discounts Policy.pdf::0004
+0.20059162,-0.20020357,-0.11814796,Employee Insurance Policy.pdf,fixed,Employee Insurance Policy.pdf::0000
+-0.342811,-0.21490355,-0.06986569,Employee Insurance Policy.pdf,fixed,Employee Insurance Policy.pdf::0001
+-0.3347233,-0.23659742,-0.027224645,Employee Insurance Policy.pdf,fixed,Employee Insurance Policy.pdf::0002
+-0.35659736,-0.28875566,0.060286436,Employee Insurance Policy.pdf,fixed,Employee Insurance Policy.pdf::0003
+-0.3519342,-0.2229028,-0.022637768,Employee Insurance Policy.pdf,fixed,Employee Insurance Policy.pdf::0004
+0.15655328,0.013205207,-0.023276456,Employee Insurance Policy.pdf,fixed,Employee Insurance Policy.pdf::0005
+0.38304195,0.11767753,-0.056418568,Feedback or Complaints.pdf,fixed,Feedback or Complaints.pdf::0000
+0.41429213,0.16310087,0.068608925,Feedback or Complaints.pdf,fixed,Feedback or Complaints.pdf::0001
+0.38852194,0.178568,0.09111945,Feedback or Complaints.pdf,fixed,Feedback or Complaints.pdf::0002
+0.16726175,0.19121508,0.1073854,Feedback or Complaints.pdf,fixed,Feedback or Complaints.pdf::0003
+0.2938399,0.1846778,0.12829608,Feedback or Complaints.pdf,fixed,Feedback or Complaints.pdf::0004
+0.24527399,-0.039307054,-0.2038222,Fine-Dining Menus.pdf,fixed,Fine-Dining Menus.pdf::0000
+-0.28166717,-0.07921273,-0.07510737,Fine-Dining Menus.pdf,fixed,Fine-Dining Menus.pdf::0001
+0.062484708,-0.0960984,-0.15581672,Fine-Dining Menus.pdf,fixed,Fine-Dining Menus.pdf::0002
+0.054432016,-0.15341105,-0.21453688,Fine-Dining Menus.pdf,fixed,Fine-Dining Menus.pdf::0003
+0.13661928,-0.12728806,-0.23637262,Fine-Dining Menus.pdf,fixed,Fine-Dining Menus.pdf::0004
+-0.18038253,-0.1928727,-0.13103022,Fine-Dining Menus.pdf,fixed,Fine-Dining Menus.pdf::0005
+0.07820779,-0.10899611,0.020239834,Fine-Dining Menus.pdf,fixed,Fine-Dining Menus.pdf::0006
+0.24585594,-0.08643436,-0.019712303,Flying with Children.pdf,fixed,Flying with Children.pdf::0000
+-0.10990487,-0.20028475,0.007691814,Flying with Children.pdf,fixed,Flying with Children.pdf::0001
+-0.27646732,0.0144805135,0.009595654,Flying with Children.pdf,fixed,Flying with Children.pdf::0002
+-0.08845509,-0.3584082,-0.04048023,Flying with Children.pdf,fixed,Flying with Children.pdf::0003
+0.059434216,-0.23591681,-0.037665777,Flying with Children.pdf,fixed,Flying with Children.pdf::0004
+0.40172172,0.0483071,-0.21217611,Flying with Children.pdf,fixed,Flying with Children.pdf::0005
+0.3404693,0.25678086,0.0201328,How to Book a Flight.pdf,fixed,How to Book a Flight.pdf::0000
+0.09024801,0.27039593,-0.046926092,How to Book a Flight.pdf,fixed,How to Book a Flight.pdf::0001
+0.12892842,0.1528079,-0.037087467,How to Book a Flight.pdf,fixed,How to Book a Flight.pdf::0002
+0.40017858,0.18494473,0.030575207,How to Book a Flight.pdf,fixed,How to Book a Flight.pdf::0003
+0.43389955,0.15156753,-0.16562799,How to Earn SkyPoints.pdf,fixed,How to Earn SkyPoints.pdf::0000
+0.284197,0.10718453,-0.14336933,How to Earn SkyPoints.pdf,fixed,How to Earn SkyPoints.pdf::0001
+0.3667699,0.10160976,-0.14748608,How to Earn SkyPoints.pdf,fixed,How to Earn SkyPoints.pdf::0002
+0.28287882,0.14003609,-0.16979438,How to Earn SkyPoints.pdf,fixed,How to Earn SkyPoints.pdf::0003
+0.43833384,0.08963599,-0.17910951,How to Earn SkyPoints.pdf,fixed,How to Earn SkyPoints.pdf::0004
+0.31506208,0.14604247,-0.072587304,How to Earn SkyPoints.pdf,fixed,How to Earn SkyPoints.pdf::0005
+0.35339132,-0.09751404,-0.15425995,Lounge Access.pdf,fixed,Lounge Access.pdf::0000
+0.13658553,-0.24327448,-0.22545683,Lounge Access.pdf,fixed,Lounge Access.pdf::0001
+0.22335467,-0.14968319,-0.2648256,Lounge Access.pdf,fixed,Lounge Access.pdf::0002
+0.17953019,0.21775307,-0.05668602,Lounge Access.pdf,fixed,Lounge Access.pdf::0003
+0.06272384,0.0752294,-0.024689116,Lounge Access.pdf,fixed,Lounge Access.pdf::0004
+0.26774475,0.31617275,0.12147917,Modify Trip Dates.pdf,fixed,Modify Trip Dates.pdf::0000
+-0.061223008,0.23944543,0.07002991,Modify Trip Dates.pdf,fixed,Modify Trip Dates.pdf::0001
+0.15821664,0.15661585,0.053826768,Modify Trip Dates.pdf,fixed,Modify Trip Dates.pdf::0002
+0.32388708,0.25861892,0.15010373,Modify Trip Dates.pdf,fixed,Modify Trip Dates.pdf::0003
+0.38610926,0.07873883,0.045873288,Modify Trip Dates.pdf,fixed,Modify Trip Dates.pdf::0004
+-0.051896587,0.49633825,-0.008342447,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0000
+-0.4117138,0.53829926,0.009038755,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0001
+-0.32821515,0.5034705,0.028325045,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0002
+-0.14100882,0.52152866,0.0045620017,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0003
+-0.41228005,0.4870759,0.016923366,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0004
+-0.3983241,0.5085003,-0.045625214,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0005
+-0.41045842,0.52074087,-0.02910487,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0006
+-0.4126058,0.5317567,-0.016459504,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0007
+0.10149871,0.46963465,0.09975782,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0008
+-0.3416053,0.4781385,0.07811291,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0009
+-0.37742418,0.48106006,0.0671587,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0010
+-0.15041189,0.41984025,0.03478885,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0011
+-0.13898413,0.52975017,0.040989075,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0012
+-0.3947956,0.48532543,0.023750108,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0013
+-0.43962127,0.45156223,-0.06503382,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0014
+-0.059622686,0.49023226,0.044316106,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0015
+-0.3631,0.4300633,0.035764012,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0016
+-0.47635838,0.5117918,0.1371685,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0017
+-0.047502473,0.5121873,0.094503924,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0018
+0.03253463,0.5025429,0.12487837,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0019
+-0.40923095,0.49771044,0.09726379,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0020
+-0.41366726,0.5164175,0.044357777,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0021
+-0.46280557,0.57805663,0.07416817,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0022
+-0.4277186,0.5321148,0.027548231,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0023
+0.09346095,0.46049243,0.06260225,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0024
+-0.31567952,0.45552748,0.05166858,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0025
+-0.41743395,0.35974196,0.050242614,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0026
+-0.43172508,0.5161458,0.053573363,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0027
+-0.41929612,0.38007444,0.10107916,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0028
+0.14716907,0.18848598,-0.047998507,Mumbai Inbound & Outbound Flights.pdf,fixed,Mumbai Inbound & Outbound Flights.pdf::0029
+0.19533497,-0.006790651,0.11043269,ravelling with Pets.pdf,fixed,ravelling with Pets.pdf::0000
+0.050242826,-0.07706594,0.16545978,ravelling with Pets.pdf,fixed,ravelling with Pets.pdf::0001
+-0.18496586,-0.39033654,0.091203734,ravelling with Pets.pdf,fixed,ravelling with Pets.pdf::0002
+-0.18000664,-0.20949303,0.27709636,ravelling with Pets.pdf,fixed,ravelling with Pets.pdf::0003
+-0.09188028,-0.16940446,0.18584374,ravelling with Pets.pdf,fixed,ravelling with Pets.pdf::0004
+0.28061828,0.013335223,0.12137779,ravelling with Pets.pdf,fixed,ravelling with Pets.pdf::0005
+0.39636424,0.13291429,-0.02810253,Special Assistance.pdf,fixed,Special Assistance.pdf::0000
+0.2936386,0.048667,0.056387916,Special Assistance.pdf,fixed,Special Assistance.pdf::0001
+-0.18563303,-0.32511014,-0.008622314,Special Assistance.pdf,fixed,Special Assistance.pdf::0002
+-0.18061198,-0.33751348,0.071274854,Special Assistance.pdf,fixed,Special Assistance.pdf::0003
+0.22593002,-0.15001708,0.26341683,Special Assistance.pdf,fixed,Special Assistance.pdf::0004
+0.22591801,0.097833775,0.070622146,Special Assistance.pdf,fixed,Special Assistance.pdf::0005
+0.23505048,-0.21826124,0.22416383,Special Baggage Policy.pdf,fixed,Special Baggage Policy.pdf::0000
+-0.079172574,-0.3469989,0.3042333,Special Baggage Policy.pdf,fixed,Special Baggage Policy.pdf::0001
+0.19494997,-0.24669978,0.2929641,Special Baggage Policy.pdf,fixed,Special Baggage Policy.pdf::0002
+-0.23957543,-0.4001109,0.38049117,Special Baggage Policy.pdf,fixed,Special Baggage Policy.pdf::0003
+-0.3618255,-0.31064442,0.4811036,Special Baggage Policy.pdf,fixed,Special Baggage Policy.pdf::0004
+0.103433795,-0.179786,0.3604565,Special Baggage Policy.pdf,fixed,Special Baggage Policy.pdf::0005
+0.24447241,-0.11620069,0.3261924,Special Baggage Policy.pdf,fixed,Special Baggage Policy.pdf::0006
+0.28062287,0.15966953,-0.032628004,Special Baggage Policy.pdf,fixed,Special Baggage Policy.pdf::0007
+0.26965398,-0.05567012,-0.13534465,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0000
+0.059025433,0.052054867,-0.067217335,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0001
+0.28604615,0.110498056,0.0025307613,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0002
+-0.11906899,-0.21156484,-0.0912975,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0003
+0.13907847,0.0004898056,0.09710305,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0004
+0.10715158,-0.04759741,0.034452546,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0005
+0.23508228,-0.13873005,-0.19498742,Staff Accommodation Policy.pdf,fixed,Staff Accommodation Policy.pdf::0000
+-0.15208863,-0.17915481,-0.20534872,Staff Accommodation Policy.pdf,fixed,Staff Accommodation Policy.pdf::0001
+0.10608654,-0.15260214,-0.016487889,Staff Accommodation Policy.pdf,fixed,Staff Accommodation Policy.pdf::0002
+0.028164187,-0.16834734,-0.10113371,Staff Accommodation Policy.pdf,fixed,Staff Accommodation Policy.pdf::0003
+-0.061768178,-0.21499681,-0.09370348,Staff Accommodation Policy.pdf,fixed,Staff Accommodation Policy.pdf::0004
+0.23785245,-0.15966481,0.009581413,Staff Expense Claim Procedure.pdf,fixed,Staff Expense Claim Procedure.pdf::0000
+-0.26108626,-0.34214416,0.07892883,Staff Expense Claim Procedure.pdf,fixed,Staff Expense Claim Procedure.pdf::0001
+-0.36556497,-0.27753007,0.14365314,Staff Expense Claim Procedure.pdf,fixed,Staff Expense Claim Procedure.pdf::0002
+0.15958004,-0.062079206,0.1609298,Staff Expense Claim Procedure.pdf,fixed,Staff Expense Claim Procedure.pdf::0003
+0.14058426,-0.06653676,0.04186617,Staff Expense Claim Procedure.pdf,fixed,Staff Expense Claim Procedure.pdf::0004
+-0.22921084,-0.24520774,0.026083171,Staff Expense Claim Procedure.pdf,fixed,Staff Expense Claim Procedure.pdf::0005
+0.31264764,0.16799253,-0.06420617,Student Offers.pdf,fixed,Student Offers.pdf::0000
+0.16349843,0.008937021,-0.06443506,Student Offers.pdf,fixed,Student Offers.pdf::0001
+0.09863308,0.15121138,-0.058075152,Student Offers.pdf,fixed,Student Offers.pdf::0002
+0.15420392,0.0067021893,0.046382,Student Offers.pdf,fixed,Student Offers.pdf::0003
+0.329684,0.108793154,0.120607205,Student Offers.pdf,fixed,Student Offers.pdf::0004
+0.14989853,0.03331633,-0.2503695,Trainee Pilot Programme.pdf,fixed,Trainee Pilot Programme.pdf::0000
+0.15764382,-0.0347785,-0.2972424,Trainee Pilot Programme.pdf,fixed,Trainee Pilot Programme.pdf::0001
+-0.43021265,-0.11444429,-0.08694747,Trainee Pilot Programme.pdf,fixed,Trainee Pilot Programme.pdf::0002
+-0.19224818,-0.101946376,-0.17429951,Trainee Pilot Programme.pdf,fixed,Trainee Pilot Programme.pdf::0003
+0.09856554,-0.021213023,-0.11579762,Trainee Pilot Programme.pdf,fixed,Trainee Pilot Programme.pdf::0004
+0.36798418,-0.101639256,-0.1769025,Upgrade Your Seat.pdf,fixed,Upgrade Your Seat.pdf::0000
+0.36439133,-0.12267271,-0.25799808,Upgrade Your Seat.pdf,fixed,Upgrade Your Seat.pdf::0001
+0.43948862,0.073608935,-0.054444823,Upgrade Your Seat.pdf,fixed,Upgrade Your Seat.pdf::0002
+0.4282991,0.053477965,-0.016407302,Upgrade Your Seat.pdf,fixed,Upgrade Your Seat.pdf::0003
+0.25394392,0.15689014,-0.031679697,Upgrade Your Seat.pdf,fixed,Upgrade Your Seat.pdf::0004
+-0.39614704,-0.0008563602,0.32008308,Visa and Passport Requirements Asia.pdf,fixed,Visa and Passport Requirements Asia.pdf::0000
+-0.4588087,0.09660347,0.22185495,Visa and Passport Requirements Asia.pdf,fixed,Visa and Passport Requirements Asia.pdf::0001
+-0.42612892,0.09356053,0.2059449,Visa and Passport Requirements Asia.pdf,fixed,Visa and Passport Requirements Asia.pdf::0002
+-0.44096053,0.17491259,0.15719125,Visa and Passport Requirements Asia.pdf,fixed,Visa and Passport Requirements Asia.pdf::0003
+-0.42223296,0.12106037,0.19268642,Visa and Passport Requirements Asia.pdf,fixed,Visa and Passport Requirements Asia.pdf::0004
+-0.40378973,0.098975845,0.25775233,Visa and Passport Requirements Asia.pdf,fixed,Visa and Passport Requirements Asia.pdf::0005
+0.20917673,0.11505332,0.21604356,Visa and Passport Requirements Asia.pdf,fixed,Visa and Passport Requirements Asia.pdf::0006
+0.36938027,0.13048926,0.014520905,Web Check-In Guide.pdf,fixed,Web Check-In Guide.pdf::0000
+0.16283146,0.21762392,0.02157411,Web Check-In Guide.pdf,fixed,Web Check-In Guide.pdf::0001
+0.0073099127,-0.031784225,-0.025898842,Web Check-In Guide.pdf,fixed,Web Check-In Guide.pdf::0002
+0.24387132,0.043955393,0.21999617,Web Check-In Guide.pdf,fixed,Web Check-In Guide.pdf::0003
+0.17568374,0.0053348895,0.22744924,Web Check-In Guide.pdf,fixed,Web Check-In Guide.pdf::0004
+0.09848876,0.061244488,-0.21161583,Airbus A350.pdf,recursive,Airbus A350.pdf::0000
+0.13652141,-0.13581562,-0.27282795,Airbus A350.pdf,recursive,Airbus A350.pdf::0001
+-0.093235776,-0.32867885,-0.20101069,Airbus A350.pdf,recursive,Airbus A350.pdf::0002
+0.12630337,-0.14402983,-0.32163122,Airbus A350.pdf,recursive,Airbus A350.pdf::0003
+0.18545997,-0.087631635,-0.29802218,Airbus A350.pdf,recursive,Airbus A350.pdf::0004
+0.21068916,-0.039937746,-0.13904403,Airbus A350.pdf,recursive,Airbus A350.pdf::0005
+-0.26442775,-0.092490755,-0.19430342,Airbus A380.pdf,recursive,Airbus A380.pdf::0000
+-0.17109653,-0.15739414,-0.2572322,Airbus A380.pdf,recursive,Airbus A380.pdf::0001
+0.12514387,-0.21294802,-0.26813832,Airbus A380.pdf,recursive,Airbus A380.pdf::0002
+-0.014392682,-0.28333327,-0.33551058,Airbus A380.pdf,recursive,Airbus A380.pdf::0003
+-0.1096046,-0.1547227,-0.30238548,Airbus A380.pdf,recursive,Airbus A380.pdf::0004
+-0.08141084,-0.38440853,-0.17413178,Airbus A380.pdf,recursive,Airbus A380.pdf::0005
+0.23697394,0.13310465,-0.09471277,Armed Forces Discount Program.pdf,recursive,Armed Forces Discount Program.pdf::0000
+0.08868457,-0.01522096,0.004266182,Armed Forces Discount Program.pdf,recursive,Armed Forces Discount Program.pdf::0001
+0.1735565,0.020055186,0.076069206,Armed Forces Discount Program.pdf,recursive,Armed Forces Discount Program.pdf::0002
+0.1419012,-0.021528292,-0.0021026137,Armed Forces Discount Program.pdf,recursive,Armed Forces Discount Program.pdf::0003
+-0.11969441,-0.20296948,-0.073911235,Armed Forces Discount Program.pdf,recursive,Armed Forces Discount Program.pdf::0004
+0.36628348,0.14861518,-0.039332654,Armed Forces Discount Program.pdf,recursive,Armed Forces Discount Program.pdf::0005
+0.31358364,0.21963906,-0.12601297,Awards & Recognitions.pdf,recursive,Awards & Recognitions.pdf::0000
+-0.23934065,0.13498202,-0.16937341,Awards & Recognitions.pdf,recursive,Awards & Recognitions.pdf::0001
+-0.14313373,0.05008369,-0.19119923,Awards & Recognitions.pdf,recursive,Awards & Recognitions.pdf::0002
+0.3657919,0.13735473,-0.059044845,Awards & Recognitions.pdf,recursive,Awards & Recognitions.pdf::0003
+0.2500383,-0.14486688,0.1142273,Baggage Allowance.pdf,recursive,Baggage Allowance.pdf::0000
+0.05282175,-0.20855944,0.21639979,Baggage Allowance.pdf,recursive,Baggage Allowance.pdf::0001
+0.24590607,-0.22002015,0.2253253,Baggage Allowance.pdf,recursive,Baggage Allowance.pdf::0002
+0.09280361,-0.3150905,0.3893609,Baggage Allowance.pdf,recursive,Baggage Allowance.pdf::0003
+0.2654522,-0.04416587,0.35976467,Baggage Allowance.pdf,recursive,Baggage Allowance.pdf::0004
+0.27309993,0.11644404,0.09604389,Boarding Process.pdf,recursive,Boarding Process.pdf::0000
+0.17007688,-0.04689492,0.1918116,Boarding Process.pdf,recursive,Boarding Process.pdf::0001
+0.11585999,0.15727964,0.13068096,Boarding Process.pdf,recursive,Boarding Process.pdf::0002
+0.18495165,0.003165942,-0.10015473,Boarding Process.pdf,recursive,Boarding Process.pdf::0003
+-0.15771234,-0.26921594,0.047488887,Boarding Process.pdf,recursive,Boarding Process.pdf::0004
+0.32866633,0.08060138,0.046330556,Boarding Process.pdf,recursive,Boarding Process.pdf::0005
+0.2973,0.089825824,0.19325721,Boarding Process.pdf,recursive,Boarding Process.pdf::0006
+0.10245072,0.0040855655,-0.17916301,Boeing 787 Dreamliner.pdf,recursive,Boeing 787 Dreamliner.pdf::0000
+0.14205725,-0.2125109,-0.26153076,Boeing 787 Dreamliner.pdf,recursive,Boeing 787 Dreamliner.pdf::0001
+0.24461721,-0.1828019,-0.21855201,Boeing 787 Dreamliner.pdf,recursive,Boeing 787 Dreamliner.pdf::0002
+0.17987147,-0.18598334,-0.2956202,Boeing 787 Dreamliner.pdf,recursive,Boeing 787 Dreamliner.pdf::0003
+0.20930676,-0.23732881,-0.24770488,Boeing 787 Dreamliner.pdf,recursive,Boeing 787 Dreamliner.pdf::0004
+0.383109,0.22582765,0.1116343,Cancel Your Booking.pdf,recursive,Cancel Your Booking.pdf::0000
+0.3346052,0.18079625,0.14991817,Cancel Your Booking.pdf,recursive,Cancel Your Booking.pdf::0001
+-0.07883387,-0.011791536,0.16704823,Cancel Your Booking.pdf,recursive,Cancel Your Booking.pdf::0002
+0.11593536,-0.04132041,0.09754537,Cancel Your Booking.pdf,recursive,Cancel Your Booking.pdf::0003
+0.3118051,0.24380225,0.15329078,Cancel Your Booking.pdf,recursive,Cancel Your Booking.pdf::0004
+0.15591645,0.18549609,-0.2681967,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0000
+0.25769174,0.017082512,-0.3105662,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0001
+-0.04596204,-0.27344188,-0.29590097,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0002
+-0.3912133,0.001363017,-0.2767161,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0003
+0.23379841,0.13913554,-0.21538389,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0004
+0.052956216,0.026839094,-0.19551697,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0005
+0.22537245,0.104683585,-0.26917416,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0006
+-0.4715536,0.02614207,-0.23622759,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0007
+-0.3645952,-0.20142479,-0.29359344,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0008
+-0.33313507,-0.10590462,-0.17489496,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0009
+-0.42145887,-0.27578938,-0.31082737,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0010
+-0.46154532,-0.15082608,-0.25125062,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0011
+-0.41819617,-0.08370341,-0.28530428,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0012
+-0.31896004,-0.20279025,-0.35471046,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0013
+-0.39140663,0.08163217,-0.27294013,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0014
+-0.39050773,-0.21158607,-0.29849908,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0015
+-0.43418372,-0.04389143,-0.35217878,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0016
+-0.0558844,-0.1555318,-0.11372742,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0017
+-0.42446846,-0.050187197,-0.34641364,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0018
+-0.42531767,-0.061636627,-0.35838637,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0019
+-0.3793858,-0.19352566,-0.34942743,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0020
+0.014745868,0.13264348,-0.20147741,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0021
+-0.4585495,0.04118908,-0.19702654,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0022
+-0.45962226,-0.14927323,-0.20075975,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0023
+-0.39640832,-0.20055562,-0.30084336,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0024
+-0.40118203,-0.13661769,-0.20714788,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0025
+-0.11853992,-0.30506662,-0.35485604,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0026
+0.17641,-0.069304876,-0.34520432,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0027
+-0.3623969,0.13644217,-0.16147196,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0028
+-0.4376872,-0.2426759,-0.26375198,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0029
+0.30009362,-0.17622401,-0.2729043,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0030
+-0.27838334,-0.32722408,-0.21988146,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0031
+-0.0055983714,0.014361916,-0.16443321,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0032
+-0.336235,-0.28775033,-0.1400644,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0033
+-0.37334186,-0.021335894,-0.17053276,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0034
+-0.42119282,-0.29984123,-0.25012052,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0035
+-0.37837076,-0.31236374,-0.06740803,Careers at CloudWay 24.pdf,recursive,Careers at CloudWay 24.pdf::0036
+0.35130656,0.020049365,-0.1222801,Change Your Seat.pdf,recursive,Change Your Seat.pdf::0000
+0.13534935,0.031476617,-0.11436244,Change Your Seat.pdf,recursive,Change Your Seat.pdf::0001
+0.30328992,-0.012300518,-0.111668356,Change Your Seat.pdf,recursive,Change Your Seat.pdf::0002
+0.17568333,0.015113607,-0.121045455,Change Your Seat.pdf,recursive,Change Your Seat.pdf::0003
+0.35597807,0.19017798,-0.00096599816,Change Your Seat.pdf,recursive,Change Your Seat.pdf::0004
+0.106246956,0.15997177,0.17673133,Check Your Visa and Passport Requirements.pdf,recursive,Check Your Visa and Passport Requirements.pdf::0000
+-0.41089252,-0.02183389,0.19159533,Check Your Visa and Passport Requirements.pdf,recursive,Check Your Visa and Passport Requirements.pdf::0001
+-0.38003835,-0.022364112,0.13019511,Check Your Visa and Passport Requirements.pdf,recursive,Check Your Visa and Passport Requirements.pdf::0002
+-0.45512542,0.060594857,0.094519675,Check Your Visa and Passport Requirements.pdf,recursive,Check Your Visa and Passport Requirements.pdf::0003
+-0.3172527,0.04874644,0.16490918,Check Your Visa and Passport Requirements.pdf,recursive,Check Your Visa and Passport Requirements.pdf::0004
+-0.38034075,-0.012874361,0.18878312,Check Your Visa and Passport Requirements.pdf,recursive,Check Your Visa and Passport Requirements.pdf::0005
+-0.19245908,0.13556753,0.21522146,Check Your Visa and Passport Requirements.pdf,recursive,Check Your Visa and Passport Requirements.pdf::0006
+-0.032273863,-0.042571288,0.27266684,Check Your Visa and Passport Requirements.pdf,recursive,Check Your Visa and Passport Requirements.pdf::0007
+0.39969635,-0.010396447,0.006449189,CloudWay 24 – Passenger Rights.pdf,recursive,CloudWay 24 – Passenger Rights.pdf::0000
+-0.094628714,-0.08958282,0.17099589,CloudWay 24 – Passenger Rights.pdf,recursive,CloudWay 24 – Passenger Rights.pdf::0001
+0.22256938,0.03657234,0.13592,CloudWay 24 – Passenger Rights.pdf,recursive,CloudWay 24 – Passenger Rights.pdf::0002
+-0.22237284,-0.16524296,0.4158729,CloudWay 24 – Passenger Rights.pdf,recursive,CloudWay 24 – Passenger Rights.pdf::0003
+-0.16948959,-0.3173658,0.31739578,CloudWay 24 – Passenger Rights.pdf,recursive,CloudWay 24 – Passenger Rights.pdf::0004
+0.23262365,-0.20457628,0.13291731,CloudWay 24 – Passenger Rights.pdf,recursive,CloudWay 24 – Passenger Rights.pdf::0005
+0.4260633,0.03612252,0.10338624,CloudWay 24 – Passenger Rights.pdf,recursive,CloudWay 24 – Passenger Rights.pdf::0006
+0.4180375,0.0848697,0.03919256,CloudWay 24 – Passenger Rights.pdf,recursive,CloudWay 24 – Passenger Rights.pdf::0007
+0.36694187,0.0922049,-0.1443395,Co-brand Credit Cards.pdf,recursive,Co-brand Credit Cards.pdf::0000
+0.13375983,-0.03324388,-0.16071965,Co-brand Credit Cards.pdf,recursive,Co-brand Credit Cards.pdf::0001
+0.41238165,0.07717787,-0.118930295,Co-brand Credit Cards.pdf,recursive,Co-brand Credit Cards.pdf::0002
+0.4261559,0.08708602,-0.02729793,Co-brand Credit Cards.pdf,recursive,Co-brand Credit Cards.pdf::0003
+0.13822943,-0.19416177,0.44069248,Damaged Baggage Policy.pdf,recursive,Damaged Baggage Policy.pdf::0000
+0.081031,-0.22074556,0.44037434,Damaged Baggage Policy.pdf,recursive,Damaged Baggage Policy.pdf::0001
+0.15900028,-0.1346608,0.44160116,Damaged Baggage Policy.pdf,recursive,Damaged Baggage Policy.pdf::0002
+-0.22957586,-0.09420297,0.041045867,Damaged Baggage Policy.pdf,recursive,Damaged Baggage Policy.pdf::0003
+0.22077326,-0.16831787,0.38005924,Damaged Baggage Policy.pdf,recursive,Damaged Baggage Policy.pdf::0004
+0.25013837,-0.07726417,0.35436878,Damaged Baggage Policy.pdf,recursive,Damaged Baggage Policy.pdf::0005
+0.15065324,-0.31448916,0.3375263,Dangerous Goods Policy.pdf,recursive,Dangerous Goods Policy.pdf::0000
+-0.23327652,-0.3857371,0.51298606,Dangerous Goods Policy.pdf,recursive,Dangerous Goods Policy.pdf::0001
+-0.29094285,-0.3943171,0.47614986,Dangerous Goods Policy.pdf,recursive,Dangerous Goods Policy.pdf::0002
+-0.25176826,-0.09781774,0.111185506,Dangerous Goods Policy.pdf,recursive,Dangerous Goods Policy.pdf::0003
+-0.2415013,-0.3231661,0.4006468,Dangerous Goods Policy.pdf,recursive,Dangerous Goods Policy.pdf::0004
+-0.30589643,-0.30113244,0.35455632,Dangerous Goods Policy.pdf,recursive,Dangerous Goods Policy.pdf::0005
+-0.19766887,-0.37435517,0.19561465,Dangerous Goods Policy.pdf,recursive,Dangerous Goods Policy.pdf::0006
+-0.29220298,-0.35969222,0.4186496,Dangerous Goods Policy.pdf,recursive,Dangerous Goods Policy.pdf::0007
+0.18045002,-0.15094416,0.35490683,Dangerous Goods Policy.pdf,recursive,Dangerous Goods Policy.pdf::0008
+0.260603,0.09147964,0.2864731,Delayed Baggage.pdf,recursive,Delayed Baggage.pdf::0000
+0.20652331,-0.035073843,0.29744387,Delayed Baggage.pdf,recursive,Delayed Baggage.pdf::0001
+0.3300148,0.10280147,0.29401314,Delayed Baggage.pdf,recursive,Delayed Baggage.pdf::0002
+-0.34903833,-0.25622374,0.24310921,Delayed Baggage.pdf,recursive,Delayed Baggage.pdf::0003
+0.29150498,-0.12473362,0.40294206,Delayed Baggage.pdf,recursive,Delayed Baggage.pdf::0004
+0.29298946,-0.010580331,0.18858275,Delayed Baggage.pdf,recursive,Delayed Baggage.pdf::0005
+0.3156215,-0.08198757,-0.15049186,Employee Free Tickets & Discounts Policy.pdf,recursive,Employee Free Tickets & Discounts Policy.pdf::0000
+0.20354334,0.027201973,-0.061120857,Employee Free Tickets & Discounts Policy.pdf,recursive,Employee Free Tickets & Discounts Policy.pdf::0001
+-0.0396722,-0.15286234,-0.14831826,Employee Free Tickets & Discounts Policy.pdf,recursive,Employee Free Tickets & Discounts Policy.pdf::0002
+-0.020737378,-0.21473026,-0.20710242,Employee Free Tickets & Discounts Policy.pdf,recursive,Employee Free Tickets & Discounts Policy.pdf::0003
+0.36897543,0.0948183,-0.13349445,Employee Free Tickets & Discounts Policy.pdf,recursive,Employee Free Tickets & Discounts Policy.pdf::0004
+0.323086,0.09503702,-0.06576037,Employee Free Tickets & Discounts Policy.pdf,recursive,Employee Free Tickets & Discounts Policy.pdf::0005
+0.20059162,-0.20020357,-0.11814796,Employee Insurance Policy.pdf,recursive,Employee Insurance Policy.pdf::0000
+-0.32491523,-0.13721754,-0.031030703,Employee Insurance Policy.pdf,recursive,Employee Insurance Policy.pdf::0001
+-0.4284359,-0.3203636,-0.06106456,Employee Insurance Policy.pdf,recursive,Employee Insurance Policy.pdf::0002
+-0.29188836,-0.20247383,0.06191836,Employee Insurance Policy.pdf,recursive,Employee Insurance Policy.pdf::0003
+-0.2963904,-0.39724615,-0.00840174,Employee Insurance Policy.pdf,recursive,Employee Insurance Policy.pdf::0004
+0.039104417,0.018908678,-0.06177824,Employee Insurance Policy.pdf,recursive,Employee Insurance Policy.pdf::0005
+0.38547403,0.12387559,-0.055834662,Feedback or Complaints.pdf,recursive,Feedback or Complaints.pdf::0000
+0.41787675,0.15486911,0.083628505,Feedback or Complaints.pdf,recursive,Feedback or Complaints.pdf::0001
+0.048233785,0.01401899,0.07385999,Feedback or Complaints.pdf,recursive,Feedback or Complaints.pdf::0002
+0.24157915,0.1682247,0.12276592,Feedback or Complaints.pdf,recursive,Feedback or Complaints.pdf::0003
+0.3322396,0.18417367,0.12537496,Feedback or Complaints.pdf,recursive,Feedback or Complaints.pdf::0004
+0.2505296,-0.047045924,-0.20516914,Fine-Dining Menus.pdf,recursive,Fine-Dining Menus.pdf::0000
+-0.27226868,-0.060963728,-0.038478848,Fine-Dining Menus.pdf,recursive,Fine-Dining Menus.pdf::0001
+0.0888161,-0.046671104,-0.16627398,Fine-Dining Menus.pdf,recursive,Fine-Dining Menus.pdf::0002
+0.05288948,-0.15869372,-0.19270827,Fine-Dining Menus.pdf,recursive,Fine-Dining Menus.pdf::0003
+-0.24036509,-0.24235888,-0.1599402,Fine-Dining Menus.pdf,recursive,Fine-Dining Menus.pdf::0004
+0.08042546,-0.117286384,-0.19266817,Fine-Dining Menus.pdf,recursive,Fine-Dining Menus.pdf::0005
+-0.118983254,-0.21165073,-0.066200785,Fine-Dining Menus.pdf,recursive,Fine-Dining Menus.pdf::0006
+0.19373794,0.07765907,-0.12195091,Fine-Dining Menus.pdf,recursive,Fine-Dining Menus.pdf::0007
+0.24585594,-0.08643436,-0.019712303,Flying with Children.pdf,recursive,Flying with Children.pdf::0000
+-0.11475975,-0.19240727,0.02134695,Flying with Children.pdf,recursive,Flying with Children.pdf::0001
+-0.25795543,-0.032131698,-0.0245542,Flying with Children.pdf,recursive,Flying with Children.pdf::0002
+-0.14533013,-0.37652004,0.038835693,Flying with Children.pdf,recursive,Flying with Children.pdf::0003
+-0.023220347,-0.29960677,-0.083372645,Flying with Children.pdf,recursive,Flying with Children.pdf::0004
+0.17248031,-0.28829172,-0.10479825,Flying with Children.pdf,recursive,Flying with Children.pdf::0005
+0.38110614,0.2005435,-0.053364355,Flying with Children.pdf,recursive,Flying with Children.pdf::0006
+0.3437599,0.25747895,0.025161307,How to Book a Flight.pdf,recursive,How to Book a Flight.pdf::0000
+0.069939114,0.22992004,-0.08331619,How to Book a Flight.pdf,recursive,How to Book a Flight.pdf::0001
+0.17592107,0.13160254,-0.031960983,How to Book a Flight.pdf,recursive,How to Book a Flight.pdf::0002
+0.36620173,0.16658886,0.03304604,How to Book a Flight.pdf,recursive,How to Book a Flight.pdf::0003
+0.37988836,0.21752723,-0.05818232,How to Book a Flight.pdf,recursive,How to Book a Flight.pdf::0004
+0.43389955,0.15156753,-0.16562799,How to Earn SkyPoints.pdf,recursive,How to Earn SkyPoints.pdf::0000
+0.37179422,0.09856771,-0.17973205,How to Earn SkyPoints.pdf,recursive,How to Earn SkyPoints.pdf::0001
+0.29901728,0.05473647,-0.065494895,How to Earn SkyPoints.pdf,recursive,How to Earn SkyPoints.pdf::0002
+0.4284414,0.10855674,-0.12680204,How to Earn SkyPoints.pdf,recursive,How to Earn SkyPoints.pdf::0003
+0.4055847,0.12068111,-0.1834208,How to Earn SkyPoints.pdf,recursive,How to Earn SkyPoints.pdf::0004
+0.3489754,0.19930716,-0.050054777,How to Earn SkyPoints.pdf,recursive,How to Earn SkyPoints.pdf::0005
+0.36006978,0.19326612,-0.04029675,How to Earn SkyPoints.pdf,recursive,How to Earn SkyPoints.pdf::0006
+0.356091,-0.08097708,-0.15951207,Lounge Access.pdf,recursive,Lounge Access.pdf::0000
+0.15370522,-0.27365476,-0.24653336,Lounge Access.pdf,recursive,Lounge Access.pdf::0001
+0.29504895,-0.1270139,-0.25103036,Lounge Access.pdf,recursive,Lounge Access.pdf::0002
+0.39642718,-0.032806877,-0.11000829,Lounge Access.pdf,recursive,Lounge Access.pdf::0003
+0.13395695,0.14803283,-0.026140174,Lounge Access.pdf,recursive,Lounge Access.pdf::0004
+0.24805762,-0.07831743,-0.16472895,Lounge Access.pdf,recursive,Lounge Access.pdf::0005
+0.26636693,0.3160271,0.122302055,Modify Trip Dates.pdf,recursive,Modify Trip Dates.pdf::0000
+-0.076917194,0.22909121,0.06626894,Modify Trip Dates.pdf,recursive,Modify Trip Dates.pdf::0001
+0.15161833,0.15410122,0.074789226,Modify Trip Dates.pdf,recursive,Modify Trip Dates.pdf::0002
+0.33808872,0.24467438,0.15102293,Modify Trip Dates.pdf,recursive,Modify Trip Dates.pdf::0003
+0.44151866,0.11164274,0.044520076,Modify Trip Dates.pdf,recursive,Modify Trip Dates.pdf::0004
+-0.051896587,0.49633825,-0.008342447,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0000
+-0.4106176,0.54800653,-0.005106493,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0001
+-0.31598675,0.3349584,-0.09447223,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0002
+-0.31880385,0.46687865,-0.028672745,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0003
+-0.20145373,0.51819205,-0.00035180832,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0004
+-0.36387226,0.4327118,-0.035036534,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0005
+-0.40345308,0.5141159,-0.034741677,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0006
+-0.4647189,0.5417114,0.00914062,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0007
+-0.39193445,0.3403768,-0.053662997,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0008
+-0.053837,0.5100621,0.032852616,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0009
+-0.31120858,0.41467503,-0.0003661661,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0010
+-0.34703374,0.4359669,0.06594739,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0011
+-0.33305913,0.48032784,0.04403175,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0012
+-0.10584238,0.5201243,0.04987281,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0013
+-0.4119194,0.41869777,-0.071735196,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0014
+-0.38636807,0.4732667,0.08427186,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0015
+-0.24099278,0.5277133,0.01246299,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0016
+-0.0033979039,0.44450304,0.051589966,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0017
+-0.49234524,0.4680444,0.14219758,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0018
+-0.47559628,0.53035504,0.14225096,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0019
+-0.40420306,0.3935835,0.046431467,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0020
+0.07352013,0.46159852,0.13123558,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0021
+-0.42585737,0.57825714,0.0790961,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0022
+-0.4072225,0.46975854,-0.017703418,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0023
+-0.41380113,0.5619553,0.07535909,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0024
+-0.41627786,0.47188178,0.044464055,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0025
+-0.14590181,0.5101904,0.06116778,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0026
+0.023639861,0.40954435,-0.016426437,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0027
+-0.3950812,0.36136526,0.049684692,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0028
+-0.41518357,0.47699335,0.1057401,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0029
+-0.42517683,0.39470556,0.031680256,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0030
+-0.3321232,0.24537075,0.03425155,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0031
+0.21948667,0.29641256,-0.07189935,Mumbai Inbound & Outbound Flights.pdf,recursive,Mumbai Inbound & Outbound Flights.pdf::0032
+0.23642096,-0.027553365,0.12637357,ravelling with Pets.pdf,recursive,ravelling with Pets.pdf::0000
+0.07070437,-0.00979526,0.20245339,ravelling with Pets.pdf,recursive,ravelling with Pets.pdf::0001
+-0.1477834,-0.3742812,0.08235151,ravelling with Pets.pdf,recursive,ravelling with Pets.pdf::0002
+-0.28745174,-0.21477437,0.26632297,ravelling with Pets.pdf,recursive,ravelling with Pets.pdf::0003
+0.10317465,-0.20439717,0.14200814,ravelling with Pets.pdf,recursive,ravelling with Pets.pdf::0004
+0.04147882,-0.10038404,0.26055714,ravelling with Pets.pdf,recursive,ravelling with Pets.pdf::0005
+0.39050156,0.074412994,-0.012027674,ravelling with Pets.pdf,recursive,ravelling with Pets.pdf::0006
+0.39503047,0.13152604,-0.03603054,Special Assistance.pdf,recursive,Special Assistance.pdf::0000
+-0.029813828,-0.15055853,0.11482037,Special Assistance.pdf,recursive,Special Assistance.pdf::0001
+-0.16908675,-0.3417476,-0.085039794,Special Assistance.pdf,recursive,Special Assistance.pdf::0002
+-0.19251922,-0.35401928,0.07761909,Special Assistance.pdf,recursive,Special Assistance.pdf::0003
+0.22250055,-0.14800383,0.27163967,Special Assistance.pdf,recursive,Special Assistance.pdf::0004
+0.3853805,0.035184816,0.13022345,Special Assistance.pdf,recursive,Special Assistance.pdf::0005
+0.22338541,0.16057545,-0.047970995,Special Assistance.pdf,recursive,Special Assistance.pdf::0006
+0.25536808,-0.21357405,0.21719271,Special Baggage Policy.pdf,recursive,Special Baggage Policy.pdf::0000
+-0.04001103,-0.35946766,0.29372796,Special Baggage Policy.pdf,recursive,Special Baggage Policy.pdf::0001
+0.16549824,-0.27327934,0.18517113,Special Baggage Policy.pdf,recursive,Special Baggage Policy.pdf::0002
+-0.24360919,-0.39456242,0.3879202,Special Baggage Policy.pdf,recursive,Special Baggage Policy.pdf::0003
+-0.3564059,-0.33251247,0.5220903,Special Baggage Policy.pdf,recursive,Special Baggage Policy.pdf::0004
+-0.028392922,-0.2704373,0.45020866,Special Baggage Policy.pdf,recursive,Special Baggage Policy.pdf::0005
+0.13411407,-0.12349943,0.20593302,Special Baggage Policy.pdf,recursive,Special Baggage Policy.pdf::0006
+0.123396836,-0.16348752,0.43446568,Special Baggage Policy.pdf,recursive,Special Baggage Policy.pdf::0007
+0.26965398,-0.05567012,-0.13534465,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0000
+0.16662678,0.104902714,-0.015861312,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0001
+0.16525173,0.07861704,-0.010120199,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0002
+-0.17042786,-0.2738163,-0.18678959,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0003
+0.20105727,-0.07092733,0.02627715,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0004
+0.07180611,-0.1812469,0.011830086,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0005
+0.23508228,-0.13873005,-0.19498742,Staff Accommodation Policy.pdf,recursive,Staff Accommodation Policy.pdf::0000
+-0.018670836,-0.19362225,-0.14563121,Staff Accommodation Policy.pdf,recursive,Staff Accommodation Policy.pdf::0001
+0.2147031,-0.1512122,-0.03589632,Staff Accommodation Policy.pdf,recursive,Staff Accommodation Policy.pdf::0002
+0.1133814,-0.097499095,-0.123791605,Staff Accommodation Policy.pdf,recursive,Staff Accommodation Policy.pdf::0003
+-0.07311703,-0.20840031,-0.08054932,Staff Accommodation Policy.pdf,recursive,Staff Accommodation Policy.pdf::0004
+0.21131484,-0.22241518,0.033495124,Staff Expense Claim Procedure.pdf,recursive,Staff Expense Claim Procedure.pdf::0000
+-0.25650084,-0.3372531,0.03691293,Staff Expense Claim Procedure.pdf,recursive,Staff Expense Claim Procedure.pdf::0001
+-0.36688888,-0.25395358,0.12336991,Staff Expense Claim Procedure.pdf,recursive,Staff Expense Claim Procedure.pdf::0002
+-0.138059,-0.15592624,0.25152856,Staff Expense Claim Procedure.pdf,recursive,Staff Expense Claim Procedure.pdf::0003
+0.21925639,-0.0309605,0.17616135,Staff Expense Claim Procedure.pdf,recursive,Staff Expense Claim Procedure.pdf::0004
+0.1370677,-0.06981837,0.1135923,Staff Expense Claim Procedure.pdf,recursive,Staff Expense Claim Procedure.pdf::0005
+0.31264764,0.16799253,-0.06420617,Student Offers.pdf,recursive,Student Offers.pdf::0000
+0.11468111,0.07145388,-0.044692874,Student Offers.pdf,recursive,Student Offers.pdf::0001
+0.120384455,0.17643054,0.010008872,Student Offers.pdf,recursive,Student Offers.pdf::0002
+0.16070396,-0.002032926,0.02715664,Student Offers.pdf,recursive,Student Offers.pdf::0003
+0.3276857,0.105105475,0.098616585,Student Offers.pdf,recursive,Student Offers.pdf::0004
+0.1561177,0.0392186,-0.24849369,Trainee Pilot Programme.pdf,recursive,Trainee Pilot Programme.pdf::0000
+0.073336676,-0.028999064,-0.28898013,Trainee Pilot Programme.pdf,recursive,Trainee Pilot Programme.pdf::0001
+-0.3884026,-0.15999477,-0.080471456,Trainee Pilot Programme.pdf,recursive,Trainee Pilot Programme.pdf::0002
+-0.06600525,-0.030498207,-0.21178082,Trainee Pilot Programme.pdf,recursive,Trainee Pilot Programme.pdf::0003
+0.018589672,-0.062210876,-0.11826174,Trainee Pilot Programme.pdf,recursive,Trainee Pilot Programme.pdf::0004
+0.36798418,-0.101639256,-0.1769025,Upgrade Your Seat.pdf,recursive,Upgrade Your Seat.pdf::0000
+0.34750262,-0.080027424,-0.22482431,Upgrade Your Seat.pdf,recursive,Upgrade Your Seat.pdf::0001
+0.21263503,-0.047015842,-0.095115595,Upgrade Your Seat.pdf,recursive,Upgrade Your Seat.pdf::0002
+0.3798756,-0.002720904,-0.06704187,Upgrade Your Seat.pdf,recursive,Upgrade Your Seat.pdf::0003
+0.39964777,0.07740609,0.06490669,Upgrade Your Seat.pdf,recursive,Upgrade Your Seat.pdf::0004
+-0.3685329,-0.0016729834,0.32492745,Visa and Passport Requirements Asia.pdf,recursive,Visa and Passport Requirements Asia.pdf::0000
+-0.46045136,0.10005742,0.18598163,Visa and Passport Requirements Asia.pdf,recursive,Visa and Passport Requirements Asia.pdf::0001
+-0.3699725,0.0063142325,0.21573563,Visa and Passport Requirements Asia.pdf,recursive,Visa and Passport Requirements Asia.pdf::0002
+-0.43069687,0.17675741,0.130914,Visa and Passport Requirements Asia.pdf,recursive,Visa and Passport Requirements Asia.pdf::0003
+-0.4523916,0.12412694,0.1784172,Visa and Passport Requirements Asia.pdf,recursive,Visa and Passport Requirements Asia.pdf::0004
+-0.411221,0.007798488,0.25260216,Visa and Passport Requirements Asia.pdf,recursive,Visa and Passport Requirements Asia.pdf::0005
+-0.38282457,0.10280335,0.27494738,Visa and Passport Requirements Asia.pdf,recursive,Visa and Passport Requirements Asia.pdf::0006
+0.32742226,0.1453488,0.19748028,Visa and Passport Requirements Asia.pdf,recursive,Visa and Passport Requirements Asia.pdf::0007
+0.37300047,0.1290615,0.012213085,Web Check-In Guide.pdf,recursive,Web Check-In Guide.pdf::0000
+0.17370841,0.20257008,0.06411541,Web Check-In Guide.pdf,recursive,Web Check-In Guide.pdf::0001
+0.031361274,-0.075101115,-0.04949889,Web Check-In Guide.pdf,recursive,Web Check-In Guide.pdf::0002
+0.29261518,0.026085038,0.09008336,Web Check-In Guide.pdf,recursive,Web Check-In Guide.pdf::0003
+-0.015505192,-0.13410453,0.2731066,Web Check-In Guide.pdf,recursive,Web Check-In Guide.pdf::0004
+0.39183483,0.15582757,0.05060099,Web Check-In Guide.pdf,recursive,Web Check-In Guide.pdf::0005
+0.096727304,0.066493705,-0.22384919,Airbus A350.pdf,semantic,Airbus A350.pdf::0000
+0.12581687,-0.19529046,-0.25048244,Airbus A350.pdf,semantic,Airbus A350.pdf::0001
+0.18277623,-0.09252171,-0.21925971,Airbus A350.pdf,semantic,Airbus A350.pdf::0002
+0.15585299,-0.19095856,-0.32603624,Airbus A350.pdf,semantic,Airbus A350.pdf::0003
+0.130527,-0.1176421,-0.23862973,Airbus A350.pdf,semantic,Airbus A350.pdf::0004
+0.18589805,-0.049671642,-0.2564782,Airbus A350.pdf,semantic,Airbus A350.pdf::0005
+-0.26342726,-0.07410864,-0.2024846,Airbus A380.pdf,semantic,Airbus A380.pdf::0000
+-0.2254567,-0.132057,-0.19860332,Airbus A380.pdf,semantic,Airbus A380.pdf::0001
+0.09536751,-0.23117837,-0.22867535,Airbus A380.pdf,semantic,Airbus A380.pdf::0002
+0.13506845,-0.18646148,-0.27660844,Airbus A380.pdf,semantic,Airbus A380.pdf::0003
+0.11099105,-0.21898894,-0.2977222,Airbus A380.pdf,semantic,Airbus A380.pdf::0004
+-0.075294174,-0.17695491,-0.3052127,Airbus A380.pdf,semantic,Airbus A380.pdf::0005
+-0.08678636,-0.38705343,-0.1838892,Airbus A380.pdf,semantic,Airbus A380.pdf::0006
+-0.26242805,-0.07120847,0.06742873,Airbus A380.pdf,semantic,Airbus A380.pdf::0007
+0.27918547,0.12777671,-0.093566254,Armed Forces Discount Program.pdf,semantic,Armed Forces Discount Program.pdf::0000
+0.14495356,-0.008303665,0.021824002,Armed Forces Discount Program.pdf,semantic,Armed Forces Discount Program.pdf::0001
+0.17378469,-0.033493556,0.10532706,Armed Forces Discount Program.pdf,semantic,Armed Forces Discount Program.pdf::0002
+-0.059575193,0.028312542,0.05474468,Armed Forces Discount Program.pdf,semantic,Armed Forces Discount Program.pdf::0003
+0.12303274,-0.056591794,0.050036315,Armed Forces Discount Program.pdf,semantic,Armed Forces Discount Program.pdf::0004
+-0.11969441,-0.20296948,-0.073911235,Armed Forces Discount Program.pdf,semantic,Armed Forces Discount Program.pdf::0005
+0.3662835,0.1486152,-0.039332647,Armed Forces Discount Program.pdf,semantic,Armed Forces Discount Program.pdf::0006
+0.3202812,0.18910828,-0.1462268,Awards & Recognitions.pdf,semantic,Awards & Recognitions.pdf::0000
+-0.1946723,0.1098495,-0.15355608,Awards & Recognitions.pdf,semantic,Awards & Recognitions.pdf::0001
+-0.2048828,0.050127946,-0.21314386,Awards & Recognitions.pdf,semantic,Awards & Recognitions.pdf::0002
+-0.10322103,0.058895692,-0.1613413,Awards & Recognitions.pdf,semantic,Awards & Recognitions.pdf::0003
+0.39860895,0.11575049,-0.042081233,Awards & Recognitions.pdf,semantic,Awards & Recognitions.pdf::0004
+-0.017041644,0.06397557,-0.0704616,Awards & Recognitions.pdf,semantic,Awards & Recognitions.pdf::0005
+0.33878016,-0.14067318,0.09226322,Baggage Allowance.pdf,semantic,Baggage Allowance.pdf::0000
+0.05999555,-0.28349862,0.063375056,Baggage Allowance.pdf,semantic,Baggage Allowance.pdf::0001
+0.023910362,-0.19167894,0.23426633,Baggage Allowance.pdf,semantic,Baggage Allowance.pdf::0002
+0.36760572,-0.14548564,0.1494176,Baggage Allowance.pdf,semantic,Baggage Allowance.pdf::0003
+-0.20635882,-0.35429132,0.43526843,Baggage Allowance.pdf,semantic,Baggage Allowance.pdf::0004
+0.27494577,-0.15678358,0.36725226,Baggage Allowance.pdf,semantic,Baggage Allowance.pdf::0005
+-0.26242805,-0.07120847,0.06742873,Baggage Allowance.pdf,semantic,Baggage Allowance.pdf::0006
+0.29883057,0.012073039,0.012042536,Boarding Process.pdf,semantic,Boarding Process.pdf::0000
+0.037432734,0.14352238,0.20237832,Boarding Process.pdf,semantic,Boarding Process.pdf::0001
+0.25139704,-0.030370498,0.22946598,Boarding Process.pdf,semantic,Boarding Process.pdf::0002
+0.079942375,0.084369354,0.16262719,Boarding Process.pdf,semantic,Boarding Process.pdf::0003
+0.21425992,-0.0383618,-0.13833344,Boarding Process.pdf,semantic,Boarding Process.pdf::0004
+-0.15406106,-0.05469851,0.008974008,Boarding Process.pdf,semantic,Boarding Process.pdf::0005
+-0.113760576,-0.21342334,0.103071265,Boarding Process.pdf,semantic,Boarding Process.pdf::0006
+0.27237648,-0.09323236,0.036946334,Boarding Process.pdf,semantic,Boarding Process.pdf::0007
+0.30176565,0.08314478,0.19113518,Boarding Process.pdf,semantic,Boarding Process.pdf::0008
+0.101017185,0.030499505,-0.19954003,Boeing 787 Dreamliner.pdf,semantic,Boeing 787 Dreamliner.pdf::0000
+0.060532704,-0.04498783,-0.15656757,Boeing 787 Dreamliner.pdf,semantic,Boeing 787 Dreamliner.pdf::0001
+0.20478155,-0.1997832,-0.20660698,Boeing 787 Dreamliner.pdf,semantic,Boeing 787 Dreamliner.pdf::0002
+0.22113681,-0.19601637,-0.22378455,Boeing 787 Dreamliner.pdf,semantic,Boeing 787 Dreamliner.pdf::0003
+0.17662223,-0.22431181,-0.31276205,Boeing 787 Dreamliner.pdf,semantic,Boeing 787 Dreamliner.pdf::0004
+0.15381803,-0.21683499,-0.23441274,Boeing 787 Dreamliner.pdf,semantic,Boeing 787 Dreamliner.pdf::0005
+0.31502554,0.08436275,-0.115109235,Boeing 787 Dreamliner.pdf,semantic,Boeing 787 Dreamliner.pdf::0006
+0.40433604,0.1919246,0.10260046,Cancel Your Booking.pdf,semantic,Cancel Your Booking.pdf::0000
+0.27414495,0.26283753,0.14103417,Cancel Your Booking.pdf,semantic,Cancel Your Booking.pdf::0001
+0.36739832,0.17414622,0.15107575,Cancel Your Booking.pdf,semantic,Cancel Your Booking.pdf::0002
+-0.07950611,-0.03898627,0.17177346,Cancel Your Booking.pdf,semantic,Cancel Your Booking.pdf::0003
+0.086679116,0.13226742,0.11760574,Cancel Your Booking.pdf,semantic,Cancel Your Booking.pdf::0004
+0.380264,0.09172976,0.04478529,Cancel Your Booking.pdf,semantic,Cancel Your Booking.pdf::0005
+-0.26242805,-0.07120847,0.06742873,Cancel Your Booking.pdf,semantic,Cancel Your Booking.pdf::0006
+0.13755505,0.18436554,-0.2735195,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0000
+0.26199594,0.026596732,-0.2685795,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0001
+-0.10081077,-0.2920202,-0.3721566,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0002
+-0.3912133,0.001363017,-0.2767161,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0003
+0.17496046,0.20203738,-0.1347776,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0004
+-0.05181959,-0.084412165,-0.22660773,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0005
+0.23114997,0.09254208,-0.26059628,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0006
+-0.28769094,-0.1320548,-0.24421975,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0007
+-0.4609261,-0.030020682,-0.30991054,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0008
+-0.3776408,-0.1319609,-0.2505459,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0009
+-0.42145887,-0.27578938,-0.31082737,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0010
+-0.31497255,-0.27775726,-0.10664752,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0011
+-0.44178504,-0.10035279,-0.26188317,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0012
+-0.30421376,-0.3434504,-0.13575242,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0013
+-0.41002262,9.939029e-05,-0.31385338,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0014
+-0.3177239,-0.13707508,-0.27680057,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0015
+-0.45008504,-0.027800983,-0.30894914,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0016
+-0.2453366,-0.279884,-0.17495158,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0017
+-0.42642018,0.041634165,-0.3325302,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0018
+-0.18533826,-0.23958349,-0.26051185,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0019
+-0.4175061,-0.050410584,-0.34383526,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0020
+-0.28024566,-0.23723415,-0.31797838,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0021
+-0.25386757,-0.106413305,-0.29888874,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0022
+-0.40768012,-0.030059598,-0.346115,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0023
+-0.007784526,-0.04798247,-0.29394886,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0024
+-0.3601747,-0.03603428,-0.18142359,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0025
+-0.44749647,-0.014234444,-0.22824007,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0026
+-0.3823246,-0.29232898,-0.19279306,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0027
+-0.45498356,-0.01113784,-0.26287735,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0028
+-0.27272892,-0.29476118,-0.14970084,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0029
+-0.4454574,-0.08442869,-0.19114697,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0030
+0.11038317,-0.17028865,-0.2971267,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0031
+-0.29876766,-0.16654387,-0.26198345,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0032
+-0.31167075,0.29135796,0.03571094,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0033
+-0.34237483,-0.25069463,-0.12554467,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0034
+0.026288185,-0.0954091,-0.27304745,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0035
+0.023886805,-0.26967505,-0.2700688,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0036
+-0.28308192,-0.32149184,-0.22934486,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0037
+0.07032457,-0.08211922,-0.19229792,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0038
+-0.43598485,-0.18801974,-0.09023152,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0039
+-0.36183766,-0.27265212,-0.11366849,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0040
+-0.42101395,-0.12059576,-0.2594391,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0041
+-0.3161519,-0.26876998,-0.14669287,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0042
+-0.21433477,-0.08200512,0.05533575,Careers at CloudWay 24.pdf,semantic,Careers at CloudWay 24.pdf::0043
+0.3453114,0.018752819,-0.115154244,Change Your Seat.pdf,semantic,Change Your Seat.pdf::0000
+0.03753897,0.17036624,0.017451223,Change Your Seat.pdf,semantic,Change Your Seat.pdf::0001
+0.19698691,0.009787454,-0.1393277,Change Your Seat.pdf,semantic,Change Your Seat.pdf::0002
+0.17937465,-0.018948514,-0.08701332,Change Your Seat.pdf,semantic,Change Your Seat.pdf::0003
+0.44144055,0.036343675,-0.13689281,Change Your Seat.pdf,semantic,Change Your Seat.pdf::0004
+0.106246956,0.15997177,0.17673133,Check Your Visa and Passport Requirements.pdf,semantic,Check Your Visa and Passport Requirements.pdf::0000
+-0.2640777,-0.23726851,0.33996853,Check Your Visa and Passport Requirements.pdf,semantic,Check Your Visa and Passport Requirements.pdf::0001
+-0.40496114,0.085475445,0.1358462,Check Your Visa and Passport Requirements.pdf,semantic,Check Your Visa and Passport Requirements.pdf::0002
+-0.45512542,0.060594857,0.094519675,Check Your Visa and Passport Requirements.pdf,semantic,Check Your Visa and Passport Requirements.pdf::0003
+-0.23937191,0.01946346,0.19072288,Check Your Visa and Passport Requirements.pdf,semantic,Check Your Visa and Passport Requirements.pdf::0004
+-0.34692052,0.09117543,0.13114147,Check Your Visa and Passport Requirements.pdf,semantic,Check Your Visa and Passport Requirements.pdf::0005
+-0.3543142,0.072132446,0.17809413,Check Your Visa and Passport Requirements.pdf,semantic,Check Your Visa and Passport Requirements.pdf::0006
+0.053571083,0.19476934,0.219336,Check Your Visa and Passport Requirements.pdf,semantic,Check Your Visa and Passport Requirements.pdf::0007
+0.33443826,-0.0967352,0.003267828,CloudWay 24 – Passenger Rights.pdf,semantic,CloudWay 24 – Passenger Rights.pdf::0000
+0.010709596,-0.10737171,0.086175576,CloudWay 24 – Passenger Rights.pdf,semantic,CloudWay 24 – Passenger Rights.pdf::0001
+-0.101576634,-0.10888847,0.12232132,CloudWay 24 – Passenger Rights.pdf,semantic,CloudWay 24 – Passenger Rights.pdf::0002
+-0.0771002,-0.10049493,0.17346609,CloudWay 24 – Passenger Rights.pdf,semantic,CloudWay 24 – Passenger Rights.pdf::0003
+0.25404128,0.07567404,0.14267829,CloudWay 24 – Passenger Rights.pdf,semantic,CloudWay 24 – Passenger Rights.pdf::0004
+-0.15261598,-0.2490347,0.21165062,CloudWay 24 – Passenger Rights.pdf,semantic,CloudWay 24 – Passenger Rights.pdf::0005
+0.19273128,-0.219404,0.30042836,CloudWay 24 – Passenger Rights.pdf,semantic,CloudWay 24 – Passenger Rights.pdf::0006
+0.0776333,-0.20236838,-0.03802707,CloudWay 24 – Passenger Rights.pdf,semantic,CloudWay 24 – Passenger Rights.pdf::0007
+0.45797962,0.059960086,0.103419416,CloudWay 24 – Passenger Rights.pdf,semantic,CloudWay 24 – Passenger Rights.pdf::0008
+0.36694187,0.0922049,-0.1443395,Co-brand Credit Cards.pdf,semantic,Co-brand Credit Cards.pdf::0000
+0.13093093,-0.0361434,-0.1601082,Co-brand Credit Cards.pdf,semantic,Co-brand Credit Cards.pdf::0001
+0.23018892,-0.017301273,-0.12910393,Co-brand Credit Cards.pdf,semantic,Co-brand Credit Cards.pdf::0002
+0.32447842,0.07070536,0.057233695,Co-brand Credit Cards.pdf,semantic,Co-brand Credit Cards.pdf::0003
+0.3749549,0.09989979,-0.06371961,Co-brand Credit Cards.pdf,semantic,Co-brand Credit Cards.pdf::0004
+0.1548215,-0.033391517,0.021482747,Co-brand Credit Cards.pdf,semantic,Co-brand Credit Cards.pdf::0005
+0.10622089,-0.21737808,0.3985213,Damaged Baggage Policy.pdf,semantic,Damaged Baggage Policy.pdf::0000
+-0.19893938,-0.31441903,0.5086546,Damaged Baggage Policy.pdf,semantic,Damaged Baggage Policy.pdf::0001
+0.26062405,-0.10010753,0.3903386,Damaged Baggage Policy.pdf,semantic,Damaged Baggage Policy.pdf::0002
+0.16717584,-0.12534033,0.43607432,Damaged Baggage Policy.pdf,semantic,Damaged Baggage Policy.pdf::0003
+0.2236061,-0.17316549,0.345885,Damaged Baggage Policy.pdf,semantic,Damaged Baggage Policy.pdf::0004
+0.18463431,-0.14161149,0.49896765,Damaged Baggage Policy.pdf,semantic,Damaged Baggage Policy.pdf::0005
+0.3094907,-0.11143327,0.36498296,Damaged Baggage Policy.pdf,semantic,Damaged Baggage Policy.pdf::0006
+-0.26242805,-0.07120847,0.06742873,Damaged Baggage Policy.pdf,semantic,Damaged Baggage Policy.pdf::0007
+0.15065324,-0.31448916,0.3375263,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0000
+-0.2320046,-0.38734314,0.5100596,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0001
+-0.29963985,-0.3866328,0.4866461,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0002
+-0.22939496,-0.28151706,0.3144578,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0003
+-0.21498929,-0.32094604,0.30524966,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0004
+-0.21353273,-0.32224748,0.34251153,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0005
+-0.2174552,-0.28867427,0.07331252,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0006
+-0.29220298,-0.35969222,0.4186496,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0007
+0.09231563,-0.1848821,0.36472657,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0008
+-0.21918963,-0.061023187,0.092785165,Dangerous Goods Policy.pdf,semantic,Dangerous Goods Policy.pdf::0009
+0.2851995,0.09284232,0.28525504,Delayed Baggage.pdf,semantic,Delayed Baggage.pdf::0000
+0.23130697,-0.051197015,0.32905152,Delayed Baggage.pdf,semantic,Delayed Baggage.pdf::0001
+0.33195987,-0.0046893684,0.21317369,Delayed Baggage.pdf,semantic,Delayed Baggage.pdf::0002
+-0.15827833,-0.07757012,0.47134832,Delayed Baggage.pdf,semantic,Delayed Baggage.pdf::0003
+0.31887886,-0.1199688,0.40077096,Delayed Baggage.pdf,semantic,Delayed Baggage.pdf::0004
+0.24904013,-0.08016437,0.3442598,Delayed Baggage.pdf,semantic,Delayed Baggage.pdf::0005
+-0.26242805,-0.07120847,0.06742873,Delayed Baggage.pdf,semantic,Delayed Baggage.pdf::0006
+0.36107415,-0.08982627,-0.18631868,Employee Free Tickets & Discounts Policy.pdf,semantic,Employee Free Tickets & Discounts Policy.pdf::0000
+0.29776335,0.034186687,-0.012147157,Employee Free Tickets & Discounts Policy.pdf,semantic,Employee Free Tickets & Discounts Policy.pdf::0001
+0.23102774,-0.12760724,-0.22979471,Employee Free Tickets & Discounts Policy.pdf,semantic,Employee Free Tickets & Discounts Policy.pdf::0002
+-0.11293415,-0.23121977,-0.16487226,Employee Free Tickets & Discounts Policy.pdf,semantic,Employee Free Tickets & Discounts Policy.pdf::0003
+0.40584934,0.115179524,-0.12260881,Employee Free Tickets & Discounts Policy.pdf,semantic,Employee Free Tickets & Discounts Policy.pdf::0004
+0.25934866,-0.09306309,0.07868357,Employee Free Tickets & Discounts Policy.pdf,semantic,Employee Free Tickets & Discounts Policy.pdf::0005
+-0.26242805,-0.07120847,0.06742873,Employee Free Tickets & Discounts Policy.pdf,semantic,Employee Free Tickets & Discounts Policy.pdf::0006
+0.24584112,-0.17162941,-0.09979584,Employee Insurance Policy.pdf,semantic,Employee Insurance Policy.pdf::0000
+-0.32355705,-0.31467253,-0.11095068,Employee Insurance Policy.pdf,semantic,Employee Insurance Policy.pdf::0001
+-0.3180242,-0.20040959,2.4589797e-05,Employee Insurance Policy.pdf,semantic,Employee Insurance Policy.pdf::0002
+-0.34287423,-0.36538178,-0.075870134,Employee Insurance Policy.pdf,semantic,Employee Insurance Policy.pdf::0003
+-0.36645374,-0.275811,0.05081448,Employee Insurance Policy.pdf,semantic,Employee Insurance Policy.pdf::0004
+-0.22619392,-0.32088536,0.033213764,Employee Insurance Policy.pdf,semantic,Employee Insurance Policy.pdf::0005
+-0.36181176,-0.16001794,-0.06664467,Employee Insurance Policy.pdf,semantic,Employee Insurance Policy.pdf::0006
+0.34662223,-0.0018915824,-0.00061383477,Employee Insurance Policy.pdf,semantic,Employee Insurance Policy.pdf::0007
+0.37297902,0.11620475,-0.057820037,Feedback or Complaints.pdf,semantic,Feedback or Complaints.pdf::0000
+0.36647764,0.1574441,0.091274664,Feedback or Complaints.pdf,semantic,Feedback or Complaints.pdf::0001
+0.43534866,0.083124585,0.07567719,Feedback or Complaints.pdf,semantic,Feedback or Complaints.pdf::0002
+0.41016567,0.14193346,0.10964956,Feedback or Complaints.pdf,semantic,Feedback or Complaints.pdf::0003
+0.020913491,-0.13573244,0.08856013,Feedback or Complaints.pdf,semantic,Feedback or Complaints.pdf::0004
+0.17230573,0.16631448,0.047723785,Feedback or Complaints.pdf,semantic,Feedback or Complaints.pdf::0005
+-0.048584092,-0.12001094,0.12848015,Feedback or Complaints.pdf,semantic,Feedback or Complaints.pdf::0006
+0.33162293,0.04769385,-0.029262723,Feedback or Complaints.pdf,semantic,Feedback or Complaints.pdf::0007
+0.26338893,0.0034708949,-0.17292282,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0000
+0.019625658,-0.12946355,-0.21197693,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0001
+-0.18723203,-0.13616638,-0.072456695,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0002
+0.12818694,-0.13768311,-0.17707577,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0003
+0.008011156,-0.1236458,-0.17799059,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0004
+0.19678941,-0.14752373,-0.26015854,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0005
+0.070330285,-0.11900341,-0.17798102,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0006
+-0.15558252,-0.1790641,-0.14357263,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0007
+0.25810516,0.16642399,-0.09439014,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0008
+-0.26242805,-0.07120847,0.06742873,Fine-Dining Menus.pdf,semantic,Fine-Dining Menus.pdf::0009
+0.26996687,-0.09080018,0.010151175,Flying with Children.pdf,semantic,Flying with Children.pdf::0000
+-0.07267059,-0.22206502,-0.015616444,Flying with Children.pdf,semantic,Flying with Children.pdf::0001
+-0.2659215,0.053338833,0.06183405,Flying with Children.pdf,semantic,Flying with Children.pdf::0002
+-0.11379753,-0.2966586,0.040478677,Flying with Children.pdf,semantic,Flying with Children.pdf::0003
+-0.03751284,-0.3519575,-0.06931473,Flying with Children.pdf,semantic,Flying with Children.pdf::0004
+-0.051698674,-0.32099548,-0.04217747,Flying with Children.pdf,semantic,Flying with Children.pdf::0005
+-0.18998186,-0.27729747,0.17957306,Flying with Children.pdf,semantic,Flying with Children.pdf::0006
+0.26236978,-0.09558204,-0.287056,Flying with Children.pdf,semantic,Flying with Children.pdf::0007
+0.38358638,0.19656537,-0.03033859,Flying with Children.pdf,semantic,Flying with Children.pdf::0008
+0.36790413,0.24970482,0.020936389,How to Book a Flight.pdf,semantic,How to Book a Flight.pdf::0000
+-0.17647295,0.40361968,0.08094892,How to Book a Flight.pdf,semantic,How to Book a Flight.pdf::0001
+0.27872568,0.00504278,-0.17229663,How to Book a Flight.pdf,semantic,How to Book a Flight.pdf::0002
+0.20334756,0.043667626,-0.056072257,How to Book a Flight.pdf,semantic,How to Book a Flight.pdf::0003
+0.35360292,0.18089072,0.045124665,How to Book a Flight.pdf,semantic,How to Book a Flight.pdf::0004
+0.37988836,0.21752723,-0.05818232,How to Book a Flight.pdf,semantic,How to Book a Flight.pdf::0005
+0.44964308,0.16468944,-0.14793932,How to Earn SkyPoints.pdf,semantic,How to Earn SkyPoints.pdf::0000
+0.23787935,-0.03296764,-0.18135041,How to Earn SkyPoints.pdf,semantic,How to Earn SkyPoints.pdf::0001
+0.42962033,0.062266506,-0.10421403,How to Earn SkyPoints.pdf,semantic,How to Earn SkyPoints.pdf::0002
+0.34699684,0.063741624,-0.09548572,How to Earn SkyPoints.pdf,semantic,How to Earn SkyPoints.pdf::0003
+0.31999162,0.039704703,-0.1834582,How to Earn SkyPoints.pdf,semantic,How to Earn SkyPoints.pdf::0004
+0.33964238,0.09918287,-0.21290714,How to Earn SkyPoints.pdf,semantic,How to Earn SkyPoints.pdf::0005
+0.41870874,0.14551471,-0.06320786,How to Earn SkyPoints.pdf,semantic,How to Earn SkyPoints.pdf::0006
+0.298611,0.20271961,0.014967839,How to Earn SkyPoints.pdf,semantic,How to Earn SkyPoints.pdf::0007
+-0.21918963,-0.061023187,0.092785165,How to Earn SkyPoints.pdf,semantic,How to Earn SkyPoints.pdf::0008
+0.35388312,-0.06517793,-0.17490043,Lounge Access.pdf,semantic,Lounge Access.pdf::0000
+0.18080819,-0.28303096,-0.20667559,Lounge Access.pdf,semantic,Lounge Access.pdf::0001
+0.32516444,-0.13238625,-0.21923602,Lounge Access.pdf,semantic,Lounge Access.pdf::0002
+0.4007026,-0.05470843,-0.10993541,Lounge Access.pdf,semantic,Lounge Access.pdf::0003
+0.15283957,0.15129308,-0.03810725,Lounge Access.pdf,semantic,Lounge Access.pdf::0004
+0.2480577,-0.078317344,-0.16472895,Lounge Access.pdf,semantic,Lounge Access.pdf::0005
+0.27767333,0.2911299,0.13963953,Modify Trip Dates.pdf,semantic,Modify Trip Dates.pdf::0000
+-0.048530933,0.22912033,0.08202125,Modify Trip Dates.pdf,semantic,Modify Trip Dates.pdf::0001
+-0.054795746,0.20361926,0.04153466,Modify Trip Dates.pdf,semantic,Modify Trip Dates.pdf::0002
+0.22680524,0.07918733,0.039367788,Modify Trip Dates.pdf,semantic,Modify Trip Dates.pdf::0003
+0.32729885,0.258612,0.15333883,Modify Trip Dates.pdf,semantic,Modify Trip Dates.pdf::0004
+0.4392538,0.09910835,0.04050007,Modify Trip Dates.pdf,semantic,Modify Trip Dates.pdf::0005
+-0.26242805,-0.07120847,0.06742873,Modify Trip Dates.pdf,semantic,Modify Trip Dates.pdf::0006
+0.15081502,0.43610635,0.031936638,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0000
+-0.34792373,0.5026269,0.0068707964,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0001
+-0.4113086,0.55586475,0.047470775,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0002
+-0.30487573,0.4694485,-0.00018223314,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0003
+-0.06203404,0.40421057,-0.08046225,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0004
+0.037358284,0.46597534,0.04769639,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0005
+-0.34448475,0.4245543,0.0073975204,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0006
+-0.35245773,0.41188544,0.02897273,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0007
+-0.40632457,0.5020538,0.0028955059,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0008
+-0.38704732,0.46113616,0.051305335,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0009
+-0.35840794,0.466514,0.008763296,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0010
+-0.31937024,0.5296207,-0.0021500972,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0011
+0.16897076,0.44106722,0.07662799,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0012
+-0.3540291,0.5034374,0.07821692,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0013
+-0.2956315,0.28456253,0.046506617,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0014
+-0.37334552,0.50956017,0.05863747,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0015
+-0.25210246,0.4290584,0.055063967,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0016
+0.11405041,0.46931145,0.09132272,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0017
+-0.42459252,0.5169325,0.004256242,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0018
+-0.39508685,0.44172117,0.053337518,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0019
+-0.42284107,0.52555335,0.016325207,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0020
+-0.019940967,0.4889076,0.04730741,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0021
+-0.33929896,0.41152892,0.056729395,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0022
+-0.44602147,0.42810693,0.08202768,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0023
+-0.2910064,0.40083086,0.10092546,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0024
+-0.49080494,0.45553306,0.058609687,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0025
+0.034230173,0.46790305,0.14645219,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0026
+-0.2167901,0.20728947,0.026286762,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0027
+-0.42172816,0.5675649,0.0982956,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0028
+-0.35647535,0.37641367,-0.04891787,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0029
+-0.41380113,0.5619553,0.07535909,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0030
+-0.41627786,0.47188178,0.044464055,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0031
+-0.37927246,0.43595403,0.026449101,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0032
+0.10035247,0.45309433,0.081425235,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0033
+-0.40455222,0.38075176,0.05618134,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0034
+-0.44063872,0.43923455,0.074959725,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0035
+-0.42077124,0.37000886,0.055613924,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0036
+-0.38832626,0.38152358,0.06986196,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0037
+0.35068646,0.052126102,-0.22296154,Mumbai Inbound & Outbound Flights.pdf,semantic,Mumbai Inbound & Outbound Flights.pdf::0038
+0.40661547,0.10797165,-0.058256734,Special Assistance.pdf,semantic,Special Assistance.pdf::0000
+0.32283658,0.051036973,0.14886089,Special Assistance.pdf,semantic,Special Assistance.pdf::0001
+-0.14003652,-0.25093567,-0.040484924,Special Assistance.pdf,semantic,Special Assistance.pdf::0002
+-0.18713227,-0.34960052,-0.07128319,Special Assistance.pdf,semantic,Special Assistance.pdf::0003
+-0.19251922,-0.35401928,0.07761909,Special Assistance.pdf,semantic,Special Assistance.pdf::0004
+-0.15326306,-0.31614372,0.3455334,Special Assistance.pdf,semantic,Special Assistance.pdf::0005
+0.3305695,0.05891274,0.17669235,Special Assistance.pdf,semantic,Special Assistance.pdf::0006
+0.21250279,0.1807895,-0.07384709,Special Assistance.pdf,semantic,Special Assistance.pdf::0007
+0.27714148,-0.25017974,0.21923184,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0000
+-0.23087789,-0.37197986,0.39424026,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0001
+0.122950114,-0.21896961,0.13611971,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0002
+-0.24124458,-0.4372886,0.41017038,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0003
+-0.35371044,-0.31912228,0.52057326,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0004
+-0.2978931,-0.3816736,0.39835852,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0005
+0.1239474,-0.103528224,0.3717285,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0006
+0.30114296,0.03395592,0.24238952,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0007
+0.1113256,-0.17141017,0.4450081,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0008
+-0.21918963,-0.061023187,0.092785165,Special Baggage Policy.pdf,semantic,Special Baggage Policy.pdf::0009
+0.20791642,-0.106711,-0.12584756,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0000
+0.021526609,0.084716655,-0.10683696,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0001
+0.23148662,0.012207963,-0.027706003,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0002
+0.23162402,0.067550436,0.017744582,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0003
+-0.09740685,-0.1492991,-0.12533332,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0004
+0.17917402,-0.0659264,0.06896171,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0005
+0.07083812,-0.1571021,0.009389175,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0006
+-0.26242805,-0.07120847,0.06742873,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,Staff (Pilots and Cabin Crew) Cab Policy.pdf::0007
+0.22894566,-0.16176692,-0.17266902,Staff Accommodation Policy.pdf,semantic,Staff Accommodation Policy.pdf::0000
+-0.038268052,-0.19535227,-0.2590976,Staff Accommodation Policy.pdf,semantic,Staff Accommodation Policy.pdf::0001
+-0.009288906,-0.107147425,-0.045583878,Staff Accommodation Policy.pdf,semantic,Staff Accommodation Policy.pdf::0002
+-0.081100486,-0.26706225,-0.17052361,Staff Accommodation Policy.pdf,semantic,Staff Accommodation Policy.pdf::0003
+0.027459707,-0.20467162,-0.08572646,Staff Accommodation Policy.pdf,semantic,Staff Accommodation Policy.pdf::0004
+0.14836498,0.024333322,-0.108707264,Staff Accommodation Policy.pdf,semantic,Staff Accommodation Policy.pdf::0005
+-0.06793665,-0.23026814,-0.10019595,Staff Accommodation Policy.pdf,semantic,Staff Accommodation Policy.pdf::0006
+-0.26242805,-0.07120847,0.06742873,Staff Accommodation Policy.pdf,semantic,Staff Accommodation Policy.pdf::0007
+0.21131484,-0.22241518,0.033495124,Staff Expense Claim Procedure.pdf,semantic,Staff Expense Claim Procedure.pdf::0000
+-0.24902546,-0.31422776,0.036516096,Staff Expense Claim Procedure.pdf,semantic,Staff Expense Claim Procedure.pdf::0001
+-0.38634336,-0.29117253,0.09696224,Staff Expense Claim Procedure.pdf,semantic,Staff Expense Claim Procedure.pdf::0002
+0.18361336,-0.010973938,0.1939894,Staff Expense Claim Procedure.pdf,semantic,Staff Expense Claim Procedure.pdf::0003
+-0.11951825,-0.18566416,0.13709833,Staff Expense Claim Procedure.pdf,semantic,Staff Expense Claim Procedure.pdf::0004
+0.208811,-0.10889248,0.102134675,Staff Expense Claim Procedure.pdf,semantic,Staff Expense Claim Procedure.pdf::0005
+-0.26242805,-0.07120847,0.06742873,Staff Expense Claim Procedure.pdf,semantic,Staff Expense Claim Procedure.pdf::0006
+0.3364297,0.17306966,-0.087259755,Student Offers.pdf,semantic,Student Offers.pdf::0000
+0.18054847,-0.011023283,-0.057375282,Student Offers.pdf,semantic,Student Offers.pdf::0001
+-0.17395796,0.05416476,-0.021846522,Student Offers.pdf,semantic,Student Offers.pdf::0002
+0.2626513,0.1699121,-0.052057043,Student Offers.pdf,semantic,Student Offers.pdf::0003
+0.15998167,0.00090780924,0.02662492,Student Offers.pdf,semantic,Student Offers.pdf::0004
+0.3276857,0.105105475,0.098616585,Student Offers.pdf,semantic,Student Offers.pdf::0005
+0.24310577,0.05650799,-0.26615474,Trainee Pilot Programme.pdf,semantic,Trainee Pilot Programme.pdf::0000
+0.098886676,-0.050263233,-0.33150575,Trainee Pilot Programme.pdf,semantic,Trainee Pilot Programme.pdf::0001
+-0.35801885,-0.080055244,-0.07698169,Trainee Pilot Programme.pdf,semantic,Trainee Pilot Programme.pdf::0002
+-0.22416294,-0.12596625,-0.13123938,Trainee Pilot Programme.pdf,semantic,Trainee Pilot Programme.pdf::0003
+-0.30095148,-0.25857905,-0.050446894,Trainee Pilot Programme.pdf,semantic,Trainee Pilot Programme.pdf::0004
+0.10479334,0.0049455203,-0.13853358,Trainee Pilot Programme.pdf,semantic,Trainee Pilot Programme.pdf::0005
+-0.26242805,-0.07120847,0.06742873,Trainee Pilot Programme.pdf,semantic,Trainee Pilot Programme.pdf::0006
+0.23642096,-0.027553365,0.12637357,Travelling with Pets.pdf,semantic,Travelling with Pets.pdf::0000
+0.20194316,-0.053870004,0.25230163,Travelling with Pets.pdf,semantic,Travelling with Pets.pdf::0001
+-0.24206458,-0.21796311,0.10961624,Travelling with Pets.pdf,semantic,Travelling with Pets.pdf::0002
+-0.28293052,-0.21466398,0.2711811,Travelling with Pets.pdf,semantic,Travelling with Pets.pdf::0003
+0.06670804,-0.27303454,0.1501464,Travelling with Pets.pdf,semantic,Travelling with Pets.pdf::0004
+-0.0345569,-0.11907452,0.11887624,Travelling with Pets.pdf,semantic,Travelling with Pets.pdf::0005
+0.047463715,-0.09705717,0.25095117,Travelling with Pets.pdf,semantic,Travelling with Pets.pdf::0006
+0.42602864,0.07968758,-0.0053246063,Travelling with Pets.pdf,semantic,Travelling with Pets.pdf::0007
+0.36798418,-0.101639256,-0.1769025,Upgrade Your Seat.pdf,semantic,Upgrade Your Seat.pdf::0000
+0.3511808,-0.11257499,-0.24729851,Upgrade Your Seat.pdf,semantic,Upgrade Your Seat.pdf::0001
+0.17565025,-0.04477479,-0.10747878,Upgrade Your Seat.pdf,semantic,Upgrade Your Seat.pdf::0002
+0.42352867,0.05631186,-0.013858278,Upgrade Your Seat.pdf,semantic,Upgrade Your Seat.pdf::0003
+0.054585107,-0.13937654,-0.025822248,Upgrade Your Seat.pdf,semantic,Upgrade Your Seat.pdf::0004
+0.379198,0.17416416,0.03194627,Upgrade Your Seat.pdf,semantic,Upgrade Your Seat.pdf::0005
+-0.26242805,-0.07120846,0.06742874,Upgrade Your Seat.pdf,semantic,Upgrade Your Seat.pdf::0006
+-0.3685329,-0.001672974,0.32492745,Visa and Passport Requirements Asia.pdf,semantic,Visa and Passport Requirements Asia.pdf::0000
+-0.44834292,0.10473656,0.19180962,Visa and Passport Requirements Asia.pdf,semantic,Visa and Passport Requirements Asia.pdf::0001
+-0.43441153,0.08341188,0.20833296,Visa and Passport Requirements Asia.pdf,semantic,Visa and Passport Requirements Asia.pdf::0002
+-0.44982183,0.1271088,0.16542892,Visa and Passport Requirements Asia.pdf,semantic,Visa and Passport Requirements Asia.pdf::0003
+-0.4126295,0.19602366,0.16885115,Visa and Passport Requirements Asia.pdf,semantic,Visa and Passport Requirements Asia.pdf::0004
+-0.40035424,0.07499804,0.24528283,Visa and Passport Requirements Asia.pdf,semantic,Visa and Passport Requirements Asia.pdf::0005
+-0.4218133,0.12978166,0.2920015,Visa and Passport Requirements Asia.pdf,semantic,Visa and Passport Requirements Asia.pdf::0006
+0.2788968,0.12812097,0.23168972,Visa and Passport Requirements Asia.pdf,semantic,Visa and Passport Requirements Asia.pdf::0007
+0.33398056,0.11768239,0.06633862,Visa and Passport Requirements Asia.pdf,semantic,Visa and Passport Requirements Asia.pdf::0008
+0.36791062,0.1253718,0.02333046,Web Check-In Guide.pdf,semantic,Web Check-In Guide.pdf::0000
+0.022862604,0.06192281,0.007900021,Web Check-In Guide.pdf,semantic,Web Check-In Guide.pdf::0001
+0.2900118,0.22099465,0.10988239,Web Check-In Guide.pdf,semantic,Web Check-In Guide.pdf::0002
+0.02177362,-0.089535005,-0.12573647,Web Check-In Guide.pdf,semantic,Web Check-In Guide.pdf::0003
+0.29261518,0.026085036,0.090083376,Web Check-In Guide.pdf,semantic,Web Check-In Guide.pdf::0004
+-0.028102366,-0.14740074,0.28259376,Web Check-In Guide.pdf,semantic,Web Check-In Guide.pdf::0005
+0.39054945,0.17319722,0.08221656,Web Check-In Guide.pdf,semantic,Web Check-In Guide.pdf::0006

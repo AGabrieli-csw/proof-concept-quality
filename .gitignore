@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambienti virtuali
+venv/
+.venv/
+env/
+
+# Configurazioni locali e segreti
+.env
+.env.*
+!.env.example
+
+# Database e file SQLite temporanei
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Cache e test
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# File generati dal sistema operativo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,178 @@
+.trend-card {
+    background: #ffffff;
+    border: 1px solid var(--border-subtle, #e2e8f0);
+    border-radius: 16px;
+    padding: 1.75rem 2rem;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+    width: 100%;
+}
+
+.trend-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.trend-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #2563eb;
+    margin-bottom: 0.35rem;
+}
+
+.trend-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0 0 0.3rem 0;
+    letter-spacing: -0.01em;
+}
+
+.trend-subtitle {
+    font-size: 0.88rem;
+    color: #64748b;
+    margin: 0;
+    line-height: 1.45;
+}
+
+.trend-empty-state {
+    padding: 3rem 1.5rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+}
+
+.trend-empty-state[hidden], .trend-chart-wrapper[hidden] {
+    display: none;
+}
+
+.empty-icon-wrapper {
+    width: 64px;
+    height: 64px;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.85rem;
+    margin-bottom: 1.15rem;
+    border: 1px solid #dbeafe;
+}
+
+.empty-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.45rem;
+}
+
+.empty-text {
+    font-size: 0.88rem;
+    color: #64748b;
+    max-width: 520px;
+    line-height: 1.5;
+    margin-bottom: 1.35rem;
+}
+
+.btn-empty-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 0.55rem 1.25rem;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    transition: all 0.2s ease;
+}
+
+.btn-empty-action:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+}
+
+.trend-chart-wrapper {
+    width: 100%;
+}
+
+.trend-chart-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.85rem;
+}
+
+.trend-chart-controls label {
+    flex: 0 0 auto;
+    color: #64748b;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.trend-chart-controls select {
+    width: auto;
+    min-width: 12rem;
+    max-width: min(22rem, 55vw);
+}
+
+.trend-chart-controls strong {
+    margin-left: auto;
+    color: #0f172a;
+    font-size: 1.15rem;
+}
+
+.chart-canvas-container {
+    position: relative;
+    height: 320px;
+    width: 100%;
+}
+
+.trend-chart-footer {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #f1f5f9;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 575.98px) {
+    .trend-card {
+        padding: 1.1rem;
+    }
+
+    .trend-card-header {
+        flex-direction: column;
+    }
+
+    .trend-chart-controls {
+        flex-wrap: wrap;
+    }
+
+    .trend-chart-controls select {
+        flex: 1 1 100%;
+        max-width: none;
+    }
+
+    .trend-chart-controls strong {
+        margin-left: 0;
+    }
+}

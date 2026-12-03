@@ -1,0 +1,342 @@
+{% extends "layout.html" %}
+
+{% block style %}
+    <link rel="stylesheet" href="/static/css/help.css">
+{% endblock %}
+
+{% block title %}La guida{% endblock %}
+
+{% block contents %}
+    <main class="page-content">
+        <header class="doc-header mb-4">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-lg-8">
+                    <div class="intro-pill-badge mb-2">
+                        <i class="bi bi-journal-code"></i>
+                        <span>Knowledge Quality Framework · Specifiche Tecniche</span>
+                    </div>
+                    <h1 class="display-6 fw-bold text-dark mb-2">Guida e <span>Documentazione Operativa</span></h1>
+                    <p class="lead text-secondary mb-0">Manuale metodologico per la piattaforma, per l'interpretazione degli indici e la gestione del patrimonio documentale.</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="row g-4">
+            <div class="col-12 col-xl-3">
+                <nav class="doc-nav-card sticky-top" style="top: 90px; z-index: 10;">
+                    <span class="doc-nav-title">Indice della Pagina</span>
+                    <ul class="doc-nav-list list-unstyled m-0">
+                        <li><a href="#pipeline" class="doc-nav-link active"><i class="bi bi-diagram-3"></i> Pipeline di Misura</a></li>
+                        <li><a href="#metrics-logic" class="doc-nav-link"><i class="bi bi-calculator"></i> Logica delle Metriche</a></li>
+                        <li><a href="#thresholds" class="doc-nav-link"><i class="bi bi-sliders"></i> Calibrazione Soglie</a></li>
+                        <li><a href="#remediation" class="doc-nav-link"><i class="bi bi-tools"></i> Esempi di contromisure</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="col-12 col-xl-9">
+                <section id="pipeline" class="doc-card mb-4">
+                    <div class="doc-card-header">
+                        <div class="doc-badge badge-blue"><i class="bi bi-diagram-3"></i></div>
+                        <div>
+                            <span class="doc-section-num">Capitolo 01</span>
+                            <h2 class="doc-section-title">Flusso del Motore di Analisi</h2>
+                        </div>
+                    </div>
+                    <div class="doc-card-body">
+                        <p class="text-secondary mb-3">Il framework valuta la conoscenza prima dell'ingestione all'interno del VectorDB o a intervalli periodici sui 
+                            dati di esercizio, secondo un percorso a quattro stadi:</p>
+                        <div class="doc-steps">
+                            <div class="doc-step-item">
+                                <span class="step-num">1</span>
+                                <strong>Ingestion &amp; Chunking</strong>
+                                <p>Segmentazione dei documenti (strategie: Fixed, Recursive, Semantic) e pulizia dei metadati.</p>
+                            </div>
+                            <div class="doc-step-item">
+                                <span class="step-num">2</span>
+                                <strong>Embedding &amp; Spazio Latente</strong>
+                                <p>Rappresentazione semantica, calcolo delle distanze coseno e dimensionality reduction (PCA).</p>
+                            </div>
+                            <div class="doc-step-item">
+                                <span class="step-num">3</span>
+                                <strong>Clustering &amp; Copertura</strong>
+                                <p>K-Means non supervisionato con validazione silhouette per isolare i temi aziendali.</p>
+                            </div>
+                            <div class="doc-step-item">
+                                <span class="step-num">4</span>
+                                <strong>LLM-as-a-Judge</strong>
+                                <p>Verifica logica delle coppie candidate con LLM per rilevare contraddizioni e ambiguità.</p>
+                            </div>
+                            <div class="doc-step-item">
+                                <span class="step-num">5</span>
+                                <strong>Qualità &amp; Integrità Chunk</strong>
+                                <p>Valutazione di autocoerenza semantica, distribuzione delle lunghezze e rilevamento di troncamenti o frammenti orfani.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="metrics-logic" class="doc-card mb-4">
+                    <div class="doc-card-header">
+                        <div class="doc-badge badge-emerald"><i class="bi bi-calculator"></i></div>
+                        <div>
+                            <span class="doc-section-num">Capitolo 02</span>
+                            <h2 class="doc-section-title">Metodologia di Calcolo</h2>
+                        </div>
+                    </div>
+                    <div class="doc-card-body">
+                        <div class="doc-subitem mb-4">
+                            <h4 class="subitem-title"><i class="bi bi-pie-chart text-primary me-2"></i>Copertura Tematica</h4>
+                            <p class="text-secondary mb-2">La copertura di un'area tematica <var>a</var> è determinata dal rapporto tra i frammenti presenti nel cluster e i frammenti complessivi analizzati:</p>
+                            <div class="code-math-box">
+                                <span class="math-formula">
+                                    <var>C</var><sub>cluster</sub>(<var>k</var>) = 
+                                    <span class="math-frac">
+                                        <span class="num">|<var>C<sub>k</sub></var>|</span>
+                                        <span class="den"><var>N</var></span>
+                                    </span>
+                                </span>
+                                <span class="math-formula">
+                                    <var>C</var><sub>area</sub>(<var>a</var>) = 
+                                    <span class="math-frac">
+                                        <span class="num">|<var>T</var><sub>cop</sub>(<var>a</var>)|</span>
+                                        <span class="den">|<var>T</var><sub>att</sub>(<var>a</var>)|</span>
+                                    </span>
+                                </span>
+                            </div>
+                            <small class="text-muted">Un'area con valore inferiore alla soglia impostata viene marcata come <strong>sottorappresentata</strong> (potenziale buco tematico).</small>
+                        </div>
+
+                        <div class="doc-subitem mb-4">
+                            <h4 class="subitem-title"><i class="bi bi-files text-danger me-2"></i>Ridondanza</h4>
+                            <p class="text-secondary mb-2">Quota di frammenti appartenenti a gruppi di quasi-duplicati con similarità coseno superiore a <var>τ<sub>rid</sub></var>:</p>
+                            <div class="code-math-box">
+                                <span class="math-formula">
+                                    <var>β<sub>i</sub></var> =
+                                    <span class="math-cases">
+                                        <span class="case-row">
+                                            <span>1</span>
+                                            <span>se &exist; <var>j</var> &ne; <var>i</var> : sim(<var>c<sub>i</sub></var>, <var>c<sub>j</sub></var>) &ge; <var>τ</var><sub>rid</sub></span>
+                                        </span>
+                                        <span class="case-row">
+                                            <span>0</span>
+                                            <span>altrimenti</span>
+                                        </span>
+                                    </span>
+                                </span>
+                                <span class="math-formula">
+                                    <var>R</var> = 
+                                    <span class="math-frac">
+                                        <span class="num">1</span>
+                                        <span class="den"><var>N</var></span>
+                                    </span>
+                                    <span class="math-sum">
+                                        <span class="upper"><var>N</var></span>
+                                        <span class="symbol">&sum;</span>
+                                        <span class="lower"><var>i</var>=1</span>
+                                    </span>
+                                    <var>β<sub>i</sub></var>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="doc-subitem mb-4">
+                            <h4 class="subitem-title"><i class="bi bi-shuffle text-warning me-2"></i>Coerenza informativa</h4>
+                            <p class="text-secondary mb-2">Complementare del tasso di contraddizione verificato dal modello linguistico sulle coppie con similarità <var>&ge; τ<sub>coe</sub></var>:</p>
+                            <div class="code-math-box">
+                                <div class="formulas-group">
+                                    <span class="math-formula">
+                                        <var>P<sub>τ</sub></var> = { (<var>c<sub>i</sub></var>, <var>c<sub>j</sub></var>) &mid; <var>i</var> &lt; <var>j</var>, sim(<var>c<sub>i</sub></var>, <var>c<sub>j</sub></var>) &ge; <var>τ</var><sub>coe</sub>, <var>c<sub>i</sub></var> &ne; <var>c<sub>j</sub></var> }
+                                    </span>
+                                    <span class="math-formula">
+                                        <var>δ<sub>ij</sub></var> =
+                                        <span class="math-cases">
+                                            <span class="case-row">
+                                                <span>1</span>
+                                                <span>se <var>y<sub>ij</sub></var> = "contraddizione"</span>
+                                            </span>
+                                            <span class="case-row">
+                                                <span>0</span>
+                                                <span>altrimenti</span>
+                                            </span>
+                                        </span>
+                                    </span>
+                                    <span class="math-formula">
+                                        Coerenza = 1 &minus; 
+                                        <span class="math-frac">
+                                            <span class="num">1</span>
+                                            <span class="den">|<var>P'</var><sub>τ</sub>|</span>
+                                        </span>
+                                        <span class="math-sum">
+                                            <span class="upper">&nbsp;</span>
+                                            <span class="symbol">&sum;</span>
+                                            <span class="lower">(<var>i</var>,<var>j</var>) &isin; <var>P'</var><sub>τ</sub></span>
+                                        </span>
+                                        <var>δ<sub>ij</sub></var>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="doc-subitem mb-4">
+                            <h4 class="subitem-title"><i class="bi bi-scissors text-warning me-2"></i>Coerenza informativa</h4>
+                            <p class="text-secondary mb-2">Tasso di informazioni troncate o incomplete</p>
+                            <div class="code-math-box">
+                                <div class="formulas-group">
+                                    <span class="math-formula">
+                                        <var>&lambda;<sub>i</sub></var> =
+                                        <span class="math-cases">
+                                            <span class="case-row">
+                                                <span>1</span>
+                                                <span>se <var>L</var>(<var>c<sub>i</sub></var>) &lt; <var>l</var><sub>min</sub> &or; <var>L</var>(<var>c<sub>i</sub></var>) &gt; <var>l</var><sub>max</sub></span>
+                                            </span>
+                                            <span class="case-row">
+                                                <span>0</span>
+                                                <span>altrimenti</span>
+                                            </span>
+                                        </span>
+                                    </span>
+                                    <span class="math-formula">
+                                        <var>S<sub>l</sub></var> = 
+                                        <span class="math-frac">
+                                            <span class="num">1</span>
+                                            <span class="den"><var>N</var></span>
+                                        </span>
+                                        <span class="math-sum">
+                                            <span class="upper"><var>N</var></span>
+                                            <span class="symbol">&sum;</span>
+                                            <span class="lower"><var>i</var>=1</span>
+                                        </span>
+                                        <var>&lambda;<sub>i</sub></var>
+                                    </span>
+                                    <span class="math-formula">
+                                        <var>&delta;<sub>i</sub></var> &isin; {0, 1}
+                                    </span>
+                                    <span class="math-formula">
+                                        <var>S<sub>t</sub></var> = 
+                                        <span class="math-frac">
+                                            <span class="num">1</span>
+                                            <span class="den"><var>N</var></span>
+                                        </span>
+                                        <span class="math-sum">
+                                            <span class="upper"><var>N</var></span>
+                                            <span class="symbol">&sum;</span>
+                                            <span class="lower"><var>i</var>=1</span>
+                                        </span>
+                                        <var>&delta;<sub>i</sub></var>
+                                    </span>
+                                    <span class="math-formula">
+                                        <var>S</var> = 1 &minus; (<var>w</var><sub>1</sub> &sdot; <var>S<sub>l</sub></var> + <var>w</var><sub>2</sub> &sdot; <var>S<sub>t</sub></var>)
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="thresholds" class="doc-card mb-4">
+                    <div class="doc-card-header">
+                        <div class="doc-badge badge-amber"><i class="bi bi-sliders"></i></div>
+                        <div>
+                            <span class="doc-section-num">Capitolo 03</span>
+                            <h2 class="doc-section-title">Valori di Riferimento e Calibrazione</h2>
+                        </div>
+                    </div>
+                    <div class="doc-card-body">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle custom-doc-table m-0">
+                                <thead>
+                                    <tr>
+                                        <th>Parametro</th><th>Default</th><th>Range Accettabile</th><th>Impatto sul Modello RAG</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Soglia Ridondanza (<var>τ<sub>rid</sub></var>)</strong></td>
+                                        <td><span class="badge bg-light text-dark border">0.92</span></td>
+                                        <td>0.88 &ndash; 0.95</td>
+                                        <td>Evita che il retriever sprechi la context window con versioni fotocopia.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Soglia Candidati (<var>τ<sub>cand</sub></var>)</strong></td>
+                                        <td><span class="badge bg-light text-dark border">0.85</span></td>
+                                        <td>0.80 &ndash; 0.90</td>
+                                        <td>Isola le coppie con argomenti affini da sottoporre a validazione LLM-as-a-judge.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Minimo Caratteri Utili</strong></td>
+                                        <td><span class="badge bg-light text-dark border">40</span></td>
+                                        <td>30 &ndash; 80</td>
+                                        <td>Scarta intestazioni, pié di pagina orfani e rumore di conversione PDF.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Target Silhouette Cluster</strong></td>
+                                        <td><span class="badge bg-light text-dark border">&ge; 0.25</span></td>
+                                        <td>0.20 &ndash; 1.00</td>
+                                        <td>Indica separazione semantica tra i temi della knowledge base.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="remediation" class="doc-card mb-4">
+                    <div class="doc-card-header">
+                        <div class="doc-badge badge-purple"><i class="bi bi-tools"></i></div>
+                        <div>
+                            <span class="doc-section-num">Capitolo 04</span>
+                            <h2 class="doc-section-title">Esempi di Azioni Correttive</h2>
+                        </div>
+                    </div>
+                    <div class="doc-card-body">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <div class="remediation-item">
+                                    <span class="remediation-icon text-danger"><i class="bi bi-exclamation-octagon"></i></span>
+                                    <div>
+                                        <strong class="text-dark">Rilevata Contraddizione tra Documenti</strong>
+                                        <p class="text-muted small mb-2">Due policy o manuali affermano regole discordanti sullo stesso processo.</p>
+                                        <span class="remediation-fix"><strong>Possibile azione:</strong> Archiviare la versione precedente o inserire disclaimer di validità temporale.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <div class="remediation-item">
+                                    <span class="remediation-icon text-warning"><i class="bi bi-pie-chart"></i></span>
+                                    <div>
+                                        <strong class="text-dark">Area Tematica Sottorappresentata</strong>
+                                        <p class="text-muted small mb-2">Un cluster ha meno chunk della soglia minima richiesta.</p>
+                                        <span class="remediation-fix"><strong>Possibile azione:</strong> Integrare alcuni documenti specifici o accorpare l'argomento al tema genitore.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <div class="remediation-item">
+                                    <span class="remediation-icon text-info"><i class="bi bi-files"></i></span>
+                                    <div>
+                                        <strong class="text-dark">Elevata Ridondanza (<var>R</var> &gt; 15%)</strong>
+                                        <p class="text-muted small mb-2">Presenza di documenti duplicati, bozze multiple o sezioni ripetute nel corpus.</p>
+                                        <span class="remediation-fix"><strong>Possibile azione:</strong> Filtrare i near-duplicate in fase di ingestion o rimuovere le revisioni preliminari dei file.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <div class="remediation-item">
+                                    <span class="remediation-icon text-secondary"><i class="bi bi-scissors"></i></span>
+                                    <div>
+                                        <strong class="text-dark">Frammentazione Eccessiva dei Chunk</strong>
+                                        <p class="text-muted small mb-2">Chunk con scarsa autoconsistenza, troncati a metà frase o orfani.</p>
+                                        <span class="remediation-fix"><strong>Possibile azione:</strong> Adottare una strategia di chunking recorsivo o semantico, aumentando il context overlap.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+{% endblock %}

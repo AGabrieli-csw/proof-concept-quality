@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="/static/images/icon.png" type="image/x-icon">
+        <title>KB Framework - {% block title %}{% endblock %}</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="/static/css/sidebar.css">
+        <link rel="stylesheet" href="/static/css/topbar.css">
+        <link rel="stylesheet" href="/static/css/assistant.css">
+        <link rel="stylesheet" href="/static/css/search.css">
+        <link rel="stylesheet" href="/static/css/wheel.css">
+        {% block style %}{% endblock %}
+    </head>
+    <body class="dashboard-body">
+        <div class="app-container">
+            <aside class="sidebar">
+                <div class="sidebar-brand"><i class="bi bi-shield-check"></i><span>KB Framework</span></div>
+
+                <div class="sidebar-menu">
+                    <span class="sidebar-section-title"><i class="bi bi-compass"></i> Navigazione</span>
+                    <a href="/" class="nav-item active"><i class="bi bi-house-door-fill"></i> Dashboard</a>
+                    <a type="button" class="nav-item border-0 bg-transparent w-100 text-start" id="openWheelBtn"><i class="bi bi-vinyl-fill"></i> Gira la ruota</a>
+                    <a href="/dimension" class="nav-item"><i class="bi bi-award-fill"></i> Dimensioni & Metriche</a>
+                    <a href="/contents" class="nav-item" id="contentsLink"><i class="bi bi-check2-circle"></i> Contenuto</a>
+                    <a href="/segmentation" class="nav-item"><i class="bi bi-scissors"></i> Segmentazione</a>
+                    <a href="/help" class="nav-item"><i class="bi bi-patch-question-fill"></i> Help</a>
+                    
+                    <span class="sidebar-section-title mt-4"><i class="bi bi-tools"></i> Strumenti Usati</span>
+                    <div class="tool-box">
+                        <i class="bi bi-vector-pen text-primary"></i>
+                        <div class="tool-meta">
+                            <strong>Embedding Vettoriale</strong>
+                            <small>Similarità Coseno &amp; Indici</small>
+                            <small>HuggingFace &amp; Sentence-Transformers</small>
+                        </div>
+                    </div>
+                    <div class="tool-box">
+                        <i class="bi bi-diagram-3 text-info"></i>
+                        <div class="tool-meta">
+                            <strong>Clustering &amp; PCA 3D</strong>
+                            <small>K-Means &amp; Spazio Semantico</small>
+                            <small>Scikit-Learn</small>
+                        </div>
+                    </div>
+                    <div class="tool-box">
+                        <i class="bi bi-cpu text-warning"></i>
+                        <div class="tool-meta">
+                            <strong>LLM as a Judge</strong>
+                            <small>Verifica Contraddizioni &amp; Assistente virtuale</small>
+                            <small>Qwen2.5 &amp; Llama 3.1</small>
+                        </div>
+                    </div>
+                    <div class="tool-box">
+                        <i class="bi bi-file-earmark-ruled text-secondary"></i>
+                        <div class="tool-meta">
+                            <strong>Chunking Engine</strong>
+                            <small>Fixed · Recursive · Semantic</small>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <dialog id="kbWheelDialog" class="kb-wheel-dialog">
+                <div class="kb-wheel-header">
+                    <div>
+                        <strong><i class="bi bi-vinyl-fill me-1"></i> La ruota della Knowledge Base</strong>
+                        <div class="small text-muted">Gira la ruota e scopri cosa ti aspetta!</div>
+                    </div>
+                    <button type="button" class="btn-close" id="closeWheelBtn" aria-label="Chiudi"></button>
+                </div>
+
+                <div class="kb-wheel-stage">
+                    <div class="kb-wheel-pointer" aria-hidden="true"></div>
+                    <canvas id="kbWheelCanvas" width="280" height="280"></canvas>
+                </div>
+
+                <div id="kbWheelResult" class="kb-wheel-result" hidden>
+                    <div class="fw-semibold" id="kbWheelResultTitle"></div>
+                    <div class="small text-muted mt-1" id="kbWheelResultDesc"></div>
+                    <div class="mt-2" id="kbWheelResultAction"></div>
+                </div>
+
+                <div class="kb-wheel-footer">
+                    <button type="button" class="btn btn-primary w-100" id="spinWheelBtn" style="background-color: #35776d; border-color: #35776d;">
+                        <i class="bi bi-arrow-repeat me-1"></i> Gira la ruota
+                    </button>
+                </div>
+            </dialog>
+
+            <div class="main-wrapper">
+                <header class="topbar">
+                    <div class="search-box" id="globalSearch">
+                        <form id="globalSearchForm" role="search">
+                            <i class="bi bi-search" aria-hidden="true"></i>
+                            <input type="search" class="form-control" id="globalSearchInput"
+                                   placeholder="Cerca nei documenti..." aria-label="Cerca nei documenti della Knowledge Base"
+                                   aria-controls="globalSearchResults" autocomplete="off" minlength="2">
+                        </form>
+                        <div class="search-results" id="globalSearchResults" role="region" aria-label="Risultati della ricerca" aria-live="polite" hidden></div>
+                    </div>
+
+                    <div class="topbar-actions">
+                        <div class="system-status"><span class="dot-live"></span><span class="status-text">Pipeline Ready</span></div>
+                        
+                        <a href="/help" class="action-btn" title="Documentazione"><i class="bi bi-question-circle"></i><span class="badge-count"></span></a>
+                    </div>
+                </header>
+
+                <main class="page-content">
+                    {% block contents %}{% endblock %}
+                </main>
+
+                <div class="chat-widget-container">
+                    <div class="chat-popup" id="chatPopup" inert>
+                        <div class="chat-header">
+                            <div class="chat-header-info">
+                                <div class="chat-avatar"><i class="bi bi-robot"></i></div>
+                                <div>
+                                    <h6 class="chat-title mb-0">KOBY</h6>
+                                    <small class="chat-status"><span class="status-pulse"></span>Online · Pronto a rispondere</small>
+                                </div>
+                            </div>
+                            <button type="button" class="btn-chat-close" id="chatCloseBtn" aria-label="Chiudi chat"><i class="bi bi-x-lg"></i></button>
+                        </div>
+
+                        <div class="chat-messages" id="chatMessages">
+                            <div class="chat-bubble assistant">
+                                <div class="bubble-sender">Koby</div>
+                                <div class="bubble-text">Ciao! Sono Koby, la tua guida per questa Knowledge Base. Chiedimi pure informazioni sui documenti o sulle metriche di qualità!</div>
+                                <span class="bubble-time">Adesso</span>
+                            </div>
+                        </div>
+
+                        <form class="chat-input-area" id="chatWidgetForm" onsubmit="event.preventDefault();">
+                            <div class="chat-input-wrapper">
+                                <input type="text" id="chatWidgetInput" class="form-control" placeholder="Chiedi a Koby..." autocomplete="off">
+                                <button type="submit" class="btn-chat-submit" id="chatSendBtn" aria-label="Invia messaggio"><i class="bi bi-send-fill"></i></button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <button type="button" class="chat-fab-btn" id="chatFabBtn" aria-label="Chiedi a Koby" aria-expanded="false" style="width: auto; padding: 0 18px; border-radius: 50px; gap: 8px;">
+                        <i class="bi bi-robot chat-icon-open"></i>
+                        <span class="chat-icon-open fw-semibold" style="font-size: 0.9rem;">Chiedi a Koby</span>
+                        <i class="bi bi-x-lg chat-icon-close"></i>
+                        <span class="chat-badge-dot"></span>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+        
+        {% block script %}{% endblock %}
+        <script src="/static/javascript/assistant.js"></script>
+        <script src="/static/javascript/wheel.js"></script>
+        <script src="/static/javascript/search.js"></script>
+        <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

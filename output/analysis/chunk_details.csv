@@ -1,0 +1,895 @@
+chunk_id,doc_id,mode,chars,words,pages
+Airbus A350.pdf::0000,Airbus A350.pdf,fixed,495,70,1
+Airbus A350.pdf::0001,Airbus A350.pdf,fixed,495,79,1
+Airbus A350.pdf::0002,Airbus A350.pdf,fixed,498,80,"1,2"
+Airbus A350.pdf::0003,Airbus A350.pdf,fixed,499,81,2
+Airbus A350.pdf::0004,Airbus A350.pdf,fixed,493,72,2
+Airbus A350.pdf::0005,Airbus A350.pdf,fixed,66,10,2
+Airbus A380.pdf::0000,Airbus A380.pdf,fixed,498,72,1
+Airbus A380.pdf::0001,Airbus A380.pdf,fixed,491,79,1
+Airbus A380.pdf::0002,Airbus A380.pdf,fixed,493,78,"1,2"
+Airbus A380.pdf::0003,Airbus A380.pdf,fixed,495,80,"1,2"
+Airbus A380.pdf::0004,Airbus A380.pdf,fixed,498,78,2
+Airbus A380.pdf::0005,Airbus A380.pdf,fixed,326,48,2
+Armed Forces Discount Program.pdf::0000,Armed Forces Discount Program.pdf,fixed,494,77,1
+Armed Forces Discount Program.pdf::0001,Armed Forces Discount Program.pdf,fixed,496,72,1
+Armed Forces Discount Program.pdf::0002,Armed Forces Discount Program.pdf,fixed,498,78,1
+Armed Forces Discount Program.pdf::0003,Armed Forces Discount Program.pdf,fixed,497,74,"1,2"
+Armed Forces Discount Program.pdf::0004,Armed Forces Discount Program.pdf,fixed,392,64,2
+Awards & Recognitions.pdf::0000,Awards & Recognitions.pdf,fixed,496,73,1
+Awards & Recognitions.pdf::0001,Awards & Recognitions.pdf,fixed,499,77,1
+Awards & Recognitions.pdf::0002,Awards & Recognitions.pdf,fixed,495,70,"1,2"
+Awards & Recognitions.pdf::0003,Awards & Recognitions.pdf,fixed,279,42,"1,2"
+Baggage Allowance.pdf::0000,Baggage Allowance.pdf,fixed,498,95,1
+Baggage Allowance.pdf::0001,Baggage Allowance.pdf,fixed,494,91,"1,2"
+Baggage Allowance.pdf::0002,Baggage Allowance.pdf,fixed,494,77,"1,2"
+Baggage Allowance.pdf::0003,Baggage Allowance.pdf,fixed,499,75,2
+Baggage Allowance.pdf::0004,Baggage Allowance.pdf,fixed,178,27,2
+Boarding Process.pdf::0000,Boarding Process.pdf,fixed,496,78,1
+Boarding Process.pdf::0001,Boarding Process.pdf,fixed,499,76,1
+Boarding Process.pdf::0002,Boarding Process.pdf,fixed,495,79,"1,2"
+Boarding Process.pdf::0003,Boarding Process.pdf,fixed,499,73,2
+Boarding Process.pdf::0004,Boarding Process.pdf,fixed,492,83,2
+Boarding Process.pdf::0005,Boarding Process.pdf,fixed,497,80,"2,3"
+Boarding Process.pdf::0006,Boarding Process.pdf,fixed,59,10,3
+Boeing 787 Dreamliner.pdf::0000,Boeing 787 Dreamliner.pdf,fixed,491,70,1
+Boeing 787 Dreamliner.pdf::0001,Boeing 787 Dreamliner.pdf,fixed,495,74,1
+Boeing 787 Dreamliner.pdf::0002,Boeing 787 Dreamliner.pdf,fixed,494,70,"1,2"
+Boeing 787 Dreamliner.pdf::0003,Boeing 787 Dreamliner.pdf,fixed,494,68,2
+Boeing 787 Dreamliner.pdf::0004,Boeing 787 Dreamliner.pdf,fixed,452,70,2
+Cancel Your Booking.pdf::0000,Cancel Your Booking.pdf,fixed,495,84,1
+Cancel Your Booking.pdf::0001,Cancel Your Booking.pdf,fixed,494,87,1
+Cancel Your Booking.pdf::0002,Cancel Your Booking.pdf,fixed,497,77,1
+Cancel Your Booking.pdf::0003,Cancel Your Booking.pdf,fixed,490,71,"1,2"
+Cancel Your Booking.pdf::0004,Cancel Your Booking.pdf,fixed,241,37,2
+Careers at CloudWay 24.pdf::0000,Careers at CloudWay 24.pdf,fixed,499,75,1
+Careers at CloudWay 24.pdf::0001,Careers at CloudWay 24.pdf,fixed,498,77,1
+Careers at CloudWay 24.pdf::0002,Careers at CloudWay 24.pdf,fixed,488,73,"1,2"
+Careers at CloudWay 24.pdf::0003,Careers at CloudWay 24.pdf,fixed,492,76,2
+Careers at CloudWay 24.pdf::0004,Careers at CloudWay 24.pdf,fixed,497,83,2
+Careers at CloudWay 24.pdf::0005,Careers at CloudWay 24.pdf,fixed,494,85,"2,3"
+Careers at CloudWay 24.pdf::0006,Careers at CloudWay 24.pdf,fixed,496,70,3
+Careers at CloudWay 24.pdf::0007,Careers at CloudWay 24.pdf,fixed,490,67,3
+Careers at CloudWay 24.pdf::0008,Careers at CloudWay 24.pdf,fixed,490,70,"3,4"
+Careers at CloudWay 24.pdf::0009,Careers at CloudWay 24.pdf,fixed,499,71,4
+Careers at CloudWay 24.pdf::0010,Careers at CloudWay 24.pdf,fixed,498,72,4
+Careers at CloudWay 24.pdf::0011,Careers at CloudWay 24.pdf,fixed,496,71,4
+Careers at CloudWay 24.pdf::0012,Careers at CloudWay 24.pdf,fixed,498,76,"4,5"
+Careers at CloudWay 24.pdf::0013,Careers at CloudWay 24.pdf,fixed,490,73,5
+Careers at CloudWay 24.pdf::0014,Careers at CloudWay 24.pdf,fixed,499,70,5
+Careers at CloudWay 24.pdf::0015,Careers at CloudWay 24.pdf,fixed,499,80,5
+Careers at CloudWay 24.pdf::0016,Careers at CloudWay 24.pdf,fixed,497,76,"5,6"
+Careers at CloudWay 24.pdf::0017,Careers at CloudWay 24.pdf,fixed,495,74,6
+Careers at CloudWay 24.pdf::0018,Careers at CloudWay 24.pdf,fixed,494,79,6
+Careers at CloudWay 24.pdf::0019,Careers at CloudWay 24.pdf,fixed,490,75,6
+Careers at CloudWay 24.pdf::0020,Careers at CloudWay 24.pdf,fixed,489,64,"6,7"
+Careers at CloudWay 24.pdf::0021,Careers at CloudWay 24.pdf,fixed,490,72,7
+Careers at CloudWay 24.pdf::0022,Careers at CloudWay 24.pdf,fixed,498,69,7
+Careers at CloudWay 24.pdf::0023,Careers at CloudWay 24.pdf,fixed,490,70,"7,8"
+Careers at CloudWay 24.pdf::0024,Careers at CloudWay 24.pdf,fixed,498,75,8
+Careers at CloudWay 24.pdf::0025,Careers at CloudWay 24.pdf,fixed,492,75,8
+Careers at CloudWay 24.pdf::0026,Careers at CloudWay 24.pdf,fixed,497,65,"8,9"
+Careers at CloudWay 24.pdf::0027,Careers at CloudWay 24.pdf,fixed,499,69,9
+Careers at CloudWay 24.pdf::0028,Careers at CloudWay 24.pdf,fixed,498,68,9
+Careers at CloudWay 24.pdf::0029,Careers at CloudWay 24.pdf,fixed,499,63,"9,10"
+Careers at CloudWay 24.pdf::0030,Careers at CloudWay 24.pdf,fixed,498,69,10
+Careers at CloudWay 24.pdf::0031,Careers at CloudWay 24.pdf,fixed,492,74,10
+Careers at CloudWay 24.pdf::0032,Careers at CloudWay 24.pdf,fixed,499,70,10
+Careers at CloudWay 24.pdf::0033,Careers at CloudWay 24.pdf,fixed,495,68,"10,11"
+Careers at CloudWay 24.pdf::0034,Careers at CloudWay 24.pdf,fixed,305,43,11
+Change Your Seat.pdf::0000,Change Your Seat.pdf,fixed,497,89,1
+Change Your Seat.pdf::0001,Change Your Seat.pdf,fixed,496,86,1
+Change Your Seat.pdf::0002,Change Your Seat.pdf,fixed,499,80,"1,2"
+Change Your Seat.pdf::0003,Change Your Seat.pdf,fixed,496,83,"1,2"
+Change Your Seat.pdf::0004,Change Your Seat.pdf,fixed,156,28,2
+Check Your Visa and Passport Requirements.pdf::0000,Check Your Visa and Passport Requirements.pdf,fixed,497,75,1
+Check Your Visa and Passport Requirements.pdf::0001,Check Your Visa and Passport Requirements.pdf,fixed,495,73,1
+Check Your Visa and Passport Requirements.pdf::0002,Check Your Visa and Passport Requirements.pdf,fixed,497,81,"1,2"
+Check Your Visa and Passport Requirements.pdf::0003,Check Your Visa and Passport Requirements.pdf,fixed,493,71,2
+Check Your Visa and Passport Requirements.pdf::0004,Check Your Visa and Passport Requirements.pdf,fixed,493,71,2
+Check Your Visa and Passport Requirements.pdf::0005,Check Your Visa and Passport Requirements.pdf,fixed,494,83,"2,3"
+Check Your Visa and Passport Requirements.pdf::0006,Check Your Visa and Passport Requirements.pdf,fixed,347,53,3
+CloudWay 24 – Passenger Rights.pdf::0000,CloudWay 24 – Passenger Rights.pdf,fixed,494,76,1
+CloudWay 24 – Passenger Rights.pdf::0001,CloudWay 24 – Passenger Rights.pdf,fixed,494,78,1
+CloudWay 24 – Passenger Rights.pdf::0002,CloudWay 24 – Passenger Rights.pdf,fixed,498,81,1
+CloudWay 24 – Passenger Rights.pdf::0003,CloudWay 24 – Passenger Rights.pdf,fixed,498,77,"1,2"
+CloudWay 24 – Passenger Rights.pdf::0004,CloudWay 24 – Passenger Rights.pdf,fixed,499,83,2
+CloudWay 24 – Passenger Rights.pdf::0005,CloudWay 24 – Passenger Rights.pdf,fixed,499,87,2
+CloudWay 24 – Passenger Rights.pdf::0006,CloudWay 24 – Passenger Rights.pdf,fixed,324,53,"2,3"
+Co-brand Credit Cards.pdf::0000,Co-brand Credit Cards.pdf,fixed,494,77,1
+Co-brand Credit Cards.pdf::0001,Co-brand Credit Cards.pdf,fixed,498,74,1
+Co-brand Credit Cards.pdf::0002,Co-brand Credit Cards.pdf,fixed,496,76,1
+Co-brand Credit Cards.pdf::0003,Co-brand Credit Cards.pdf,fixed,307,52,"1,2"
+Damaged Baggage Policy.pdf::0000,Damaged Baggage Policy.pdf,fixed,495,81,1
+Damaged Baggage Policy.pdf::0001,Damaged Baggage Policy.pdf,fixed,497,77,1
+Damaged Baggage Policy.pdf::0002,Damaged Baggage Policy.pdf,fixed,493,80,1
+Damaged Baggage Policy.pdf::0003,Damaged Baggage Policy.pdf,fixed,495,74,"1,2"
+Damaged Baggage Policy.pdf::0004,Damaged Baggage Policy.pdf,fixed,494,80,2
+Damaged Baggage Policy.pdf::0005,Damaged Baggage Policy.pdf,fixed,145,24,2
+Dangerous Goods Policy.pdf::0000,Dangerous Goods Policy.pdf,fixed,497,71,1
+Dangerous Goods Policy.pdf::0001,Dangerous Goods Policy.pdf,fixed,496,70,1
+Dangerous Goods Policy.pdf::0002,Dangerous Goods Policy.pdf,fixed,495,69,1
+Dangerous Goods Policy.pdf::0003,Dangerous Goods Policy.pdf,fixed,495,71,"1,2"
+Dangerous Goods Policy.pdf::0004,Dangerous Goods Policy.pdf,fixed,492,70,2
+Dangerous Goods Policy.pdf::0005,Dangerous Goods Policy.pdf,fixed,489,77,2
+Dangerous Goods Policy.pdf::0006,Dangerous Goods Policy.pdf,fixed,494,75,"2,3"
+Dangerous Goods Policy.pdf::0007,Dangerous Goods Policy.pdf,fixed,317,51,3
+Delayed Baggage.pdf::0000,Delayed Baggage.pdf,fixed,495,87,1
+Delayed Baggage.pdf::0001,Delayed Baggage.pdf,fixed,497,77,1
+Delayed Baggage.pdf::0002,Delayed Baggage.pdf,fixed,499,85,1
+Delayed Baggage.pdf::0003,Delayed Baggage.pdf,fixed,493,77,"1,2"
+Delayed Baggage.pdf::0004,Delayed Baggage.pdf,fixed,220,32,2
+Employee Free Tickets & Discounts Policy.pdf::0000,Employee Free Tickets & Discounts Policy.pdf,fixed,494,78,1
+Employee Free Tickets & Discounts Policy.pdf::0001,Employee Free Tickets & Discounts Policy.pdf,fixed,493,81,1
+Employee Free Tickets & Discounts Policy.pdf::0002,Employee Free Tickets & Discounts Policy.pdf,fixed,495,83,1
+Employee Free Tickets & Discounts Policy.pdf::0003,Employee Free Tickets & Discounts Policy.pdf,fixed,497,80,"1,2"
+Employee Free Tickets & Discounts Policy.pdf::0004,Employee Free Tickets & Discounts Policy.pdf,fixed,428,73,2
+Employee Insurance Policy.pdf::0000,Employee Insurance Policy.pdf,fixed,499,70,1
+Employee Insurance Policy.pdf::0001,Employee Insurance Policy.pdf,fixed,496,73,1
+Employee Insurance Policy.pdf::0002,Employee Insurance Policy.pdf,fixed,499,72,1
+Employee Insurance Policy.pdf::0003,Employee Insurance Policy.pdf,fixed,492,73,"1,2"
+Employee Insurance Policy.pdf::0004,Employee Insurance Policy.pdf,fixed,496,85,2
+Employee Insurance Policy.pdf::0005,Employee Insurance Policy.pdf,fixed,190,36,2
+Feedback or Complaints.pdf::0000,Feedback or Complaints.pdf,fixed,496,80,1
+Feedback or Complaints.pdf::0001,Feedback or Complaints.pdf,fixed,494,78,1
+Feedback or Complaints.pdf::0002,Feedback or Complaints.pdf,fixed,498,72,"1,2"
+Feedback or Complaints.pdf::0003,Feedback or Complaints.pdf,fixed,497,74,"1,2"
+Feedback or Complaints.pdf::0004,Feedback or Complaints.pdf,fixed,405,60,2
+Fine-Dining Menus.pdf::0000,Fine-Dining Menus.pdf,fixed,493,68,1
+Fine-Dining Menus.pdf::0001,Fine-Dining Menus.pdf,fixed,496,65,1
+Fine-Dining Menus.pdf::0002,Fine-Dining Menus.pdf,fixed,497,68,1
+Fine-Dining Menus.pdf::0003,Fine-Dining Menus.pdf,fixed,493,67,1
+Fine-Dining Menus.pdf::0004,Fine-Dining Menus.pdf,fixed,488,71,"1,2"
+Fine-Dining Menus.pdf::0005,Fine-Dining Menus.pdf,fixed,497,79,2
+Fine-Dining Menus.pdf::0006,Fine-Dining Menus.pdf,fixed,376,55,2
+Flying with Children.pdf::0000,Flying with Children.pdf,fixed,499,84,1
+Flying with Children.pdf::0001,Flying with Children.pdf,fixed,497,77,1
+Flying with Children.pdf::0002,Flying with Children.pdf,fixed,497,81,1
+Flying with Children.pdf::0003,Flying with Children.pdf,fixed,494,77,"1,2"
+Flying with Children.pdf::0004,Flying with Children.pdf,fixed,499,79,2
+Flying with Children.pdf::0005,Flying with Children.pdf,fixed,450,72,2
+How to Book a Flight.pdf::0000,How to Book a Flight.pdf,fixed,498,92,1
+How to Book a Flight.pdf::0001,How to Book a Flight.pdf,fixed,497,82,"1,2"
+How to Book a Flight.pdf::0002,How to Book a Flight.pdf,fixed,494,83,2
+How to Book a Flight.pdf::0003,How to Book a Flight.pdf,fixed,500,81,"2,3"
+How to Earn SkyPoints.pdf::0000,How to Earn SkyPoints.pdf,fixed,499,83,1
+How to Earn SkyPoints.pdf::0001,How to Earn SkyPoints.pdf,fixed,489,78,1
+How to Earn SkyPoints.pdf::0002,How to Earn SkyPoints.pdf,fixed,492,82,"1,2"
+How to Earn SkyPoints.pdf::0003,How to Earn SkyPoints.pdf,fixed,493,77,2
+How to Earn SkyPoints.pdf::0004,How to Earn SkyPoints.pdf,fixed,495,76,"2,3"
+How to Earn SkyPoints.pdf::0005,How to Earn SkyPoints.pdf,fixed,421,68,"2,3"
+Lounge Access.pdf::0000,Lounge Access.pdf,fixed,498,74,1
+Lounge Access.pdf::0001,Lounge Access.pdf,fixed,499,81,1
+Lounge Access.pdf::0002,Lounge Access.pdf,fixed,491,79,"1,2"
+Lounge Access.pdf::0003,Lounge Access.pdf,fixed,492,67,2
+Lounge Access.pdf::0004,Lounge Access.pdf,fixed,439,62,2
+Modify Trip Dates.pdf::0000,Modify Trip Dates.pdf,fixed,495,89,1
+Modify Trip Dates.pdf::0001,Modify Trip Dates.pdf,fixed,498,84,1
+Modify Trip Dates.pdf::0002,Modify Trip Dates.pdf,fixed,494,82,"1,2"
+Modify Trip Dates.pdf::0003,Modify Trip Dates.pdf,fixed,499,84,"1,2"
+Modify Trip Dates.pdf::0004,Modify Trip Dates.pdf,fixed,234,38,2
+Mumbai Inbound & Outbound Flights.pdf::0000,Mumbai Inbound & Outbound Flights.pdf,fixed,499,76,1
+Mumbai Inbound & Outbound Flights.pdf::0001,Mumbai Inbound & Outbound Flights.pdf,fixed,494,82,1
+Mumbai Inbound & Outbound Flights.pdf::0002,Mumbai Inbound & Outbound Flights.pdf,fixed,498,82,"1,2"
+Mumbai Inbound & Outbound Flights.pdf::0003,Mumbai Inbound & Outbound Flights.pdf,fixed,499,81,2
+Mumbai Inbound & Outbound Flights.pdf::0004,Mumbai Inbound & Outbound Flights.pdf,fixed,499,77,"2,3"
+Mumbai Inbound & Outbound Flights.pdf::0005,Mumbai Inbound & Outbound Flights.pdf,fixed,495,83,"2,3"
+Mumbai Inbound & Outbound Flights.pdf::0006,Mumbai Inbound & Outbound Flights.pdf,fixed,496,83,3
+Mumbai Inbound & Outbound Flights.pdf::0007,Mumbai Inbound & Outbound Flights.pdf,fixed,498,86,"3,4"
+Mumbai Inbound & Outbound Flights.pdf::0008,Mumbai Inbound & Outbound Flights.pdf,fixed,488,71,4
+Mumbai Inbound & Outbound Flights.pdf::0009,Mumbai Inbound & Outbound Flights.pdf,fixed,495,75,4
+Mumbai Inbound & Outbound Flights.pdf::0010,Mumbai Inbound & Outbound Flights.pdf,fixed,497,78,"4,5"
+Mumbai Inbound & Outbound Flights.pdf::0011,Mumbai Inbound & Outbound Flights.pdf,fixed,495,78,5
+Mumbai Inbound & Outbound Flights.pdf::0012,Mumbai Inbound & Outbound Flights.pdf,fixed,496,85,5
+Mumbai Inbound & Outbound Flights.pdf::0013,Mumbai Inbound & Outbound Flights.pdf,fixed,494,84,"5,6"
+Mumbai Inbound & Outbound Flights.pdf::0014,Mumbai Inbound & Outbound Flights.pdf,fixed,495,93,6
+Mumbai Inbound & Outbound Flights.pdf::0015,Mumbai Inbound & Outbound Flights.pdf,fixed,496,81,"6,7"
+Mumbai Inbound & Outbound Flights.pdf::0016,Mumbai Inbound & Outbound Flights.pdf,fixed,497,87,7
+Mumbai Inbound & Outbound Flights.pdf::0017,Mumbai Inbound & Outbound Flights.pdf,fixed,497,85,7
+Mumbai Inbound & Outbound Flights.pdf::0018,Mumbai Inbound & Outbound Flights.pdf,fixed,493,83,"7,8"
+Mumbai Inbound & Outbound Flights.pdf::0019,Mumbai Inbound & Outbound Flights.pdf,fixed,495,71,8
+Mumbai Inbound & Outbound Flights.pdf::0020,Mumbai Inbound & Outbound Flights.pdf,fixed,493,81,8
+Mumbai Inbound & Outbound Flights.pdf::0021,Mumbai Inbound & Outbound Flights.pdf,fixed,498,76,"8,9"
+Mumbai Inbound & Outbound Flights.pdf::0022,Mumbai Inbound & Outbound Flights.pdf,fixed,484,79,9
+Mumbai Inbound & Outbound Flights.pdf::0023,Mumbai Inbound & Outbound Flights.pdf,fixed,499,76,"9,10"
+Mumbai Inbound & Outbound Flights.pdf::0024,Mumbai Inbound & Outbound Flights.pdf,fixed,489,69,10
+Mumbai Inbound & Outbound Flights.pdf::0025,Mumbai Inbound & Outbound Flights.pdf,fixed,497,78,10
+Mumbai Inbound & Outbound Flights.pdf::0026,Mumbai Inbound & Outbound Flights.pdf,fixed,494,86,"10,11"
+Mumbai Inbound & Outbound Flights.pdf::0027,Mumbai Inbound & Outbound Flights.pdf,fixed,499,83,11
+Mumbai Inbound & Outbound Flights.pdf::0028,Mumbai Inbound & Outbound Flights.pdf,fixed,494,87,"11,12"
+Mumbai Inbound & Outbound Flights.pdf::0029,Mumbai Inbound & Outbound Flights.pdf,fixed,200,28,12
+ravelling with Pets.pdf::0000,ravelling with Pets.pdf,fixed,496,82,1
+ravelling with Pets.pdf::0001,ravelling with Pets.pdf,fixed,496,79,1
+ravelling with Pets.pdf::0002,ravelling with Pets.pdf,fixed,493,77,"1,2"
+ravelling with Pets.pdf::0003,ravelling with Pets.pdf,fixed,497,75,2
+ravelling with Pets.pdf::0004,ravelling with Pets.pdf,fixed,492,80,2
+ravelling with Pets.pdf::0005,ravelling with Pets.pdf,fixed,477,86,"2,3"
+Special Assistance.pdf::0000,Special Assistance.pdf,fixed,496,80,1
+Special Assistance.pdf::0001,Special Assistance.pdf,fixed,497,77,1
+Special Assistance.pdf::0002,Special Assistance.pdf,fixed,494,71,"1,2"
+Special Assistance.pdf::0003,Special Assistance.pdf,fixed,495,72,2
+Special Assistance.pdf::0004,Special Assistance.pdf,fixed,496,72,2
+Special Assistance.pdf::0005,Special Assistance.pdf,fixed,299,49,"2,3"
+Special Baggage Policy.pdf::0000,Special Baggage Policy.pdf,fixed,493,67,1
+Special Baggage Policy.pdf::0001,Special Baggage Policy.pdf,fixed,497,71,1
+Special Baggage Policy.pdf::0002,Special Baggage Policy.pdf,fixed,490,72,"1,2"
+Special Baggage Policy.pdf::0003,Special Baggage Policy.pdf,fixed,491,74,2
+Special Baggage Policy.pdf::0004,Special Baggage Policy.pdf,fixed,489,74,2
+Special Baggage Policy.pdf::0005,Special Baggage Policy.pdf,fixed,496,73,2
+Special Baggage Policy.pdf::0006,Special Baggage Policy.pdf,fixed,498,78,"2,3"
+Special Baggage Policy.pdf::0007,Special Baggage Policy.pdf,fixed,113,19,3
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0000,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,493,73,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0001,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,497,71,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0002,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,498,79,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0003,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,496,87,"1,2"
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0004,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,499,77,2
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0005,Staff (Pilots and Cabin Crew) Cab Policy.pdf,fixed,231,37,2
+Staff Accommodation Policy.pdf::0000,Staff Accommodation Policy.pdf,fixed,499,76,1
+Staff Accommodation Policy.pdf::0001,Staff Accommodation Policy.pdf,fixed,491,74,1
+Staff Accommodation Policy.pdf::0002,Staff Accommodation Policy.pdf,fixed,487,70,"1,2"
+Staff Accommodation Policy.pdf::0003,Staff Accommodation Policy.pdf,fixed,499,77,2
+Staff Accommodation Policy.pdf::0004,Staff Accommodation Policy.pdf,fixed,248,39,2
+Staff Expense Claim Procedure.pdf::0000,Staff Expense Claim Procedure.pdf,fixed,494,69,1
+Staff Expense Claim Procedure.pdf::0001,Staff Expense Claim Procedure.pdf,fixed,499,66,1
+Staff Expense Claim Procedure.pdf::0002,Staff Expense Claim Procedure.pdf,fixed,496,76,1
+Staff Expense Claim Procedure.pdf::0003,Staff Expense Claim Procedure.pdf,fixed,496,80,"1,2"
+Staff Expense Claim Procedure.pdf::0004,Staff Expense Claim Procedure.pdf,fixed,499,74,2
+Staff Expense Claim Procedure.pdf::0005,Staff Expense Claim Procedure.pdf,fixed,175,27,2
+Student Offers.pdf::0000,Student Offers.pdf,fixed,490,71,1
+Student Offers.pdf::0001,Student Offers.pdf,fixed,498,80,1
+Student Offers.pdf::0002,Student Offers.pdf,fixed,494,76,"1,2"
+Student Offers.pdf::0003,Student Offers.pdf,fixed,493,84,2
+Student Offers.pdf::0004,Student Offers.pdf,fixed,479,73,2
+Trainee Pilot Programme.pdf::0000,Trainee Pilot Programme.pdf,fixed,494,66,1
+Trainee Pilot Programme.pdf::0001,Trainee Pilot Programme.pdf,fixed,498,70,1
+Trainee Pilot Programme.pdf::0002,Trainee Pilot Programme.pdf,fixed,497,79,1
+Trainee Pilot Programme.pdf::0003,Trainee Pilot Programme.pdf,fixed,493,75,"1,2"
+Trainee Pilot Programme.pdf::0004,Trainee Pilot Programme.pdf,fixed,160,20,2
+Upgrade Your Seat.pdf::0000,Upgrade Your Seat.pdf,fixed,499,74,1
+Upgrade Your Seat.pdf::0001,Upgrade Your Seat.pdf,fixed,498,77,1
+Upgrade Your Seat.pdf::0002,Upgrade Your Seat.pdf,fixed,497,85,1
+Upgrade Your Seat.pdf::0003,Upgrade Your Seat.pdf,fixed,498,80,"1,2"
+Upgrade Your Seat.pdf::0004,Upgrade Your Seat.pdf,fixed,469,72,2
+Visa and Passport Requirements Asia.pdf::0000,Visa and Passport Requirements Asia.pdf,fixed,494,75,1
+Visa and Passport Requirements Asia.pdf::0001,Visa and Passport Requirements Asia.pdf,fixed,496,75,1
+Visa and Passport Requirements Asia.pdf::0002,Visa and Passport Requirements Asia.pdf,fixed,496,72,"1,2"
+Visa and Passport Requirements Asia.pdf::0003,Visa and Passport Requirements Asia.pdf,fixed,498,70,2
+Visa and Passport Requirements Asia.pdf::0004,Visa and Passport Requirements Asia.pdf,fixed,491,73,2
+Visa and Passport Requirements Asia.pdf::0005,Visa and Passport Requirements Asia.pdf,fixed,496,78,"2,3"
+Visa and Passport Requirements Asia.pdf::0006,Visa and Passport Requirements Asia.pdf,fixed,396,55,3
+Web Check-In Guide.pdf::0000,Web Check-In Guide.pdf,fixed,494,86,1
+Web Check-In Guide.pdf::0001,Web Check-In Guide.pdf,fixed,499,86,1
+Web Check-In Guide.pdf::0002,Web Check-In Guide.pdf,fixed,496,88,"1,2"
+Web Check-In Guide.pdf::0003,Web Check-In Guide.pdf,fixed,497,83,2
+Web Check-In Guide.pdf::0004,Web Check-In Guide.pdf,fixed,437,67,2
+Airbus A350.pdf::0000,Airbus A350.pdf,recursive,476,67,1
+Airbus A350.pdf::0001,Airbus A350.pdf,recursive,480,77,1
+Airbus A350.pdf::0002,Airbus A350.pdf,recursive,267,43,1
+Airbus A350.pdf::0003,Airbus A350.pdf,recursive,479,79,2
+Airbus A350.pdf::0004,Airbus A350.pdf,recursive,458,69,2
+Airbus A350.pdf::0005,Airbus A350.pdf,recursive,132,19,2
+Airbus A380.pdf::0000,Airbus A380.pdf,recursive,491,70,1
+Airbus A380.pdf::0001,Airbus A380.pdf,recursive,492,78,1
+Airbus A380.pdf::0002,Airbus A380.pdf,recursive,385,60,1
+Airbus A380.pdf::0003,Airbus A380.pdf,recursive,481,77,2
+Airbus A380.pdf::0004,Airbus A380.pdf,recursive,494,79,2
+Airbus A380.pdf::0005,Airbus A380.pdf,recursive,204,28,2
+Armed Forces Discount Program.pdf::0000,Armed Forces Discount Program.pdf,recursive,452,72,1
+Armed Forces Discount Program.pdf::0001,Armed Forces Discount Program.pdf,recursive,492,72,1
+Armed Forces Discount Program.pdf::0002,Armed Forces Discount Program.pdf,recursive,430,69,1
+Armed Forces Discount Program.pdf::0003,Armed Forces Discount Program.pdf,recursive,175,25,1
+Armed Forces Discount Program.pdf::0004,Armed Forces Discount Program.pdf,recursive,449,70,2
+Armed Forces Discount Program.pdf::0005,Armed Forces Discount Program.pdf,recursive,173,29,2
+Awards & Recognitions.pdf::0000,Awards & Recognitions.pdf,recursive,470,68,1
+Awards & Recognitions.pdf::0001,Awards & Recognitions.pdf,recursive,497,75,1
+Awards & Recognitions.pdf::0002,Awards & Recognitions.pdf,recursive,408,57,1
+Awards & Recognitions.pdf::0003,Awards & Recognitions.pdf,recursive,240,35,2
+Baggage Allowance.pdf::0000,Baggage Allowance.pdf,recursive,485,93,1
+Baggage Allowance.pdf::0001,Baggage Allowance.pdf,recursive,431,75,1
+Baggage Allowance.pdf::0002,Baggage Allowance.pdf,recursive,467,72,2
+Baggage Allowance.pdf::0003,Baggage Allowance.pdf,recursive,430,66,2
+Baggage Allowance.pdf::0004,Baggage Allowance.pdf,recursive,146,22,2
+Boarding Process.pdf::0000,Boarding Process.pdf,recursive,486,77,1
+Boarding Process.pdf::0001,Boarding Process.pdf,recursive,450,68,1
+Boarding Process.pdf::0002,Boarding Process.pdf,recursive,313,53,1
+Boarding Process.pdf::0003,Boarding Process.pdf,recursive,495,71,2
+Boarding Process.pdf::0004,Boarding Process.pdf,recursive,481,79,2
+Boarding Process.pdf::0005,Boarding Process.pdf,recursive,208,37,2
+Boarding Process.pdf::0006,Boarding Process.pdf,recursive,296,45,3
+Boeing 787 Dreamliner.pdf::0000,Boeing 787 Dreamliner.pdf,recursive,469,66,1
+Boeing 787 Dreamliner.pdf::0001,Boeing 787 Dreamliner.pdf,recursive,457,68,1
+Boeing 787 Dreamliner.pdf::0002,Boeing 787 Dreamliner.pdf,recursive,387,54,1
+Boeing 787 Dreamliner.pdf::0003,Boeing 787 Dreamliner.pdf,recursive,497,67,2
+Boeing 787 Dreamliner.pdf::0004,Boeing 787 Dreamliner.pdf,recursive,412,64,2
+Cancel Your Booking.pdf::0000,Cancel Your Booking.pdf,recursive,493,83,1
+Cancel Your Booking.pdf::0001,Cancel Your Booking.pdf,recursive,444,78,1
+Cancel Your Booking.pdf::0002,Cancel Your Booking.pdf,recursive,474,74,1
+Cancel Your Booking.pdf::0003,Cancel Your Booking.pdf,recursive,116,17,1
+Cancel Your Booking.pdf::0004,Cancel Your Booking.pdf,recursive,487,73,2
+Careers at CloudWay 24.pdf::0000,Careers at CloudWay 24.pdf,recursive,487,73,1
+Careers at CloudWay 24.pdf::0001,Careers at CloudWay 24.pdf,recursive,498,74,1
+Careers at CloudWay 24.pdf::0002,Careers at CloudWay 24.pdf,recursive,308,46,1
+Careers at CloudWay 24.pdf::0003,Careers at CloudWay 24.pdf,recursive,474,75,2
+Careers at CloudWay 24.pdf::0004,Careers at CloudWay 24.pdf,recursive,435,71,2
+Careers at CloudWay 24.pdf::0005,Careers at CloudWay 24.pdf,recursive,165,33,2
+Careers at CloudWay 24.pdf::0006,Careers at CloudWay 24.pdf,recursive,468,74,3
+Careers at CloudWay 24.pdf::0007,Careers at CloudWay 24.pdf,recursive,442,56,3
+Careers at CloudWay 24.pdf::0008,Careers at CloudWay 24.pdf,recursive,457,66,3
+Careers at CloudWay 24.pdf::0009,Careers at CloudWay 24.pdf,recursive,139,21,3
+Careers at CloudWay 24.pdf::0010,Careers at CloudWay 24.pdf,recursive,447,61,4
+Careers at CloudWay 24.pdf::0011,Careers at CloudWay 24.pdf,recursive,487,71,4
+Careers at CloudWay 24.pdf::0012,Careers at CloudWay 24.pdf,recursive,478,66,4
+Careers at CloudWay 24.pdf::0013,Careers at CloudWay 24.pdf,recursive,427,67,4
+Careers at CloudWay 24.pdf::0014,Careers at CloudWay 24.pdf,recursive,492,72,5
+Careers at CloudWay 24.pdf::0015,Careers at CloudWay 24.pdf,recursive,458,65,5
+Careers at CloudWay 24.pdf::0016,Careers at CloudWay 24.pdf,recursive,455,72,5
+Careers at CloudWay 24.pdf::0017,Careers at CloudWay 24.pdf,recursive,134,21,5
+Careers at CloudWay 24.pdf::0018,Careers at CloudWay 24.pdf,recursive,482,72,6
+Careers at CloudWay 24.pdf::0019,Careers at CloudWay 24.pdf,recursive,448,70,6
+Careers at CloudWay 24.pdf::0020,Careers at CloudWay 24.pdf,recursive,480,75,6
+Careers at CloudWay 24.pdf::0021,Careers at CloudWay 24.pdf,recursive,366,56,6
+Careers at CloudWay 24.pdf::0022,Careers at CloudWay 24.pdf,recursive,493,66,7
+Careers at CloudWay 24.pdf::0023,Careers at CloudWay 24.pdf,recursive,492,69,7
+Careers at CloudWay 24.pdf::0024,Careers at CloudWay 24.pdf,recursive,415,58,7
+Careers at CloudWay 24.pdf::0025,Careers at CloudWay 24.pdf,recursive,499,71,8
+Careers at CloudWay 24.pdf::0026,Careers at CloudWay 24.pdf,recursive,451,66,8
+Careers at CloudWay 24.pdf::0027,Careers at CloudWay 24.pdf,recursive,201,35,8
+Careers at CloudWay 24.pdf::0028,Careers at CloudWay 24.pdf,recursive,499,61,9
+Careers at CloudWay 24.pdf::0029,Careers at CloudWay 24.pdf,recursive,491,71,9
+Careers at CloudWay 24.pdf::0030,Careers at CloudWay 24.pdf,recursive,469,64,9
+Careers at CloudWay 24.pdf::0031,Careers at CloudWay 24.pdf,recursive,451,58,10
+Careers at CloudWay 24.pdf::0032,Careers at CloudWay 24.pdf,recursive,475,72,10
+Careers at CloudWay 24.pdf::0033,Careers at CloudWay 24.pdf,recursive,469,66,10
+Careers at CloudWay 24.pdf::0034,Careers at CloudWay 24.pdf,recursive,352,48,10
+Careers at CloudWay 24.pdf::0035,Careers at CloudWay 24.pdf,recursive,498,70,11
+Careers at CloudWay 24.pdf::0036,Careers at CloudWay 24.pdf,recursive,118,16,11
+Change Your Seat.pdf::0000,Change Your Seat.pdf,recursive,494,88,1
+Change Your Seat.pdf::0001,Change Your Seat.pdf,recursive,480,83,1
+Change Your Seat.pdf::0002,Change Your Seat.pdf,recursive,374,58,1
+Change Your Seat.pdf::0003,Change Your Seat.pdf,recursive,426,69,2
+Change Your Seat.pdf::0004,Change Your Seat.pdf,recursive,165,30,2
+Check Your Visa and Passport Requirements.pdf::0000,Check Your Visa and Passport Requirements.pdf,recursive,482,72,1
+Check Your Visa and Passport Requirements.pdf::0001,Check Your Visa and Passport Requirements.pdf,recursive,499,75,1
+Check Your Visa and Passport Requirements.pdf::0002,Check Your Visa and Passport Requirements.pdf,recursive,180,31,1
+Check Your Visa and Passport Requirements.pdf::0003,Check Your Visa and Passport Requirements.pdf,recursive,491,74,2
+Check Your Visa and Passport Requirements.pdf::0004,Check Your Visa and Passport Requirements.pdf,recursive,479,68,2
+Check Your Visa and Passport Requirements.pdf::0005,Check Your Visa and Passport Requirements.pdf,recursive,239,39,2
+Check Your Visa and Passport Requirements.pdf::0006,Check Your Visa and Passport Requirements.pdf,recursive,479,77,3
+Check Your Visa and Passport Requirements.pdf::0007,Check Your Visa and Passport Requirements.pdf,recursive,161,24,3
+CloudWay 24 – Passenger Rights.pdf::0000,CloudWay 24 – Passenger Rights.pdf,recursive,494,76,1
+CloudWay 24 – Passenger Rights.pdf::0001,CloudWay 24 – Passenger Rights.pdf,recursive,490,75,1
+CloudWay 24 – Passenger Rights.pdf::0002,CloudWay 24 – Passenger Rights.pdf,recursive,471,77,1
+CloudWay 24 – Passenger Rights.pdf::0003,CloudWay 24 – Passenger Rights.pdf,recursive,75,12,1
+CloudWay 24 – Passenger Rights.pdf::0004,CloudWay 24 – Passenger Rights.pdf,recursive,468,75,2
+CloudWay 24 – Passenger Rights.pdf::0005,CloudWay 24 – Passenger Rights.pdf,recursive,498,84,2
+CloudWay 24 – Passenger Rights.pdf::0006,CloudWay 24 – Passenger Rights.pdf,recursive,387,64,2
+CloudWay 24 – Passenger Rights.pdf::0007,CloudWay 24 – Passenger Rights.pdf,recursive,115,18,3
+Co-brand Credit Cards.pdf::0000,Co-brand Credit Cards.pdf,recursive,489,75,1
+Co-brand Credit Cards.pdf::0001,Co-brand Credit Cards.pdf,recursive,452,66,1
+Co-brand Credit Cards.pdf::0002,Co-brand Credit Cards.pdf,recursive,458,72,1
+Co-brand Credit Cards.pdf::0003,Co-brand Credit Cards.pdf,recursive,242,40,2
+Damaged Baggage Policy.pdf::0000,Damaged Baggage Policy.pdf,recursive,469,77,1
+Damaged Baggage Policy.pdf::0001,Damaged Baggage Policy.pdf,recursive,461,70,1
+Damaged Baggage Policy.pdf::0002,Damaged Baggage Policy.pdf,recursive,498,79,1
+Damaged Baggage Policy.pdf::0003,Damaged Baggage Policy.pdf,recursive,1,1,1
+Damaged Baggage Policy.pdf::0004,Damaged Baggage Policy.pdf,recursive,457,69,2
+Damaged Baggage Policy.pdf::0005,Damaged Baggage Policy.pdf,recursive,477,76,2
+Dangerous Goods Policy.pdf::0000,Dangerous Goods Policy.pdf,recursive,442,62,1
+Dangerous Goods Policy.pdf::0001,Dangerous Goods Policy.pdf,recursive,496,70,1
+Dangerous Goods Policy.pdf::0002,Dangerous Goods Policy.pdf,recursive,498,68,1
+Dangerous Goods Policy.pdf::0003,Dangerous Goods Policy.pdf,recursive,120,22,1
+Dangerous Goods Policy.pdf::0004,Dangerous Goods Policy.pdf,recursive,496,66,2
+Dangerous Goods Policy.pdf::0005,Dangerous Goods Policy.pdf,recursive,498,77,2
+Dangerous Goods Policy.pdf::0006,Dangerous Goods Policy.pdf,recursive,158,25,2
+Dangerous Goods Policy.pdf::0007,Dangerous Goods Policy.pdf,recursive,460,68,3
+Dangerous Goods Policy.pdf::0008,Dangerous Goods Policy.pdf,recursive,249,39,3
+Delayed Baggage.pdf::0000,Delayed Baggage.pdf,recursive,451,80,1
+Delayed Baggage.pdf::0001,Delayed Baggage.pdf,recursive,448,69,1
+Delayed Baggage.pdf::0002,Delayed Baggage.pdf,recursive,462,81,1
+Delayed Baggage.pdf::0003,Delayed Baggage.pdf,recursive,42,5,1
+Delayed Baggage.pdf::0004,Delayed Baggage.pdf,recursive,484,75,2
+Delayed Baggage.pdf::0005,Delayed Baggage.pdf,recursive,112,18,2
+Employee Free Tickets & Discounts Policy.pdf::0000,Employee Free Tickets & Discounts Policy.pdf,recursive,435,66,1
+Employee Free Tickets & Discounts Policy.pdf::0001,Employee Free Tickets & Discounts Policy.pdf,recursive,499,82,1
+Employee Free Tickets & Discounts Policy.pdf::0002,Employee Free Tickets & Discounts Policy.pdf,recursive,484,81,1
+Employee Free Tickets & Discounts Policy.pdf::0003,Employee Free Tickets & Discounts Policy.pdf,recursive,148,23,1
+Employee Free Tickets & Discounts Policy.pdf::0004,Employee Free Tickets & Discounts Policy.pdf,recursive,499,82,2
+Employee Free Tickets & Discounts Policy.pdf::0005,Employee Free Tickets & Discounts Policy.pdf,recursive,138,26,2
+Employee Insurance Policy.pdf::0000,Employee Insurance Policy.pdf,recursive,499,70,1
+Employee Insurance Policy.pdf::0001,Employee Insurance Policy.pdf,recursive,480,72,1
+Employee Insurance Policy.pdf::0002,Employee Insurance Policy.pdf,recursive,454,67,1
+Employee Insurance Policy.pdf::0003,Employee Insurance Policy.pdf,recursive,77,11,1
+Employee Insurance Policy.pdf::0004,Employee Insurance Policy.pdf,recursive,499,70,2
+Employee Insurance Policy.pdf::0005,Employee Insurance Policy.pdf,recursive,408,78,2
+Feedback or Complaints.pdf::0000,Feedback or Complaints.pdf,recursive,489,78,1
+Feedback or Complaints.pdf::0001,Feedback or Complaints.pdf,recursive,448,73,1
+Feedback or Complaints.pdf::0002,Feedback or Complaints.pdf,recursive,420,63,1
+Feedback or Complaints.pdf::0003,Feedback or Complaints.pdf,recursive,429,63,2
+Feedback or Complaints.pdf::0004,Feedback or Complaints.pdf,recursive,400,59,2
+Fine-Dining Menus.pdf::0000,Fine-Dining Menus.pdf,recursive,472,66,1
+Fine-Dining Menus.pdf::0001,Fine-Dining Menus.pdf,recursive,440,58,1
+Fine-Dining Menus.pdf::0002,Fine-Dining Menus.pdf,recursive,489,66,1
+Fine-Dining Menus.pdf::0003,Fine-Dining Menus.pdf,recursive,453,60,1
+Fine-Dining Menus.pdf::0004,Fine-Dining Menus.pdf,recursive,58,9,1
+Fine-Dining Menus.pdf::0005,Fine-Dining Menus.pdf,recursive,468,69,2
+Fine-Dining Menus.pdf::0006,Fine-Dining Menus.pdf,recursive,442,69,2
+Fine-Dining Menus.pdf::0007,Fine-Dining Menus.pdf,recursive,210,33,2
+Flying with Children.pdf::0000,Flying with Children.pdf,recursive,499,84,1
+Flying with Children.pdf::0001,Flying with Children.pdf,recursive,464,70,1
+Flying with Children.pdf::0002,Flying with Children.pdf,recursive,452,71,1
+Flying with Children.pdf::0003,Flying with Children.pdf,recursive,98,16,1
+Flying with Children.pdf::0004,Flying with Children.pdf,recursive,466,74,2
+Flying with Children.pdf::0005,Flying with Children.pdf,recursive,482,78,2
+Flying with Children.pdf::0006,Flying with Children.pdf,recursive,219,34,2
+How to Book a Flight.pdf::0000,How to Book a Flight.pdf,recursive,496,91,1
+How to Book a Flight.pdf::0001,How to Book a Flight.pdf,recursive,370,60,1
+How to Book a Flight.pdf::0002,How to Book a Flight.pdf,recursive,473,78,2
+How to Book a Flight.pdf::0003,How to Book a Flight.pdf,recursive,397,64,2
+How to Book a Flight.pdf::0004,How to Book a Flight.pdf,recursive,97,16,3
+How to Earn SkyPoints.pdf::0000,How to Earn SkyPoints.pdf,recursive,499,83,1
+How to Earn SkyPoints.pdf::0001,How to Earn SkyPoints.pdf,recursive,457,73,1
+How to Earn SkyPoints.pdf::0002,How to Earn SkyPoints.pdf,recursive,182,32,1
+How to Earn SkyPoints.pdf::0003,How to Earn SkyPoints.pdf,recursive,435,69,2
+How to Earn SkyPoints.pdf::0004,How to Earn SkyPoints.pdf,recursive,454,70,2
+How to Earn SkyPoints.pdf::0005,How to Earn SkyPoints.pdf,recursive,191,31,2
+How to Earn SkyPoints.pdf::0006,How to Earn SkyPoints.pdf,recursive,413,66,3
+Lounge Access.pdf::0000,Lounge Access.pdf,recursive,466,69,1
+Lounge Access.pdf::0001,Lounge Access.pdf,recursive,490,81,1
+Lounge Access.pdf::0002,Lounge Access.pdf,recursive,244,39,1
+Lounge Access.pdf::0003,Lounge Access.pdf,recursive,484,68,2
+Lounge Access.pdf::0004,Lounge Access.pdf,recursive,456,63,2
+Lounge Access.pdf::0005,Lounge Access.pdf,recursive,75,12,2
+Modify Trip Dates.pdf::0000,Modify Trip Dates.pdf,recursive,490,88,1
+Modify Trip Dates.pdf::0001,Modify Trip Dates.pdf,recursive,497,84,1
+Modify Trip Dates.pdf::0002,Modify Trip Dates.pdf,recursive,352,58,1
+Modify Trip Dates.pdf::0003,Modify Trip Dates.pdf,recursive,469,77,2
+Modify Trip Dates.pdf::0004,Modify Trip Dates.pdf,recursive,207,34,2
+Mumbai Inbound & Outbound Flights.pdf::0000,Mumbai Inbound & Outbound Flights.pdf,recursive,499,76,1
+Mumbai Inbound & Outbound Flights.pdf::0001,Mumbai Inbound & Outbound Flights.pdf,recursive,493,82,1
+Mumbai Inbound & Outbound Flights.pdf::0002,Mumbai Inbound & Outbound Flights.pdf,recursive,83,15,1
+Mumbai Inbound & Outbound Flights.pdf::0003,Mumbai Inbound & Outbound Flights.pdf,recursive,496,82,2
+Mumbai Inbound & Outbound Flights.pdf::0004,Mumbai Inbound & Outbound Flights.pdf,recursive,497,73,2
+Mumbai Inbound & Outbound Flights.pdf::0005,Mumbai Inbound & Outbound Flights.pdf,recursive,168,30,2
+Mumbai Inbound & Outbound Flights.pdf::0006,Mumbai Inbound & Outbound Flights.pdf,recursive,490,81,3
+Mumbai Inbound & Outbound Flights.pdf::0007,Mumbai Inbound & Outbound Flights.pdf,recursive,499,83,3
+Mumbai Inbound & Outbound Flights.pdf::0008,Mumbai Inbound & Outbound Flights.pdf,recursive,177,33,3
+Mumbai Inbound & Outbound Flights.pdf::0009,Mumbai Inbound & Outbound Flights.pdf,recursive,457,69,4
+Mumbai Inbound & Outbound Flights.pdf::0010,Mumbai Inbound & Outbound Flights.pdf,recursive,490,73,4
+Mumbai Inbound & Outbound Flights.pdf::0011,Mumbai Inbound & Outbound Flights.pdf,recursive,223,36,4
+Mumbai Inbound & Outbound Flights.pdf::0012,Mumbai Inbound & Outbound Flights.pdf,recursive,495,77,5
+Mumbai Inbound & Outbound Flights.pdf::0013,Mumbai Inbound & Outbound Flights.pdf,recursive,497,77,5
+Mumbai Inbound & Outbound Flights.pdf::0014,Mumbai Inbound & Outbound Flights.pdf,recursive,320,61,5
+Mumbai Inbound & Outbound Flights.pdf::0015,Mumbai Inbound & Outbound Flights.pdf,recursive,489,83,6
+Mumbai Inbound & Outbound Flights.pdf::0016,Mumbai Inbound & Outbound Flights.pdf,recursive,495,92,6
+Mumbai Inbound & Outbound Flights.pdf::0017,Mumbai Inbound & Outbound Flights.pdf,recursive,149,24,6
+Mumbai Inbound & Outbound Flights.pdf::0018,Mumbai Inbound & Outbound Flights.pdf,recursive,485,82,7
+Mumbai Inbound & Outbound Flights.pdf::0019,Mumbai Inbound & Outbound Flights.pdf,recursive,475,81,7
+Mumbai Inbound & Outbound Flights.pdf::0020,Mumbai Inbound & Outbound Flights.pdf,recursive,227,42,7
+Mumbai Inbound & Outbound Flights.pdf::0021,Mumbai Inbound & Outbound Flights.pdf,recursive,454,69,8
+Mumbai Inbound & Outbound Flights.pdf::0022,Mumbai Inbound & Outbound Flights.pdf,recursive,495,74,8
+Mumbai Inbound & Outbound Flights.pdf::0023,Mumbai Inbound & Outbound Flights.pdf,recursive,298,48,8
+Mumbai Inbound & Outbound Flights.pdf::0024,Mumbai Inbound & Outbound Flights.pdf,recursive,478,72,9
+Mumbai Inbound & Outbound Flights.pdf::0025,Mumbai Inbound & Outbound Flights.pdf,recursive,461,75,9
+Mumbai Inbound & Outbound Flights.pdf::0026,Mumbai Inbound & Outbound Flights.pdf,recursive,489,72,10
+Mumbai Inbound & Outbound Flights.pdf::0027,Mumbai Inbound & Outbound Flights.pdf,recursive,492,69,10
+Mumbai Inbound & Outbound Flights.pdf::0028,Mumbai Inbound & Outbound Flights.pdf,recursive,342,60,10
+Mumbai Inbound & Outbound Flights.pdf::0029,Mumbai Inbound & Outbound Flights.pdf,recursive,498,81,11
+Mumbai Inbound & Outbound Flights.pdf::0030,Mumbai Inbound & Outbound Flights.pdf,recursive,495,87,11
+Mumbai Inbound & Outbound Flights.pdf::0031,Mumbai Inbound & Outbound Flights.pdf,recursive,96,19,11
+Mumbai Inbound & Outbound Flights.pdf::0032,Mumbai Inbound & Outbound Flights.pdf,recursive,270,39,12
+ravelling with Pets.pdf::0000,ravelling with Pets.pdf,recursive,446,73,1
+ravelling with Pets.pdf::0001,ravelling with Pets.pdf,recursive,444,74,1
+ravelling with Pets.pdf::0002,ravelling with Pets.pdf,recursive,357,58,1
+ravelling with Pets.pdf::0003,ravelling with Pets.pdf,recursive,468,68,2
+ravelling with Pets.pdf::0004,ravelling with Pets.pdf,recursive,478,77,2
+ravelling with Pets.pdf::0005,ravelling with Pets.pdf,recursive,370,69,2
+ravelling with Pets.pdf::0006,ravelling with Pets.pdf,recursive,133,22,3
+Special Assistance.pdf::0000,Special Assistance.pdf,recursive,467,75,1
+Special Assistance.pdf::0001,Special Assistance.pdf,recursive,473,73,1
+Special Assistance.pdf::0002,Special Assistance.pdf,recursive,374,54,1
+Special Assistance.pdf::0003,Special Assistance.pdf,recursive,466,67,2
+Special Assistance.pdf::0004,Special Assistance.pdf,recursive,488,69,2
+Special Assistance.pdf::0005,Special Assistance.pdf,recursive,206,37,2
+Special Assistance.pdf::0006,Special Assistance.pdf,recursive,45,8,3
+Special Baggage Policy.pdf::0000,Special Baggage Policy.pdf,recursive,465,63,1
+Special Baggage Policy.pdf::0001,Special Baggage Policy.pdf,recursive,484,69,1
+Special Baggage Policy.pdf::0002,Special Baggage Policy.pdf,recursive,336,48,1
+Special Baggage Policy.pdf::0003,Special Baggage Policy.pdf,recursive,449,65,2
+Special Baggage Policy.pdf::0004,Special Baggage Policy.pdf,recursive,441,67,2
+Special Baggage Policy.pdf::0005,Special Baggage Policy.pdf,recursive,444,66,2
+Special Baggage Policy.pdf::0006,Special Baggage Policy.pdf,recursive,105,18,2
+Special Baggage Policy.pdf::0007,Special Baggage Policy.pdf,recursive,485,76,3
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0000,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,493,73,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0001,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,483,71,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0002,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,412,64,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0003,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,440,77,2
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0004,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,433,65,2
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0005,Staff (Pilots and Cabin Crew) Cab Policy.pdf,recursive,197,30,2
+Staff Accommodation Policy.pdf::0000,Staff Accommodation Policy.pdf,recursive,499,76,1
+Staff Accommodation Policy.pdf::0001,Staff Accommodation Policy.pdf,recursive,450,68,1
+Staff Accommodation Policy.pdf::0002,Staff Accommodation Policy.pdf,recursive,315,42,1
+Staff Accommodation Policy.pdf::0003,Staff Accommodation Policy.pdf,recursive,486,74,2
+Staff Accommodation Policy.pdf::0004,Staff Accommodation Policy.pdf,recursive,270,43,2
+Staff Expense Claim Procedure.pdf::0000,Staff Expense Claim Procedure.pdf,recursive,438,63,1
+Staff Expense Claim Procedure.pdf::0001,Staff Expense Claim Procedure.pdf,recursive,472,62,1
+Staff Expense Claim Procedure.pdf::0002,Staff Expense Claim Procedure.pdf,recursive,457,70,1
+Staff Expense Claim Procedure.pdf::0003,Staff Expense Claim Procedure.pdf,recursive,75,11,1
+Staff Expense Claim Procedure.pdf::0004,Staff Expense Claim Procedure.pdf,recursive,485,76,2
+Staff Expense Claim Procedure.pdf::0005,Staff Expense Claim Procedure.pdf,recursive,477,73,2
+Student Offers.pdf::0000,Student Offers.pdf,recursive,490,71,1
+Student Offers.pdf::0001,Student Offers.pdf,recursive,432,69,1
+Student Offers.pdf::0002,Student Offers.pdf,recursive,381,59,1
+Student Offers.pdf::0003,Student Offers.pdf,recursive,457,76,2
+Student Offers.pdf::0004,Student Offers.pdf,recursive,490,74,2
+Trainee Pilot Programme.pdf::0000,Trainee Pilot Programme.pdf,recursive,485,65,1
+Trainee Pilot Programme.pdf::0001,Trainee Pilot Programme.pdf,recursive,495,71,1
+Trainee Pilot Programme.pdf::0002,Trainee Pilot Programme.pdf,recursive,456,71,1
+Trainee Pilot Programme.pdf::0003,Trainee Pilot Programme.pdf,recursive,192,30,1
+Trainee Pilot Programme.pdf::0004,Trainee Pilot Programme.pdf,recursive,310,43,2
+Upgrade Your Seat.pdf::0000,Upgrade Your Seat.pdf,recursive,499,74,1
+Upgrade Your Seat.pdf::0001,Upgrade Your Seat.pdf,recursive,476,74,1
+Upgrade Your Seat.pdf::0002,Upgrade Your Seat.pdf,recursive,440,76,1
+Upgrade Your Seat.pdf::0003,Upgrade Your Seat.pdf,recursive,469,73,2
+Upgrade Your Seat.pdf::0004,Upgrade Your Seat.pdf,recursive,373,58,2
+Visa and Passport Requirements Asia.pdf::0000,Visa and Passport Requirements Asia.pdf,recursive,486,74,1
+Visa and Passport Requirements Asia.pdf::0001,Visa and Passport Requirements Asia.pdf,recursive,451,69,1
+Visa and Passport Requirements Asia.pdf::0002,Visa and Passport Requirements Asia.pdf,recursive,253,36,1
+Visa and Passport Requirements Asia.pdf::0003,Visa and Passport Requirements Asia.pdf,recursive,468,68,2
+Visa and Passport Requirements Asia.pdf::0004,Visa and Passport Requirements Asia.pdf,recursive,443,63,2
+Visa and Passport Requirements Asia.pdf::0005,Visa and Passport Requirements Asia.pdf,recursive,254,38,2
+Visa and Passport Requirements Asia.pdf::0006,Visa and Passport Requirements Asia.pdf,recursive,472,69,3
+Visa and Passport Requirements Asia.pdf::0007,Visa and Passport Requirements Asia.pdf,recursive,231,34,3
+Web Check-In Guide.pdf::0000,Web Check-In Guide.pdf,recursive,464,80,1
+Web Check-In Guide.pdf::0001,Web Check-In Guide.pdf,recursive,452,79,1
+Web Check-In Guide.pdf::0002,Web Check-In Guide.pdf,recursive,188,35,1
+Web Check-In Guide.pdf::0003,Web Check-In Guide.pdf,recursive,483,83,2
+Web Check-In Guide.pdf::0004,Web Check-In Guide.pdf,recursive,494,76,2
+Web Check-In Guide.pdf::0005,Web Check-In Guide.pdf,recursive,136,22,2
+Airbus A350.pdf::0000,Airbus A350.pdf,semantic,479,68,1
+Airbus A350.pdf::0001,Airbus A350.pdf,semantic,370,59,1
+Airbus A350.pdf::0002,Airbus A350.pdf,semantic,374,60,1
+Airbus A350.pdf::0003,Airbus A350.pdf,semantic,295,52,2
+Airbus A350.pdf::0004,Airbus A350.pdf,semantic,473,71,2
+Airbus A350.pdf::0005,Airbus A350.pdf,semantic,301,44,2
+Airbus A380.pdf::0000,Airbus A380.pdf,semantic,402,57,1
+Airbus A380.pdf::0001,Airbus A380.pdf,semantic,350,55,1
+Airbus A380.pdf::0002,Airbus A380.pdf,semantic,414,65,1
+Airbus A380.pdf::0003,Airbus A380.pdf,semantic,376,59,"1,2"
+Airbus A380.pdf::0004,Airbus A380.pdf,semantic,310,50,2
+Airbus A380.pdf::0005,Airbus A380.pdf,semantic,491,78,2
+Airbus A380.pdf::0006,Airbus A380.pdf,semantic,202,27,2
+Airbus A380.pdf::0007,Airbus A380.pdf,semantic,1,1,2
+Armed Forces Discount Program.pdf::0000,Armed Forces Discount Program.pdf,semantic,391,65,1
+Armed Forces Discount Program.pdf::0001,Armed Forces Discount Program.pdf,semantic,490,71,1
+Armed Forces Discount Program.pdf::0002,Armed Forces Discount Program.pdf,semantic,217,34,1
+Armed Forces Discount Program.pdf::0003,Armed Forces Discount Program.pdf,semantic,183,29,1
+Armed Forces Discount Program.pdf::0004,Armed Forces Discount Program.pdf,semantic,267,39,1
+Armed Forces Discount Program.pdf::0005,Armed Forces Discount Program.pdf,semantic,449,70,2
+Armed Forces Discount Program.pdf::0006,Armed Forces Discount Program.pdf,semantic,173,29,2
+Awards & Recognitions.pdf::0000,Awards & Recognitions.pdf,semantic,378,54,1
+Awards & Recognitions.pdf::0001,Awards & Recognitions.pdf,semantic,478,74,1
+Awards & Recognitions.pdf::0002,Awards & Recognitions.pdf,semantic,300,41,1
+Awards & Recognitions.pdf::0003,Awards & Recognitions.pdf,semantic,218,31,1
+Awards & Recognitions.pdf::0004,Awards & Recognitions.pdf,semantic,206,30,2
+Awards & Recognitions.pdf::0005,Awards & Recognitions.pdf,semantic,33,5,2
+Baggage Allowance.pdf::0000,Baggage Allowance.pdf,semantic,192,27,1
+Baggage Allowance.pdf::0001,Baggage Allowance.pdf,semantic,378,79,1
+Baggage Allowance.pdf::0002,Baggage Allowance.pdf,semantic,343,61,1
+Baggage Allowance.pdf::0003,Baggage Allowance.pdf,semantic,381,60,"1,2"
+Baggage Allowance.pdf::0004,Baggage Allowance.pdf,semantic,163,22,2
+Baggage Allowance.pdf::0005,Baggage Allowance.pdf,semantic,500,78,2
+Baggage Allowance.pdf::0006,Baggage Allowance.pdf,semantic,1,1,2
+Boarding Process.pdf::0000,Boarding Process.pdf,semantic,216,34,1
+Boarding Process.pdf::0001,Boarding Process.pdf,semantic,331,51,1
+Boarding Process.pdf::0002,Boarding Process.pdf,semantic,270,43,1
+Boarding Process.pdf::0003,Boarding Process.pdf,semantic,431,70,1
+Boarding Process.pdf::0004,Boarding Process.pdf,semantic,377,51,2
+Boarding Process.pdf::0005,Boarding Process.pdf,semantic,168,28,2
+Boarding Process.pdf::0006,Boarding Process.pdf,semantic,276,46,2
+Boarding Process.pdf::0007,Boarding Process.pdf,semantic,360,61,2
+Boarding Process.pdf::0008,Boarding Process.pdf,semantic,299,46,"2,3"
+Boeing 787 Dreamliner.pdf::0000,Boeing 787 Dreamliner.pdf,semantic,365,52,1
+Boeing 787 Dreamliner.pdf::0001,Boeing 787 Dreamliner.pdf,semantic,282,41,1
+Boeing 787 Dreamliner.pdf::0002,Boeing 787 Dreamliner.pdf,semantic,379,56,1
+Boeing 787 Dreamliner.pdf::0003,Boeing 787 Dreamliner.pdf,semantic,286,39,1
+Boeing 787 Dreamliner.pdf::0004,Boeing 787 Dreamliner.pdf,semantic,285,40,2
+Boeing 787 Dreamliner.pdf::0005,Boeing 787 Dreamliner.pdf,semantic,495,69,2
+Boeing 787 Dreamliner.pdf::0006,Boeing 787 Dreamliner.pdf,semantic,128,22,2
+Cancel Your Booking.pdf::0000,Cancel Your Booking.pdf,semantic,355,59,1
+Cancel Your Booking.pdf::0001,Cancel Your Booking.pdf,semantic,283,48,1
+Cancel Your Booking.pdf::0002,Cancel Your Booking.pdf,semantic,380,68,1
+Cancel Your Booking.pdf::0003,Cancel Your Booking.pdf,semantic,392,60,1
+Cancel Your Booking.pdf::0004,Cancel Your Booking.pdf,semantic,427,61,"1,2"
+Cancel Your Booking.pdf::0005,Cancel Your Booking.pdf,semantic,175,28,2
+Cancel Your Booking.pdf::0006,Cancel Your Booking.pdf,semantic,1,1,2
+Careers at CloudWay 24.pdf::0000,Careers at CloudWay 24.pdf,semantic,406,58,1
+Careers at CloudWay 24.pdf::0001,Careers at CloudWay 24.pdf,semantic,468,74,1
+Careers at CloudWay 24.pdf::0002,Careers at CloudWay 24.pdf,semantic,419,61,1
+Careers at CloudWay 24.pdf::0003,Careers at CloudWay 24.pdf,semantic,474,75,2
+Careers at CloudWay 24.pdf::0004,Careers at CloudWay 24.pdf,semantic,313,48,2
+Careers at CloudWay 24.pdf::0005,Careers at CloudWay 24.pdf,semantic,287,56,2
+Careers at CloudWay 24.pdf::0006,Careers at CloudWay 24.pdf,semantic,462,73,3
+Careers at CloudWay 24.pdf::0007,Careers at CloudWay 24.pdf,semantic,165,20,3
+Careers at CloudWay 24.pdf::0008,Careers at CloudWay 24.pdf,semantic,484,67,3
+Careers at CloudWay 24.pdf::0009,Careers at CloudWay 24.pdf,semantic,395,57,3
+Careers at CloudWay 24.pdf::0010,Careers at CloudWay 24.pdf,semantic,447,61,4
+Careers at CloudWay 24.pdf::0011,Careers at CloudWay 24.pdf,semantic,58,9,4
+Careers at CloudWay 24.pdf::0012,Careers at CloudWay 24.pdf,semantic,495,71,4
+Careers at CloudWay 24.pdf::0013,Careers at CloudWay 24.pdf,semantic,115,17,4
+Careers at CloudWay 24.pdf::0014,Careers at CloudWay 24.pdf,semantic,431,62,4
+Careers at CloudWay 24.pdf::0015,Careers at CloudWay 24.pdf,semantic,465,69,"4,5"
+Careers at CloudWay 24.pdf::0016,Careers at CloudWay 24.pdf,semantic,476,70,5
+Careers at CloudWay 24.pdf::0017,Careers at CloudWay 24.pdf,semantic,191,27,5
+Careers at CloudWay 24.pdf::0018,Careers at CloudWay 24.pdf,semantic,487,77,5
+Careers at CloudWay 24.pdf::0019,Careers at CloudWay 24.pdf,semantic,210,31,5
+Careers at CloudWay 24.pdf::0020,Careers at CloudWay 24.pdf,semantic,485,73,"5,6"
+Careers at CloudWay 24.pdf::0021,Careers at CloudWay 24.pdf,semantic,174,28,6
+Careers at CloudWay 24.pdf::0022,Careers at CloudWay 24.pdf,semantic,126,18,6
+Careers at CloudWay 24.pdf::0023,Careers at CloudWay 24.pdf,semantic,453,73,6
+Careers at CloudWay 24.pdf::0024,Careers at CloudWay 24.pdf,semantic,434,67,6
+Careers at CloudWay 24.pdf::0025,Careers at CloudWay 24.pdf,semantic,139,20,"6,7"
+Careers at CloudWay 24.pdf::0026,Careers at CloudWay 24.pdf,semantic,460,61,7
+Careers at CloudWay 24.pdf::0027,Careers at CloudWay 24.pdf,semantic,434,61,7
+Careers at CloudWay 24.pdf::0028,Careers at CloudWay 24.pdf,semantic,471,65,7
+Careers at CloudWay 24.pdf::0029,Careers at CloudWay 24.pdf,semantic,230,32,"7,8"
+Careers at CloudWay 24.pdf::0030,Careers at CloudWay 24.pdf,semantic,404,62,8
+Careers at CloudWay 24.pdf::0031,Careers at CloudWay 24.pdf,semantic,490,73,8
+Careers at CloudWay 24.pdf::0032,Careers at CloudWay 24.pdf,semantic,224,31,"8,9"
+Careers at CloudWay 24.pdf::0033,Careers at CloudWay 24.pdf,semantic,278,34,9
+Careers at CloudWay 24.pdf::0034,Careers at CloudWay 24.pdf,semantic,259,36,9
+Careers at CloudWay 24.pdf::0035,Careers at CloudWay 24.pdf,semantic,466,67,9
+Careers at CloudWay 24.pdf::0036,Careers at CloudWay 24.pdf,semantic,259,33,9
+Careers at CloudWay 24.pdf::0037,Careers at CloudWay 24.pdf,semantic,454,59,"9,10"
+Careers at CloudWay 24.pdf::0038,Careers at CloudWay 24.pdf,semantic,144,21,10
+Careers at CloudWay 24.pdf::0039,Careers at CloudWay 24.pdf,semantic,451,68,10
+Careers at CloudWay 24.pdf::0040,Careers at CloudWay 24.pdf,semantic,422,58,10
+Careers at CloudWay 24.pdf::0041,Careers at CloudWay 24.pdf,semantic,499,71,"10,11"
+Careers at CloudWay 24.pdf::0042,Careers at CloudWay 24.pdf,semantic,394,53,11
+Careers at CloudWay 24.pdf::0043,Careers at CloudWay 24.pdf,semantic,2,1,11
+Change Your Seat.pdf::0000,Change Your Seat.pdf,semantic,497,89,1
+Change Your Seat.pdf::0001,Change Your Seat.pdf,semantic,167,28,1
+Change Your Seat.pdf::0002,Change Your Seat.pdf,semantic,496,82,1
+Change Your Seat.pdf::0003,Change Your Seat.pdf,semantic,413,66,"1,2"
+Change Your Seat.pdf::0004,Change Your Seat.pdf,semantic,367,63,2
+Check Your Visa and Passport Requirements.pdf::0000,Check Your Visa and Passport Requirements.pdf,semantic,482,72,1
+Check Your Visa and Passport Requirements.pdf::0001,Check Your Visa and Passport Requirements.pdf,semantic,212,32,1
+Check Your Visa and Passport Requirements.pdf::0002,Check Your Visa and Passport Requirements.pdf,semantic,467,74,1
+Check Your Visa and Passport Requirements.pdf::0003,Check Your Visa and Passport Requirements.pdf,semantic,491,74,2
+Check Your Visa and Passport Requirements.pdf::0004,Check Your Visa and Passport Requirements.pdf,semantic,114,17,2
+Check Your Visa and Passport Requirements.pdf::0005,Check Your Visa and Passport Requirements.pdf,semantic,496,71,2
+Check Your Visa and Passport Requirements.pdf::0006,Check Your Visa and Passport Requirements.pdf,semantic,336,53,"2,3"
+Check Your Visa and Passport Requirements.pdf::0007,Check Your Visa and Passport Requirements.pdf,semantic,413,67,3
+CloudWay 24 – Passenger Rights.pdf::0000,CloudWay 24 – Passenger Rights.pdf,semantic,323,48,1
+CloudWay 24 – Passenger Rights.pdf::0001,CloudWay 24 – Passenger Rights.pdf,semantic,331,51,1
+CloudWay 24 – Passenger Rights.pdf::0002,CloudWay 24 – Passenger Rights.pdf,semantic,310,49,1
+CloudWay 24 – Passenger Rights.pdf::0003,CloudWay 24 – Passenger Rights.pdf,semantic,201,32,1
+CloudWay 24 – Passenger Rights.pdf::0004,CloudWay 24 – Passenger Rights.pdf,semantic,362,59,1
+CloudWay 24 – Passenger Rights.pdf::0005,CloudWay 24 – Passenger Rights.pdf,semantic,340,53,"1,2"
+CloudWay 24 – Passenger Rights.pdf::0006,CloudWay 24 – Passenger Rights.pdf,semantic,489,83,2
+CloudWay 24 – Passenger Rights.pdf::0007,CloudWay 24 – Passenger Rights.pdf,semantic,394,67,2
+CloudWay 24 – Passenger Rights.pdf::0008,CloudWay 24 – Passenger Rights.pdf,semantic,249,39,"2,3"
+Co-brand Credit Cards.pdf::0000,Co-brand Credit Cards.pdf,semantic,489,75,1
+Co-brand Credit Cards.pdf::0001,Co-brand Credit Cards.pdf,semantic,427,63,1
+Co-brand Credit Cards.pdf::0002,Co-brand Credit Cards.pdf,semantic,248,37,1
+Co-brand Credit Cards.pdf::0003,Co-brand Credit Cards.pdf,semantic,170,26,1
+Co-brand Credit Cards.pdf::0004,Co-brand Credit Cards.pdf,semantic,180,30,"1,2"
+Co-brand Credit Cards.pdf::0005,Co-brand Credit Cards.pdf,semantic,126,22,2
+Damaged Baggage Policy.pdf::0000,Damaged Baggage Policy.pdf,semantic,312,51,1
+Damaged Baggage Policy.pdf::0001,Damaged Baggage Policy.pdf,semantic,458,71,1
+Damaged Baggage Policy.pdf::0002,Damaged Baggage Policy.pdf,semantic,159,25,1
+Damaged Baggage Policy.pdf::0003,Damaged Baggage Policy.pdf,semantic,500,80,1
+Damaged Baggage Policy.pdf::0004,Damaged Baggage Policy.pdf,semantic,239,36,2
+Damaged Baggage Policy.pdf::0005,Damaged Baggage Policy.pdf,semantic,490,76,2
+Damaged Baggage Policy.pdf::0006,Damaged Baggage Policy.pdf,semantic,202,32,2
+Damaged Baggage Policy.pdf::0007,Damaged Baggage Policy.pdf,semantic,1,1,2
+Dangerous Goods Policy.pdf::0000,Dangerous Goods Policy.pdf,semantic,442,62,1
+Dangerous Goods Policy.pdf::0001,Dangerous Goods Policy.pdf,semantic,478,68,1
+Dangerous Goods Policy.pdf::0002,Dangerous Goods Policy.pdf,semantic,490,67,1
+Dangerous Goods Policy.pdf::0003,Dangerous Goods Policy.pdf,semantic,491,71,"1,2"
+Dangerous Goods Policy.pdf::0004,Dangerous Goods Policy.pdf,semantic,266,37,2
+Dangerous Goods Policy.pdf::0005,Dangerous Goods Policy.pdf,semantic,251,39,2
+Dangerous Goods Policy.pdf::0006,Dangerous Goods Policy.pdf,semantic,291,46,2
+Dangerous Goods Policy.pdf::0007,Dangerous Goods Policy.pdf,semantic,460,68,3
+Dangerous Goods Policy.pdf::0008,Dangerous Goods Policy.pdf,semantic,247,38,3
+Dangerous Goods Policy.pdf::0009,Dangerous Goods Policy.pdf,semantic,1,1,3
+Delayed Baggage.pdf::0000,Delayed Baggage.pdf,semantic,434,76,1
+Delayed Baggage.pdf::0001,Delayed Baggage.pdf,semantic,401,65,1
+Delayed Baggage.pdf::0002,Delayed Baggage.pdf,semantic,356,58,1
+Delayed Baggage.pdf::0003,Delayed Baggage.pdf,semantic,210,35,1
+Delayed Baggage.pdf::0004,Delayed Baggage.pdf,semantic,439,71,"1,2"
+Delayed Baggage.pdf::0005,Delayed Baggage.pdf,semantic,158,22,2
+Delayed Baggage.pdf::0006,Delayed Baggage.pdf,semantic,1,1,2
+Employee Free Tickets & Discounts Policy.pdf::0000,Employee Free Tickets & Discounts Policy.pdf,semantic,287,43,1
+Employee Free Tickets & Discounts Policy.pdf::0001,Employee Free Tickets & Discounts Policy.pdf,semantic,456,75,1
+Employee Free Tickets & Discounts Policy.pdf::0002,Employee Free Tickets & Discounts Policy.pdf,semantic,452,74,1
+Employee Free Tickets & Discounts Policy.pdf::0003,Employee Free Tickets & Discounts Policy.pdf,semantic,371,60,1
+Employee Free Tickets & Discounts Policy.pdf::0004,Employee Free Tickets & Discounts Policy.pdf,semantic,368,59,2
+Employee Free Tickets & Discounts Policy.pdf::0005,Employee Free Tickets & Discounts Policy.pdf,semantic,267,48,2
+Employee Free Tickets & Discounts Policy.pdf::0006,Employee Free Tickets & Discounts Policy.pdf,semantic,1,1,2
+Employee Insurance Policy.pdf::0000,Employee Insurance Policy.pdf,semantic,363,50,1
+Employee Insurance Policy.pdf::0001,Employee Insurance Policy.pdf,semantic,314,46,1
+Employee Insurance Policy.pdf::0002,Employee Insurance Policy.pdf,semantic,288,44,1
+Employee Insurance Policy.pdf::0003,Employee Insurance Policy.pdf,semantic,178,22,1
+Employee Insurance Policy.pdf::0004,Employee Insurance Policy.pdf,semantic,499,77,"1,2"
+Employee Insurance Policy.pdf::0005,Employee Insurance Policy.pdf,semantic,279,39,2
+Employee Insurance Policy.pdf::0006,Employee Insurance Policy.pdf,semantic,386,71,2
+Employee Insurance Policy.pdf::0007,Employee Insurance Policy.pdf,semantic,109,19,2
+Feedback or Complaints.pdf::0000,Feedback or Complaints.pdf,semantic,412,70,1
+Feedback or Complaints.pdf::0001,Feedback or Complaints.pdf,semantic,254,36,1
+Feedback or Complaints.pdf::0002,Feedback or Complaints.pdf,semantic,182,33,1
+Feedback or Complaints.pdf::0003,Feedback or Complaints.pdf,semantic,344,50,1
+Feedback or Complaints.pdf::0004,Feedback or Complaints.pdf,semantic,167,26,"1,2"
+Feedback or Complaints.pdf::0005,Feedback or Complaints.pdf,semantic,204,30,2
+Feedback or Complaints.pdf::0006,Feedback or Complaints.pdf,semantic,364,55,2
+Feedback or Complaints.pdf::0007,Feedback or Complaints.pdf,semantic,257,36,2
+Fine-Dining Menus.pdf::0000,Fine-Dining Menus.pdf,semantic,277,39,1
+Fine-Dining Menus.pdf::0001,Fine-Dining Menus.pdf,semantic,339,44,1
+Fine-Dining Menus.pdf::0002,Fine-Dining Menus.pdf,semantic,447,64,1
+Fine-Dining Menus.pdf::0003,Fine-Dining Menus.pdf,semantic,266,33,1
+Fine-Dining Menus.pdf::0004,Fine-Dining Menus.pdf,semantic,450,61,1
+Fine-Dining Menus.pdf::0005,Fine-Dining Menus.pdf,semantic,132,18,1
+Fine-Dining Menus.pdf::0006,Fine-Dining Menus.pdf,semantic,397,58,2
+Fine-Dining Menus.pdf::0007,Fine-Dining Menus.pdf,semantic,469,73,2
+Fine-Dining Menus.pdf::0008,Fine-Dining Menus.pdf,semantic,252,39,2
+Fine-Dining Menus.pdf::0009,Fine-Dining Menus.pdf,semantic,1,1,2
+Flying with Children.pdf::0000,Flying with Children.pdf,semantic,427,71,1
+Flying with Children.pdf::0001,Flying with Children.pdf,semantic,313,48,1
+Flying with Children.pdf::0002,Flying with Children.pdf,semantic,446,72,1
+Flying with Children.pdf::0003,Flying with Children.pdf,semantic,325,49,1
+Flying with Children.pdf::0004,Flying with Children.pdf,semantic,184,32,"1,2"
+Flying with Children.pdf::0005,Flying with Children.pdf,semantic,265,40,2
+Flying with Children.pdf::0006,Flying with Children.pdf,semantic,253,40,2
+Flying with Children.pdf::0007,Flying with Children.pdf,semantic,231,38,2
+Flying with Children.pdf::0008,Flying with Children.pdf,semantic,235,37,2
+How to Book a Flight.pdf::0000,How to Book a Flight.pdf,semantic,399,72,1
+How to Book a Flight.pdf::0001,How to Book a Flight.pdf,semantic,329,58,1
+How to Book a Flight.pdf::0002,How to Book a Flight.pdf,semantic,257,40,"1,2"
+How to Book a Flight.pdf::0003,How to Book a Flight.pdf,semantic,272,47,2
+How to Book a Flight.pdf::0004,How to Book a Flight.pdf,semantic,479,76,2
+How to Book a Flight.pdf::0005,How to Book a Flight.pdf,semantic,97,16,3
+How to Earn SkyPoints.pdf::0000,How to Earn SkyPoints.pdf,semantic,390,66,1
+How to Earn SkyPoints.pdf::0001,How to Earn SkyPoints.pdf,semantic,278,43,1
+How to Earn SkyPoints.pdf::0002,How to Earn SkyPoints.pdf,semantic,356,59,1
+How to Earn SkyPoints.pdf::0003,How to Earn SkyPoints.pdf,semantic,203,35,"1,2"
+How to Earn SkyPoints.pdf::0004,How to Earn SkyPoints.pdf,semantic,195,32,2
+How to Earn SkyPoints.pdf::0005,How to Earn SkyPoints.pdf,semantic,427,65,2
+How to Earn SkyPoints.pdf::0006,How to Earn SkyPoints.pdf,semantic,473,73,"2,3"
+How to Earn SkyPoints.pdf::0007,How to Earn SkyPoints.pdf,semantic,308,50,3
+How to Earn SkyPoints.pdf::0008,How to Earn SkyPoints.pdf,semantic,1,1,3
+Lounge Access.pdf::0000,Lounge Access.pdf,semantic,419,63,1
+Lounge Access.pdf::0001,Lounge Access.pdf,semantic,283,46,1
+Lounge Access.pdf::0002,Lounge Access.pdf,semantic,498,80,1
+Lounge Access.pdf::0003,Lounge Access.pdf,semantic,475,67,2
+Lounge Access.pdf::0004,Lounge Access.pdf,semantic,465,64,2
+Lounge Access.pdf::0005,Lounge Access.pdf,semantic,75,12,2
+Modify Trip Dates.pdf::0000,Modify Trip Dates.pdf,semantic,398,72,1
+Modify Trip Dates.pdf::0001,Modify Trip Dates.pdf,semantic,407,70,1
+Modify Trip Dates.pdf::0002,Modify Trip Dates.pdf,semantic,320,54,1
+Modify Trip Dates.pdf::0003,Modify Trip Dates.pdf,semantic,217,35,"1,2"
+Modify Trip Dates.pdf::0004,Modify Trip Dates.pdf,semantic,466,76,2
+Modify Trip Dates.pdf::0005,Modify Trip Dates.pdf,semantic,205,33,2
+Modify Trip Dates.pdf::0006,Modify Trip Dates.pdf,semantic,1,1,2
+Mumbai Inbound & Outbound Flights.pdf::0000,Mumbai Inbound & Outbound Flights.pdf,semantic,208,30,1
+Mumbai Inbound & Outbound Flights.pdf::0001,Mumbai Inbound & Outbound Flights.pdf,semantic,378,61,1
+Mumbai Inbound & Outbound Flights.pdf::0002,Mumbai Inbound & Outbound Flights.pdf,semantic,489,82,1
+Mumbai Inbound & Outbound Flights.pdf::0003,Mumbai Inbound & Outbound Flights.pdf,semantic,289,47,2
+Mumbai Inbound & Outbound Flights.pdf::0004,Mumbai Inbound & Outbound Flights.pdf,semantic,339,55,2
+Mumbai Inbound & Outbound Flights.pdf::0005,Mumbai Inbound & Outbound Flights.pdf,semantic,357,52,2
+Mumbai Inbound & Outbound Flights.pdf::0006,Mumbai Inbound & Outbound Flights.pdf,semantic,175,31,2
+Mumbai Inbound & Outbound Flights.pdf::0007,Mumbai Inbound & Outbound Flights.pdf,semantic,94,13,3
+Mumbai Inbound & Outbound Flights.pdf::0008,Mumbai Inbound & Outbound Flights.pdf,semantic,442,75,3
+Mumbai Inbound & Outbound Flights.pdf::0009,Mumbai Inbound & Outbound Flights.pdf,semantic,78,11,3
+Mumbai Inbound & Outbound Flights.pdf::0010,Mumbai Inbound & Outbound Flights.pdf,semantic,489,87,3
+Mumbai Inbound & Outbound Flights.pdf::0011,Mumbai Inbound & Outbound Flights.pdf,semantic,400,63,"3,4"
+Mumbai Inbound & Outbound Flights.pdf::0012,Mumbai Inbound & Outbound Flights.pdf,semantic,267,39,4
+Mumbai Inbound & Outbound Flights.pdf::0013,Mumbai Inbound & Outbound Flights.pdf,semantic,498,75,4
+Mumbai Inbound & Outbound Flights.pdf::0014,Mumbai Inbound & Outbound Flights.pdf,semantic,79,14,"4,5"
+Mumbai Inbound & Outbound Flights.pdf::0015,Mumbai Inbound & Outbound Flights.pdf,semantic,484,75,5
+Mumbai Inbound & Outbound Flights.pdf::0016,Mumbai Inbound & Outbound Flights.pdf,semantic,251,39,5
+Mumbai Inbound & Outbound Flights.pdf::0017,Mumbai Inbound & Outbound Flights.pdf,semantic,201,33,5
+Mumbai Inbound & Outbound Flights.pdf::0018,Mumbai Inbound & Outbound Flights.pdf,semantic,364,66,5
+Mumbai Inbound & Outbound Flights.pdf::0019,Mumbai Inbound & Outbound Flights.pdf,semantic,307,52,6
+Mumbai Inbound & Outbound Flights.pdf::0020,Mumbai Inbound & Outbound Flights.pdf,semantic,496,91,6
+Mumbai Inbound & Outbound Flights.pdf::0021,Mumbai Inbound & Outbound Flights.pdf,semantic,328,55,6
+Mumbai Inbound & Outbound Flights.pdf::0022,Mumbai Inbound & Outbound Flights.pdf,semantic,71,12,"6,7"
+Mumbai Inbound & Outbound Flights.pdf::0023,Mumbai Inbound & Outbound Flights.pdf,semantic,481,83,7
+Mumbai Inbound & Outbound Flights.pdf::0024,Mumbai Inbound & Outbound Flights.pdf,semantic,106,18,7
+Mumbai Inbound & Outbound Flights.pdf::0025,Mumbai Inbound & Outbound Flights.pdf,semantic,486,84,7
+Mumbai Inbound & Outbound Flights.pdf::0026,Mumbai Inbound & Outbound Flights.pdf,semantic,488,77,"7,8"
+Mumbai Inbound & Outbound Flights.pdf::0027,Mumbai Inbound & Outbound Flights.pdf,semantic,102,12,8
+Mumbai Inbound & Outbound Flights.pdf::0028,Mumbai Inbound & Outbound Flights.pdf,semantic,499,80,8
+Mumbai Inbound & Outbound Flights.pdf::0029,Mumbai Inbound & Outbound Flights.pdf,semantic,203,31,8
+Mumbai Inbound & Outbound Flights.pdf::0030,Mumbai Inbound & Outbound Flights.pdf,semantic,478,72,9
+Mumbai Inbound & Outbound Flights.pdf::0031,Mumbai Inbound & Outbound Flights.pdf,semantic,461,75,9
+Mumbai Inbound & Outbound Flights.pdf::0032,Mumbai Inbound & Outbound Flights.pdf,semantic,368,55,10
+Mumbai Inbound & Outbound Flights.pdf::0033,Mumbai Inbound & Outbound Flights.pdf,semantic,489,68,10
+Mumbai Inbound & Outbound Flights.pdf::0034,Mumbai Inbound & Outbound Flights.pdf,semantic,495,82,"10,11"
+Mumbai Inbound & Outbound Flights.pdf::0035,Mumbai Inbound & Outbound Flights.pdf,semantic,357,61,11
+Mumbai Inbound & Outbound Flights.pdf::0036,Mumbai Inbound & Outbound Flights.pdf,semantic,494,83,11
+Mumbai Inbound & Outbound Flights.pdf::0037,Mumbai Inbound & Outbound Flights.pdf,semantic,353,60,"11,12"
+Mumbai Inbound & Outbound Flights.pdf::0038,Mumbai Inbound & Outbound Flights.pdf,semantic,128,18,12
+Special Assistance.pdf::0000,Special Assistance.pdf,semantic,319,52,1
+Special Assistance.pdf::0001,Special Assistance.pdf,semantic,349,59,1
+Special Assistance.pdf::0002,Special Assistance.pdf,semantic,487,67,1
+Special Assistance.pdf::0003,Special Assistance.pdf,semantic,158,24,1
+Special Assistance.pdf::0004,Special Assistance.pdf,semantic,466,67,2
+Special Assistance.pdf::0005,Special Assistance.pdf,semantic,358,54,2
+Special Assistance.pdf::0006,Special Assistance.pdf,semantic,334,51,2
+Special Assistance.pdf::0007,Special Assistance.pdf,semantic,48,9,"2,3"
+Special Baggage Policy.pdf::0000,Special Baggage Policy.pdf,semantic,316,43,1
+Special Baggage Policy.pdf::0001,Special Baggage Policy.pdf,semantic,366,53,1
+Special Baggage Policy.pdf::0002,Special Baggage Policy.pdf,semantic,490,69,1
+Special Baggage Policy.pdf::0003,Special Baggage Policy.pdf,semantic,461,68,"1,2"
+Special Baggage Policy.pdf::0004,Special Baggage Policy.pdf,semantic,475,69,2
+Special Baggage Policy.pdf::0005,Special Baggage Policy.pdf,semantic,177,26,2
+Special Baggage Policy.pdf::0006,Special Baggage Policy.pdf,semantic,248,35,2
+Special Baggage Policy.pdf::0007,Special Baggage Policy.pdf,semantic,189,32,2
+Special Baggage Policy.pdf::0008,Special Baggage Policy.pdf,semantic,486,76,"2,3"
+Special Baggage Policy.pdf::0009,Special Baggage Policy.pdf,semantic,1,1,3
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0000,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,428,64,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0001,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,416,58,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0002,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,245,38,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0003,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,188,32,1
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0004,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,481,81,"1,2"
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0005,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,489,75,2
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0006,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,209,31,2
+Staff (Pilots and Cabin Crew) Cab Policy.pdf::0007,Staff (Pilots and Cabin Crew) Cab Policy.pdf,semantic,1,1,2
+Staff Accommodation Policy.pdf::0000,Staff Accommodation Policy.pdf,semantic,409,63,1
+Staff Accommodation Policy.pdf::0001,Staff Accommodation Policy.pdf,semantic,225,32,1
+Staff Accommodation Policy.pdf::0002,Staff Accommodation Policy.pdf,semantic,442,67,1
+Staff Accommodation Policy.pdf::0003,Staff Accommodation Policy.pdf,semantic,185,23,1
+Staff Accommodation Policy.pdf::0004,Staff Accommodation Policy.pdf,semantic,326,48,"1,2"
+Staff Accommodation Policy.pdf::0005,Staff Accommodation Policy.pdf,semantic,165,28,2
+Staff Accommodation Policy.pdf::0006,Staff Accommodation Policy.pdf,semantic,265,41,2
+Staff Accommodation Policy.pdf::0007,Staff Accommodation Policy.pdf,semantic,1,1,2
+Staff Expense Claim Procedure.pdf::0000,Staff Expense Claim Procedure.pdf,semantic,438,63,1
+Staff Expense Claim Procedure.pdf::0001,Staff Expense Claim Procedure.pdf,semantic,405,54,1
+Staff Expense Claim Procedure.pdf::0002,Staff Expense Claim Procedure.pdf,semantic,470,71,1
+Staff Expense Claim Procedure.pdf::0003,Staff Expense Claim Procedure.pdf,semantic,405,63,"1,2"
+Staff Expense Claim Procedure.pdf::0004,Staff Expense Claim Procedure.pdf,semantic,410,64,2
+Staff Expense Claim Procedure.pdf::0005,Staff Expense Claim Procedure.pdf,semantic,275,39,2
+Staff Expense Claim Procedure.pdf::0006,Staff Expense Claim Procedure.pdf,semantic,1,1,2
+Student Offers.pdf::0000,Student Offers.pdf,semantic,464,67,1
+Student Offers.pdf::0001,Student Offers.pdf,semantic,430,68,1
+Student Offers.pdf::0002,Student Offers.pdf,semantic,195,31,1
+Student Offers.pdf::0003,Student Offers.pdf,semantic,211,32,1
+Student Offers.pdf::0004,Student Offers.pdf,semantic,460,77,"1,2"
+Student Offers.pdf::0005,Student Offers.pdf,semantic,490,74,2
+Trainee Pilot Programme.pdf::0000,Trainee Pilot Programme.pdf,semantic,395,54,1
+Trainee Pilot Programme.pdf::0001,Trainee Pilot Programme.pdf,semantic,470,65,1
+Trainee Pilot Programme.pdf::0002,Trainee Pilot Programme.pdf,semantic,301,47,1
+Trainee Pilot Programme.pdf::0003,Trainee Pilot Programme.pdf,semantic,405,64,1
+Trainee Pilot Programme.pdf::0004,Trainee Pilot Programme.pdf,semantic,170,24,"1,2"
+Trainee Pilot Programme.pdf::0005,Trainee Pilot Programme.pdf,semantic,195,25,2
+Trainee Pilot Programme.pdf::0006,Trainee Pilot Programme.pdf,semantic,1,1,2
+Travelling with Pets.pdf::0000,Travelling with Pets.pdf,semantic,446,73,1
+Travelling with Pets.pdf::0001,Travelling with Pets.pdf,semantic,320,52,1
+Travelling with Pets.pdf::0002,Travelling with Pets.pdf,semantic,481,80,1
+Travelling with Pets.pdf::0003,Travelling with Pets.pdf,semantic,455,67,2
+Travelling with Pets.pdf::0004,Travelling with Pets.pdf,semantic,312,47,2
+Travelling with Pets.pdf::0005,Travelling with Pets.pdf,semantic,178,31,2
+Travelling with Pets.pdf::0006,Travelling with Pets.pdf,semantic,368,68,2
+Travelling with Pets.pdf::0007,Travelling with Pets.pdf,semantic,136,23,"2,3"
+Upgrade Your Seat.pdf::0000,Upgrade Your Seat.pdf,semantic,499,74,1
+Upgrade Your Seat.pdf::0001,Upgrade Your Seat.pdf,semantic,450,70,1
+Upgrade Your Seat.pdf::0002,Upgrade Your Seat.pdf,semantic,385,65,1
+Upgrade Your Seat.pdf::0003,Upgrade Your Seat.pdf,semantic,490,79,"1,2"
+Upgrade Your Seat.pdf::0004,Upgrade Your Seat.pdf,semantic,159,23,2
+Upgrade Your Seat.pdf::0005,Upgrade Your Seat.pdf,semantic,272,43,2
+Upgrade Your Seat.pdf::0006,Upgrade Your Seat.pdf,semantic,1,1,2
+Visa and Passport Requirements Asia.pdf::0000,Visa and Passport Requirements Asia.pdf,semantic,486,74,1
+Visa and Passport Requirements Asia.pdf::0001,Visa and Passport Requirements Asia.pdf,semantic,325,50,1
+Visa and Passport Requirements Asia.pdf::0002,Visa and Passport Requirements Asia.pdf,semantic,379,55,1
+Visa and Passport Requirements Asia.pdf::0003,Visa and Passport Requirements Asia.pdf,semantic,282,41,2
+Visa and Passport Requirements Asia.pdf::0004,Visa and Passport Requirements Asia.pdf,semantic,463,65,2
+Visa and Passport Requirements Asia.pdf::0005,Visa and Passport Requirements Asia.pdf,semantic,316,46,2
+Visa and Passport Requirements Asia.pdf::0006,Visa and Passport Requirements Asia.pdf,semantic,444,70,"2,3"
+Visa and Passport Requirements Asia.pdf::0007,Visa and Passport Requirements Asia.pdf,semantic,261,34,3
+Visa and Passport Requirements Asia.pdf::0008,Visa and Passport Requirements Asia.pdf,semantic,102,16,3
+Web Check-In Guide.pdf::0000,Web Check-In Guide.pdf,semantic,364,64,1
+Web Check-In Guide.pdf::0001,Web Check-In Guide.pdf,semantic,164,28,1
+Web Check-In Guide.pdf::0002,Web Check-In Guide.pdf,semantic,453,78,1
+Web Check-In Guide.pdf::0003,Web Check-In Guide.pdf,semantic,122,24,1
+Web Check-In Guide.pdf::0004,Web Check-In Guide.pdf,semantic,483,83,2
+Web Check-In Guide.pdf::0005,Web Check-In Guide.pdf,semantic,483,74,2
+Web Check-In Guide.pdf::0006,Web Check-In Guide.pdf,semantic,147,24,2

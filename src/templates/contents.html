@@ -1,0 +1,275 @@
+{% extends "layout.html" %}
+
+{% block style %}
+    <link rel="stylesheet" href="/static/css/content.css">
+    <link rel="stylesheet" href="/static/css/form.css">
+    <link rel="stylesheet" href="/static/css/result.css">
+    <link rel="stylesheet" href="/static/css/common.css">
+{% endblock %}
+
+{% block title %}L'analisi dei contenuti{% endblock %}
+
+{% block contents %}
+    <div class="container-fluid px-0">
+        <div class="mb-4">
+            <h2 class="h4"><i class="bi bi-check2-circle"></i> Qualità dei contenuti della Knowledge Base</h2>
+            <p class="text-secondary mb-3">Questa pagina calcola tre indicatori sui chunk già prodotti dal motore di chunking. Scegli la sorgente e i
+                parametri, avvia l'analisi:</p>
+
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    <span><strong class="text-dark">Copertura &amp; Ridondanza:</strong> vengono mostrati immediatamente al termine del clustering;</span>
+                </li>
+                <li class="list-group-item">
+                    <span><strong class="text-dark">Coerenza informativa:</strong> si aggiorna progressivamente mentre l'LLM valuta le coppie candidate.</span>
+                </li>
+            </ul>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h6"><i class="bi bi-pie-chart"></i> Copertura tematica</h3>
+                            <p class="small text-secondary mb-0">Ogni area è coperta a sufficienza? Ci sono buchi? Cluster nello spazio degli embedding e, se indicati, argomenti attesi per area.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h6"><i class="bi bi-files"></i> Ridondanza</h3>
+                            <p class="small text-secondary mb-0">Quota di chunk in gruppi di quasi-duplicati (similarità coseno sopra soglia): <code>R</code> da 0 a 100%.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h6"><i class="bi bi-exclamation-triangle"></i> Coerenza informativa</h3>
+                            <p class="small text-secondary mb-0">Coppie simili ma discordanti, classificate da un LLM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion mb-4" id="paramsAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingParams">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseParams" aria-expanded="false" aria-controls="collapseParams">
+                        <strong><i class="bi bi-sliders"></i> Scegli i parametri dell'analisi</strong>
+                    </button>
+                </h2>
+                <div id="collapseParams" class="accordion-collapse collapse" aria-labelledby="headingParams" data-bs-parent="#paramsAccordion">
+                    <div class="accordion-body">
+                        {% if not modes %}
+                            <div class="alert alert-warning mb-0">Nessun file <code>chunks_{fixed|recursive|semantic}.jsonl</code> è stato trovato in <code>output/</code>: esegui prima il chunking</div>
+                        {% else %}
+                        <form id="runForm" autocomplete="off">
+                            <fieldset id="formFields">
+                                <div class="row g-3">
+                                    <div class="col-md-3">
+                                        <label class="form-label" for="mode">Sorgente dei chunk</label>
+                                        <select class="form-select" id="mode" name="mode">
+                                            {% for m in all_modes %}
+                                            <option value="{{ m }}" {% if m not in modes %}disabled{% endif %} {% if m == 'semantic' and m in modes %}selected{% endif %}>
+                                                chunks_{{ m }}.jsonl{% if m not in modes %} (non trovato){% endif %}
+                                            </option>
+                                            {% endfor %}
+                                        </select>
+                                        <div class="form-text">Apri e scegli la tipologia che ti interessa</div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <label class="form-label" for="kb_name">Nome della KB</label>
+                                        <input type="text" class="form-control" id="kb_name" name="kb_name" value="demo" maxlength="60">
+                                        <div class="form-text">Serve per lo storico, per mostrare i risultati</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="embedding">Modello di embedding</label>
+                                        <select class="form-select" id="embedding" name="embedding">
+                                            {% for e in embeddings %}<option value="{{ e }}">{{ e }}</option>{% endfor %}
+                                        </select>
+                                        <div class="form-text">Scegli un modello in base alla lingua del tuo dataset</div>
+                                    </div>
+                                </div>
+
+                                <hr>
+                                <h3 class="h6">Copertura tematica</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-3">
+                                        <label class="form-label" for="k">Numero di cluster (k)</label>
+                                        <input type="number" class="form-control" id="k" name="k" value="5" min="0" max="50">
+                                        <div class="form-text">0 = scelto automaticamente (silhouette).</div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <label class="form-label" for="topic_threshold">Soglia argomento coperto</label>
+                                        <input type="number" class="form-control" id="topic_threshold" name="topic_threshold" value="0.62" min="0" max="1" step="0.01">
+                                        <div class="form-text">Similarità minima con almeno un chunk.</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="topics">Argomenti attesi (facoltativo)</label>
+                                        <textarea class="form-control" id="topics" name="topics" rows="3" placeholder="Una area per riga:&#10;Flotta: configurazione cabina; capacità passeggeri&#10;Manutenzione: controlli periodici; interventi"></textarea>
+                                        <div class="form-text">Formato <code>Area: argomento; argomento</code>. Senza, resta solo la copertura per cluster.</div>
+                                    </div>
+                                </div>
+
+                                <hr>
+                                <h3 class="h6">Ridondanza</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-3">
+                                        <label class="form-label" for="threshold">Soglia di similarità t</label>
+                                        <input type="number" class="form-control" id="threshold" name="threshold" value="0.92" min="0.70" max="1" step="0.01">
+                                    </div>
+                                    <div class="col-md-9 d-flex align-items-end">
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" role="switch" id="numeric_guard" name="numeric_guard" checked>
+                                            <label class="form-check-label" for="numeric_guard">
+                                                Non considerare duplicati i chunk con numeri diversi <span class="text-secondary small">(sono candidati alla contraddizione)</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <hr>
+                                <h3 class="h6">Coerenza informativa</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-3">
+                                        <label class="form-label" for="cand_threshold">Soglia candidati t</label>
+                                        <input type="number" class="form-control" id="cand_threshold" name="cand_threshold" value="0.85" min="0.70" max="1" step="0.01">
+                                    </div>
+                                    <div class="col-md-3">
+                                        <label class="form-label" for="max_pairs">Coppie da giudicare</label>
+                                        <input type="number" class="form-control" id="max_pairs" name="max_pairs" value="100" min="1" max="1000">
+                                    </div>
+                                    <div class="col-md-3">
+                                        <label class="form-label" for="judge_model">LLM as a Judge</label>
+                                        <input type="text" class="form-control" id="judge_model" name="judge_model" value="{{ llm_judge }}" maxlength="80">
+                                    </div>
+                                    <div class="col-md-3 d-flex align-items-end">
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" role="switch" id="use_judge" name="use_judge" checked>
+                                            <label class="form-check-label" for="use_judge">Usa il giudice</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <details class="mt-3">
+                                    <summary class="small text-secondary">Opzioni avanzate</summary>
+                                    <div class="row g-3 mt-1">
+                                        <div class="col-md-3">
+                                            <label class="form-label" for="min_chars">Caratteri minimi per chunk valido</label>
+                                            <input type="number" class="form-control" id="min_chars" name="min_chars" value="40" min="0" max="500">
+                                            <div class="form-text">Sotto questa soglia il chunk è un frammento e viene escluso</div>
+                                        </div>
+                                    </div>
+                                </details>
+
+                                <div class="mt-4 d-flex align-items-center gap-3">
+                                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                                        <span class="spinner-border spinner-border-sm me-1" id="submitSpinner" hidden></span>
+                                        <i class="bi bi-play-fill" id="submitIcon"></i>
+                                        <span id="submitLabel">Avvia analisi</span>
+                                    </button>
+                                    <span class="text-secondary small" id="runStatus" aria-live="polite"></span>
+                                </div>
+                                <div class="text-danger small mt-2" id="formError" role="alert"></div>
+                            </fieldset>
+                        </form>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="results" hidden>
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3" id="runHeader"></div>
+            <div id="alerts"></div>
+            <div class="row g-3 mb-4" id="summary"></div>
+
+            <section class="card latent-space-card mb-4" id="latentSpaceCard" hidden>
+                <div class="card-header latent-space-header">
+                    <strong><i class="bi bi-bezier2"></i> Spazio latente - PCA</strong>
+                    <div class="latent-space-controls" id="latentSpaceControls">
+                        <label class="visually-hidden" for="latentColorBy">Colora i punti per</label>
+                        <select class="form-select form-select-sm" id="latentColorBy" aria-label="Colora i punti per">
+                            <option value="cluster">Cluster tematici</option>
+                            <option value="doc">Documento</option>
+                        </select>
+                        <label class="visually-hidden" for="latentDocFilter">Filtra per documento</label>
+                        <select class="form-select form-select-sm" id="latentDocFilter" aria-label="Filtra per documento">
+                            <option value="*">Tutti i documenti</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="latent-space-meta" id="latentMeta"></div>
+                    <div id="latentPlot" role="img" aria-label="Grafico tridimensionale dei chunk nello spazio PCA"></div>
+                    <div class="latent-space-legend" aria-label="Legenda degli elementi del grafico">
+                        <span><i class="latent-legend-dot"></i> Chunk</span>
+                        <span><i class="latent-legend-ring"></i> Quasi-duplicato</span>
+                        <span><i class="latent-legend-cross">x</i> Frammento escluso</span>
+                        <span><i class="latent-legend-line latent-legend-duplicate"></i> Legame di ridondanza</span>
+                        <span><i class="latent-legend-line latent-legend-candidate"></i> Coppia candidata</span>
+                        <span><i class="latent-legend-line latent-legend-conflict"></i> Contraddizione</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="card mb-4">
+                <div class="card-header">
+                    <strong><i class="bi bi-pie-chart"></i> Copertura tematica</strong>
+                </div>
+                <div class="card-body" id="sec-coverage"></div>
+            </div>
+            <div class="card mb-4">
+                <div class="card-header">
+                    <strong><i class="bi bi-files"></i> Ridondanza</strong>
+                </div>
+                <div class="card-body" id="sec-redundancy"></div>
+            </div>
+            <div class="card mb-4">
+                <div class="card-header">
+                    <strong><i class="bi bi-exclamation-triangle"></i> Coerenza informativa</strong>
+                </div>
+                <div class="card-body" id="sec-coherence"></div>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-header">
+                <strong><i class="bi bi-clock-history"></i> Esecuzioni recenti</strong>
+            </div>
+            <div class="card-body p-0" id="recentRuns">
+                <div class="p-3 text-secondary small">Caricamento...</div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="deleteRunModal" tabindex="-1" aria-labelledby="deleteRunModalTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="deleteRunModalTitle">Vuoi eliminare l'esecuzione?</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Chiudi"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p id="deleteRunModalMessage" class="mb-0"></p>
+                        <div id="deleteRunModalError" class="alert alert-danger py-2 mt-3 mb-0" role="alert" hidden></div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Annulla</button>
+                        <button type="button" class="btn btn-danger" id="confirmDeleteRunBtn">
+                            <span class="spinner-border spinner-border-sm me-1" id="deleteRunSpinner" hidden></span>
+                            <i class="bi bi-trash" id="deleteRunIcon"></i>
+                            <span id="deleteRunLabel">Elimina</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script src="/static/javascript/content.js"></script>
+{% endblock %}
