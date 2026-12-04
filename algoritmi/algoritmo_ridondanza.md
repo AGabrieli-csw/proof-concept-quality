@@ -33,7 +33,7 @@ Ridondanza e selezione dei candidati
 5.      pos[i] <- posizione estratta da id[i]
 6.      frammento[i] <- contenuto_alfanumerico(testo[i]) < l_frag
 7.  N_eff <- numero di chunk per cui frammento[i] = falso
-8.  Se N_eff < 4: return error
+8.  If N_eff < 4: return error
 
 9.  soglie_rid <- ordina_insieme({0.80, 0.85, 0.90, 0.92, 0.95, 0.98, 0.99} \/ {tau_rid})
 10. soglia_coppie <- min(min(soglie_rid), tau_coe)
@@ -46,13 +46,13 @@ Ridondanza e selezione dei candidati
 16.         non_valida <- (i = j) \/ (doc[i] = doc[j] /\ |pos[i] - pos[j]| = 1) \/ frammento[i] \/ frammento[j]
 17.         Se non_valida:
 18.             S[i, j] <- -1
-19.     vicino[i] <- massimo di S[i, :]
+19.     vicino[i] <- max di S[i, :]
 20.     Aggiungi a P_valid le coppie (i, j, S[i, j]) | j > i e S[i, j] >= soglia_coppie
 
-21. Se NumericGuard è attivo:
+21. If NumericGuard is active:
 22.     Per ogni coppia (i, j, sim) in P_valid:
 23.         mantieni la coppia per la ridondanza solo se numeri(testo[i]) = numeri(testo[j])
-24. Altrimenti:
+24. Else:
 25.     Mantieni tutte le coppie di P_valid per la ridondanza
 26. P_rid <- coppie mantenute con sim >= tau_rid
 
@@ -60,18 +60,18 @@ Ridondanza e selezione dei candidati
 28. R <- somma delle dimensioni dei gruppi in G / N_eff
 29. ridondanza_rate <- somma(|g| - 1 per g in G) / N_eff
 
-30. P_tau <- lista vuota
+30. P_tau <- []
 31. Per ogni coppia (i, j, sim) in P_valid con sim >= tau_coe:
-32.     Se parole(testo[i]) e parole(testo[j]) sono diverse:
+32.     If parole(testo[i]) != parole(testo[j]):
 33.         cross_doc <- (doc[i] != doc[j])
 34.         nums_i <- numeri(testo[i])
 35.         nums_j <- numeri(testo[j])
-36.         numeric_diff <- (nums_i non è vuoto e nums_j non è vuoto e nums_i != nums_j)
+36.         numeric_diff <- (nums_i non è vuoto /\ nums_j non è vuoto /\ nums_i != nums_j)
 37.         Aggiungi a P_tau (i, j, id[i], id[j], sim, cross_doc, numeric_diff)
 38. Ordina P_tau per cross_doc decrescente,	poi numeric_diff decrescente, poi sim decrescente
-39. Se max_judge_pairs è attivo:
+39. If max_judge_pairs is active:
 40.     P_giudice <- primi max_judge_pairs elementi di P_tau
-41. Altrimenti:
+41. Else:
 42.     P_giudice <- P_tau
 43. return (R, ridondanza_rate, G, P_tau, P_giudice, vicino)
 ```

@@ -32,7 +32,7 @@ Calcolo della copertura tematica
 
 1.  indici_validi <- indici i con F[i] = falso
 2.  n <- numero di indici_validi
-3.  Se n < 4: return error
+3.  If n < 4: return error
 4.  E_valid, C_valid, X_valid, I_valid, D_valid <- filtra E, C, X, I, D usando indici_validi
 
 5.  k_min <- 3 se n >= 6, altrimenti 2
@@ -42,12 +42,12 @@ Calcolo della copertura tematica
 9.      silhouette[k] <- SilhouetteScore(E_valid, modello_k.labels)
 10. k_auto <- k corrispondente alla silhouette massima, se disponibile
 
-11. Se K_in <= 0:
-12.     Se k_auto è disponibile:
+11. If K_in <= 0:
+12.     If k_auto is available:
 13.         K <- k_auto
-14.     Altrimenti:
+14.     Else:
 15.         K <- max(2, min(3, n - 1))
-16. Altrimenti:
+16. Else:
 17.     K <- max(2, min(K_in, n - 1))
 
 18. modello <- KMeans(E_valid, K, n_init=10, random_state=0)
@@ -61,7 +61,7 @@ Calcolo della copertura tematica
 26. bilanciamento <- entropia normalizzata delle quote non nulle: -somma(quota[k] * ln(quota[k])) / ln(K)
 27. Calcola densità dei cluster, centroidi 3D e distribuzione per documento usando E_valid, C_valid e D_valid
 
-28. Se T_att contiene almeno un tema atteso:
+28. If T_att contiene almeno un tema atteso:
 29.     coppie <- tutte le coppie (area, tema) definite in T_att
 30.     E_temi <- Encode(temi delle coppie, modello_embedding)
 31.     similarita <- E_temi * trasposta(E_valid)
@@ -72,7 +72,7 @@ Calcolo della copertura tematica
 36.     copertura_KB <- temi coperti / numero totale di temi attesi
 37.     Per ogni area:
 38.         copertura_area[area] <- temi coperti nell'area / temi attesi nell'area
-39. Altrimenti:
+39. Else:
 40.     copertura_KB, copertura_area <- None
 
 41. labels_completi <- vettore di N valori inizializzato a -1

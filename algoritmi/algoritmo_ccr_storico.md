@@ -36,21 +36,20 @@ Monitoraggio storico CCR
 7.      C <- r.cp_kb
 8.      R <- r.redundancy_r
 9.      H <- r.coherence
-10.     Se C, R o H non sono disponibili:
+10.     If C, R o H non sono disponibili:
 11.         Esclusi_per_KB[r.kb_name] <- Esclusi_per_KB[r.kb_name] + 1
 12.         continue
 13.     Copertura_pct <- 100 * C
 14.     Qualita_ridondanza_pct <- 100 * (1 - R)
 15.     Coerenza_pct <- 100 * H
 16.     CCR <- 100 * C * (1 - R) * H
-17.     Aggiungi a Punti:
-            ID, nome KB, data, metriche percentuali e CCR
+17.     Aggiungi a Punti: ID, nome KB, data, metriche percentuali e CCR
 
-18.  Se Punti non è vuota:
+18.  If Punti non è vuota:
 19.      KB_predefinita <- KB dell'ultimo punto in Punti
-20.  Altrimenti se Nomi_KB non è vuota:
+20.  Elif Nomi_KB non è vuota:
 21.      KB_predefinita <- prima KB in Nomi_KB
-22.  Altrimenti:
+22.  Else:
 23.      KB_predefinita <- None
 
 24.  return (Nomi_KB, KB_predefinita, Punti, Esclusi_per_KB)
@@ -68,6 +67,6 @@ $$CCR = C \cdot (1-R) \cdot H$$
 
 Nel payload della route i singoli indicatori sono convertiti in percentuale. La formula equivalente applicata alle percentuali è:
 
-$$CCR_{\%} = \frac{C_{\%} \cdot Q_{R,\%} \cdot H_{\%}}{100^2}$$
+$$CCR_{\%} = \frac{C_{\%} \cdot Q_{R\%} \cdot H_{\%}}{100^2}$$
 
 Il prodotto rende l'indice penalizzante: un valore basso in una dimensione riduce il CCR anche se gli altri valori sono alti. Il CCR è un indicatore sintetico per seguire le run nel tempo; non sostituisce la lettura delle tre metriche individuali.

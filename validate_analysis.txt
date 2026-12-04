@@ -1,0 +1,9 @@
+[start] caricati 348 chunk base da ..\output\chunks_semantic.jsonl.
+[first step] copertura: rimossi 21 chunk appartenti a 3 documenti.
+[success] è stato salvato in ..\output\chunks_val_coverage.jsonl (327 chunk).
+[second step] ridondanza: aggiunti 82 duplicati su 430 totali (~0.190698 quota extra).
+[success] è stato salvato in ..\output\chunks_val_redundancy.jsonl (430 chunk).
+[third step] coerenza: aggiunte 20 coppie contradditorie cross-documento.
+[success] è stato salvato in ..\output\chunks_val_coherence.jsonl (368 chunk).
+[foruth step] segmentazione: degradati 104 chunk in frammenti corti e troncati.
+[success] è stato salvato in ..\output\chunks_val_segmentation.jsonl (443 chunk).

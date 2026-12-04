@@ -1,0 +1,533 @@
+{
+  "settings": {
+    "judge_sample_per_file": 30,
+    "judge_model": "qwen2.5:7b-instruct",
+    "l_min": null,
+    "l_max": null,
+    "weights": {
+      "length": 0.5,
+      "autonomy": 0.5
+    },
+    "seed": 0
+  },
+  "runs": [
+    {
+      "label": "semantic",
+      "file": "output\\chunks_semantic.jsonl",
+      "summary": {
+        "n_chunks": 348,
+        "n_documents": 37,
+        "chunk_size": 500,
+        "sl": 0.07471264367816093,
+        "st": 0.7,
+        "st_source": "llm",
+        "s": 0.6126436781609196,
+        "seconds": 372.2
+      },
+      "lengths": {
+        "l_min": 100,
+        "l_max": 500,
+        "min": 1,
+        "max": 500,
+        "mean": 320.69827586206895,
+        "median": 343.5,
+        "n_short": 26,
+        "n_long": 0
+      },
+      "truncation": {
+        "heuristic_share": 0.022988505747126436,
+        "llm": {
+          "planned": 30,
+          "n_classified": 30,
+          "n_valid": 30,
+          "n_invalid": 0,
+          "counts": {
+            "autonomo": 9,
+            "parziale": 21,
+            "ambiguo": 0
+          },
+          "gt": 0.7,
+          "ci": [
+            0.5212387898833981,
+            0.8333543735604105
+          ]
+        }
+      },
+      "classified": [
+        {
+          "index": 2,
+          "chunk_id": "Airbus A350.pdf::0002",
+          "doc_id": "Airbus A350.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola '1'."
+        },
+        {
+          "index": 34,
+          "chunk_id": "Boarding Process.pdf::0000",
+          "doc_id": "Boarding Process.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola '24'."
+        },
+        {
+          "index": 58,
+          "chunk_id": "Careers at CloudWay 24.pdf::0001",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'travel'."
+        },
+        {
+          "index": 65,
+          "chunk_id": "Careers at CloudWay 24.pdf::0008",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Responsibilities'."
+        },
+        {
+          "index": 74,
+          "chunk_id": "Careers at CloudWay 24.pdf::0017",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'operations'."
+        },
+        {
+          "index": 82,
+          "chunk_id": "Careers at CloudWay 24.pdf::0025",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'engineers' e manca il completamento dell'elenco delle posizioni aperte."
+        },
+        {
+          "index": 110,
+          "chunk_id": "Check Your Visa and Passport Requirements.pdf::0004",
+          "doc_id": "Check Your Visa and Passport Requirements.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo inizia con una frase completa ma termina con un'idea iniziata dopo la parola 'separate'."
+        },
+        {
+          "index": 142,
+          "chunk_id": "Dangerous Goods Policy.pdf::0005",
+          "doc_id": "Dangerous Goods Policy.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'only'."
+        },
+        {
+          "index": 168,
+          "chunk_id": "Employee Insurance Policy.pdf::0007",
+          "doc_id": "Employee Insurance Policy.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo il numero '2'."
+        },
+        {
+          "index": 176,
+          "chunk_id": "Feedback or Complaints.pdf::0007",
+          "doc_id": "Feedback or Complaints.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'promptly'."
+        },
+        {
+          "index": 184,
+          "chunk_id": "Fine-Dining Menus.pdf::0007",
+          "doc_id": "Fine-Dining Menus.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina in mezzo alla frase dopo la parola 'friendly'."
+        },
+        {
+          "index": 190,
+          "chunk_id": "Flying with Children.pdf::0003",
+          "doc_id": "Flying with Children.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'process' e include un elenco iniziato senza essere completato."
+        },
+        {
+          "index": 195,
+          "chunk_id": "Flying with Children.pdf::0008",
+          "doc_id": "Flying with Children.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'plans' e manca la conclusione dell'ultima frase."
+        },
+        {
+          "index": 198,
+          "chunk_id": "How to Book a Flight.pdf::0002",
+          "doc_id": "How to Book a Flight.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo inizia con un numero diverso dal primo della lista e termina a metà frase dopo la parola 'preferences'."
+        },
+        {
+          "index": 206,
+          "chunk_id": "How to Earn SkyPoints.pdf::0004",
+          "doc_id": "How to Earn SkyPoints.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'lifestyle'."
+        },
+        {
+          "index": 210,
+          "chunk_id": "How to Earn SkyPoints.pdf::0008",
+          "doc_id": "How to Earn SkyPoints.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo il numero 3."
+        },
+        {
+          "index": 231,
+          "chunk_id": "Mumbai Inbound & Outbound Flights.pdf::0007",
+          "doc_id": "Mumbai Inbound & Outbound Flights.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Mumbai'."
+        },
+        {
+          "index": 253,
+          "chunk_id": "Mumbai Inbound & Outbound Flights.pdf::0029",
+          "doc_id": "Mumbai Inbound & Outbound Flights.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola '8'."
+        },
+        {
+          "index": 324,
+          "chunk_id": "Travelling with Pets.pdf::0007",
+          "doc_id": "Travelling with Pets.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo inizia con un numero e termina a metà frase dopo la parola 'Support'."
+        },
+        {
+          "index": 337,
+          "chunk_id": "Visa and Passport Requirements Asia.pdf::0005",
+          "doc_id": "Visa and Passport Requirements Asia.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'borders' e non è chiaramente collegato al testo precedente."
+        },
+        {
+          "index": 344,
+          "chunk_id": "Web Check-In Guide.pdf::0003",
+          "doc_id": "Web Check-In Guide.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'cab-'."
+        },
+        {
+          "index": 22,
+          "chunk_id": "Awards & Recognitions.pdf::0001",
+          "doc_id": "Awards & Recognitions.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo è una lista completa di premi senza riferimenti mancanti o frasi incomplete."
+        },
+        {
+          "index": 80,
+          "chunk_id": "Careers at CloudWay 24.pdf::0023",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia e finisce in modo naturale e contiene informazioni complete su location, qualifiche educative e professionali, e responsabilità."
+        },
+        {
+          "index": 134,
+          "chunk_id": "Damaged Baggage Policy.pdf::0005",
+          "doc_id": "Damaged Baggage Policy.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia con un titolo e presenta informazioni complete e comprensibili su esclusioni, contatti e consigli, terminando in modo naturale."
+        },
+        {
+          "index": 151,
+          "chunk_id": "Delayed Baggage.pdf::0004",
+          "doc_id": "Delayed Baggage.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia con un numero che sembra essere un titolo o un'introduzione, ma poi si evolve in una lista completa e comprensibile."
+        },
+        {
+          "index": 189,
+          "chunk_id": "Flying with Children.pdf::0002",
+          "doc_id": "Flying with Children.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia con un elenco puntato e termina in modo naturale, fornendo informazioni complete sui servizi per famiglie all'aeroporto."
+        },
+        {
+          "index": 192,
+          "chunk_id": "Flying with Children.pdf::0005",
+          "doc_id": "Flying with Children.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia e finisce in modo naturale e contiene informazioni comprensibili senza il necessitare di contesto esterno."
+        },
+        {
+          "index": 263,
+          "chunk_id": "Special Assistance.pdf::0000",
+          "doc_id": "Special Assistance.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia e finisce in modo naturale e contiene tutte le parti necessarie per essere comprensibile."
+        },
+        {
+          "index": 279,
+          "chunk_id": "Special Baggage Policy.pdf::0008",
+          "doc_id": "Special Baggage Policy.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia con un numero che sembra essere un titolo o un'introduzione, ma poi si evolve in una lista completa e comprensibile, seguita da informazioni di contatto che chiudono l'argomento in modo naturale."
+        },
+        {
+          "index": 321,
+          "chunk_id": "Travelling with Pets.pdf::0004",
+          "doc_id": "Travelling with Pets.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo è completo e comprensibile da solo, inizia e finisce in modo naturale."
+        }
+      ],
+      "judge_error": null,
+      "warnings": [
+        "Segmentazione: St stimato su un campione casuale di 30/348 chunk (intervallo 95%: 52%-83%)."
+      ]
+    },
+    {
+      "label": "val_segmentation",
+      "file": "output\\chunks_val_segmentation.jsonl",
+      "summary": {
+        "n_chunks": 443,
+        "n_documents": 37,
+        "chunk_size": 500,
+        "sl": 0.27765237020316025,
+        "st": 0.8,
+        "st_source": "llm",
+        "s": 0.4611738148984199,
+        "seconds": 357.9
+      },
+      "lengths": {
+        "l_min": 100,
+        "l_max": 500,
+        "min": 1,
+        "max": 500,
+        "mean": 214.57562076749434,
+        "median": 140.0,
+        "n_short": 123,
+        "n_long": 0
+      },
+      "truncation": {
+        "heuristic_share": 0.22573363431151242,
+        "llm": {
+          "planned": 30,
+          "n_classified": 30,
+          "n_valid": 30,
+          "n_invalid": 0,
+          "counts": {
+            "autonomo": 6,
+            "parziale": 24,
+            "ambiguo": 0
+          },
+          "gt": 0.8,
+          "ci": [
+            0.6269395261897256,
+            0.9049502189759876
+          ]
+        }
+      },
+      "classified": [
+        {
+          "index": 24,
+          "chunk_id": "Armed Forces Discount Program.pdf::0006",
+          "doc_id": "Armed Forces Discount Program.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'reach' e manca il titolo o il testo di introduzione."
+        },
+        {
+          "index": 27,
+          "chunk_id": "Awards & Recognitions.pdf::0022",
+          "doc_id": "Awards & Recognitions.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Airline'."
+        },
+        {
+          "index": 38,
+          "chunk_id": "Baggage Allowance.pdf::0003",
+          "doc_id": "Baggage Allowance.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola '24'."
+        },
+        {
+          "index": 56,
+          "chunk_id": "Boeing 787 Dreamliner.pdf::8046",
+          "doc_id": "Boeing 787 Dreamliner.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'premium'."
+        },
+        {
+          "index": 62,
+          "chunk_id": "Cancel Your Booking.pdf::0052",
+          "doc_id": "Cancel Your Booking.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'amount'."
+        },
+        {
+          "index": 65,
+          "chunk_id": "Cancel Your Booking.pdf::0054",
+          "doc_id": "Cancel Your Booking.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'o'."
+        },
+        {
+          "index": 67,
+          "chunk_id": "Cancel Your Booking.pdf::0005",
+          "doc_id": "Cancel Your Booking.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'information'."
+        },
+        {
+          "index": 69,
+          "chunk_id": "Careers at CloudWay 24.pdf::0000",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'experiences'."
+        },
+        {
+          "index": 78,
+          "chunk_id": "Careers at CloudWay 24.pdf::0006",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Administration'."
+        },
+        {
+          "index": 88,
+          "chunk_id": "Careers at CloudWay 24.pdf::0071",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Loc'."
+        },
+        {
+          "index": 108,
+          "chunk_id": "Careers at CloudWay 24.pdf::0029",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo inizia con un numero senza contesto e termina a metà frase dopo la parola 'equipment'."
+        },
+        {
+          "index": 115,
+          "chunk_id": "Careers at CloudWay 24.pdf::0090",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Mumbai'."
+        },
+        {
+          "index": 191,
+          "chunk_id": "Delayed Baggage.pdf::0003",
+          "doc_id": "Delayed Baggage.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'regulations'."
+        },
+        {
+          "index": 198,
+          "chunk_id": "Employee Free Tickets & Discounts Policy.pdf::0156",
+          "doc_id": "Employee Free Tickets & Discounts Policy.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Pilots'."
+        },
+        {
+          "index": 237,
+          "chunk_id": "Fine-Dining Menus.pdf::0009",
+          "doc_id": "Fine-Dining Menus.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo il numero '2'."
+        },
+        {
+          "index": 259,
+          "chunk_id": "How to Earn SkyPoints.pdf::0003",
+          "doc_id": "How to Earn SkyPoints.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'car'."
+        },
+        {
+          "index": 279,
+          "chunk_id": "Modify Trip Dates.pdf::0005",
+          "doc_id": "Modify Trip Dates.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina in modo troncato senza una conclusione coerente."
+        },
+        {
+          "index": 283,
+          "chunk_id": "Mumbai Inbound & Outbound Flights.pdf::0001",
+          "doc_id": "Mumbai Inbound & Outbound Flights.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'D.C.'."
+        },
+        {
+          "index": 295,
+          "chunk_id": "Mumbai Inbound & Outbound Flights.pdf::8234",
+          "doc_id": "Mumbai Inbound & Outbound Flights.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Ai'."
+        },
+        {
+          "index": 307,
+          "chunk_id": "Mumbai Inbound & Outbound Flights.pdf::0019",
+          "doc_id": "Mumbai Inbound & Outbound Flights.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Mumbai'."
+        },
+        {
+          "index": 332,
+          "chunk_id": "Mumbai Inbound & Outbound Flights.pdf::0038",
+          "doc_id": "Mumbai Inbound & Outbound Flights.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'choices'."
+        },
+        {
+          "index": 371,
+          "chunk_id": "Staff Accommodation Policy.pdf::8295",
+          "doc_id": "Staff Accommodation Policy.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'partners'."
+        },
+        {
+          "index": 378,
+          "chunk_id": "Staff Expense Claim Procedure.pdf::8301",
+          "doc_id": "Staff Expense Claim Procedure.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'Proces'."
+        },
+        {
+          "index": 385,
+          "chunk_id": "Student Offers.pdf::8305",
+          "doc_id": "Student Offers.pdf",
+          "classe": "parziale",
+          "motivo": "Il testo termina a metà frase dopo la parola 'change'."
+        },
+        {
+          "index": 28,
+          "chunk_id": "Awards & Recognitions.pdf::8022",
+          "doc_id": "Awards & Recognitions.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia con un titolo e elenca premi in modo completo e comprensibile."
+        },
+        {
+          "index": 29,
+          "chunk_id": "Awards & Recognitions.pdf::0002",
+          "doc_id": "Awards & Recognitions.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia con un titolo e elenca puntualmente tre riconoscimenti senza riferimenti incoerenti o mancanza di contesto."
+        },
+        {
+          "index": 121,
+          "chunk_id": "Careers at CloudWay 24.pdf::0037",
+          "doc_id": "Careers at CloudWay 24.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia con un numero seguito da punti e continua con una serie di punti elenco che terminano in modo naturale."
+        },
+        {
+          "index": 192,
+          "chunk_id": "Delayed Baggage.pdf::0004",
+          "doc_id": "Delayed Baggage.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia con un numero che sembra essere un titolo o un'introduzione, ma poi si evolve in una lista completa e comprensibile."
+        },
+        {
+          "index": 263,
+          "chunk_id": "How to Earn SkyPoints.pdf::0007",
+          "doc_id": "How to Earn SkyPoints.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia e finisce in modo naturale e contiene informazioni complete su retro-claims e sul programma SkyPoints 24."
+        },
+        {
+          "index": 344,
+          "chunk_id": "Special Baggage Policy.pdf::0001",
+          "doc_id": "Special Baggage Policy.pdf",
+          "classe": "autonomo",
+          "motivo": "Il testo inizia con un titolo e elenca diversi tipi di bagagli speciali, terminando con una nota finale su munizioni."
+        }
+      ],
+      "judge_error": null,
+      "warnings": [
+        "Segmentazione: St stimato su un campione casuale di 30/443 chunk (intervallo 95%: 63%-90%)."
+      ]
+    }
+  ]
+}

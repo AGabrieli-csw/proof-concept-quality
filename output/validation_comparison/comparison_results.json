@@ -1,0 +1,1103 @@
+{
+  "settings": {
+    "expected_topics_file": "C:\\Users\\AGabrieli\\OneDrive - centrosoftware.com\\Desktop\\proof-concept-quality\\attesi.txt",
+    "expected_topics": {
+      "Fleet & Cabins": [
+        "Airbus and Boeing cabin configuration",
+        "CloudLux, CloudElite, and CloudComfort travel classes",
+        "passenger seating capacity and seat pitch features"
+      ],
+      "Bookings & Check-in": [
+        "flight booking management and trip date modification",
+        "boarding procedures and special assistance",
+        "seat upgrades and airport lounge access"
+      ],
+      "Baggage Policy": [
+        "checked baggage and carry-on hand luggage allowance",
+        "allowed items and restricted baggage rules"
+      ],
+      "Loyalty Program": [
+        "earning and redeeming SkyPoints loyalty points",
+        "frequent flyer card benefits and tiers"
+      ],
+      "Travel Documents & Insurance": [
+        "Schengen and international visa requirements",
+        "travel insurance coverage and loss compensation policies"
+      ]
+    },
+    "judge_pairs_per_dataset": 30,
+    "judge_model": "qwen2.5:7b-instruct",
+    "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+    "redundancy_threshold": 0.92,
+    "candidate_threshold": 0.85,
+    "topic_threshold": 0.55
+  },
+  "runs": [
+    {
+      "label": "semantic",
+      "file": "output\\chunks_semantic.jsonl",
+      "summary": {
+        "n_chunks": 348,
+        "n_analyzed": 329,
+        "n_fragments": 19,
+        "n_documents": 37,
+        "n_candidates": 48,
+        "var3": 0.24822343649775813,
+        "seconds": 65.8
+      },
+      "coverage": {
+        "cp_kb": 0.75,
+        "n_expected": 12,
+        "n_covered": 9,
+        "missing_topics": [
+          "frequent flyer card benefits and tiers",
+          "Schengen and international visa requirements",
+          "travel insurance coverage and loss compensation policies"
+        ]
+      },
+      "redundancy": {
+        "R": 0.0060790273556231,
+        "metrics": {
+          "threshold": 0.92,
+          "redundant_chunks": 2,
+          "redundant_chunk_share": 0.0060790273556231,
+          "n_groups": 1,
+          "max_group_size": 2,
+          "mean_group_size": 2.0,
+          "excess_units": 1,
+          "redundancy_rate": 0.00303951367781155,
+          "pairs_cross_doc": 0,
+          "pairs_same_doc": 1
+        }
+      },
+      "coherence": {
+        "coerenza": 1.0,
+        "coerenza_chunks": 1.0,
+        "C_pairs": 0.0,
+        "C_chunks": 0.0,
+        "n_candidates": 48,
+        "n_judged": 30,
+        "n_invalid": 0,
+        "n_contradictions": 0,
+        "judged_share": 0.625
+      },
+      "judged_pairs": [
+        {
+          "a": "Airbus A350.pdf::0003",
+          "b": "Boeing 787 Dreamliner.pdf::0004",
+          "similarity": 0.9457692503929138,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio aereotrattato, CloudComfort (Premium Economy), ma forniscono informazioni diverse. Il Testo A elenca i dettagli sulle sedie e i servizi offerti, mentre il Testo B menziona gli accessori e gli amenity inclusi."
+        },
+        {
+          "a": "Airbus A350.pdf::0001",
+          "b": "Boeing 787 Dreamliner.pdf::0002",
+          "similarity": 0.9437345266342163,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di First Class, ma forniscono dettagli diversi sui vari aspetti. Il Testo A si concentra sulle suite private, il sistema di divertimento, il servizio personale e i kit di benessere, mentre il Testo B elenca le comodità personali, l'equipaggiamento di divertimento, il servizio di pasto e altri vantaggi."
+        },
+        {
+          "a": "Airbus A380.pdf::0004",
+          "b": "Boeing 787 Dreamliner.pdf::0004",
+          "similarity": 0.9424628615379333,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio aereotravel (Premium Economy o CloudComfort) ma forniscono informazioni diverse. Il Testo A si concentra sulle caratteristiche dei sedili e sulle prestazioni, mentre il Testo B elenca gli accessori e i servizi aggiuntivi."
+        },
+        {
+          "a": "Airbus A350.pdf::0001",
+          "b": "Airbus A380.pdf::0002",
+          "similarity": 0.9404909610748291,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del servizio First Class offerto da CloudLux, ma forniscono informazioni diverse. Il primo elenca dettagli specifici come i touchscreens 21” e l'accesso diretto all'isola centrale, mentre il secondo menziona schermi di dimensioni maggiori e un minibar privato."
+        },
+        {
+          "a": "Airbus A350.pdf::0003",
+          "b": "Airbus A380.pdf::0004",
+          "similarity": 0.9345887899398804,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del CloudComfort in Premium Economy, ma forniscono informazioni diverse. Il Testo A si concentra sulle dimensioni e sulle funzionalità specifiche dei sedili, mentre il Testo B elenca ulteriori servizi e comodità offerti."
+        },
+        {
+          "a": "Airbus A380.pdf::0002",
+          "b": "Boeing 787 Dreamliner.pdf::0002",
+          "similarity": 0.9342604875564575,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di First Class offerto da CloudLux, ma forniscono dettagli diversi. Il Testo A elenca le caratteristiche del sedile e i servizi offerti, mentre il Testo B elenca gli accessori e i servizi aggiuntivi."
+        },
+        {
+          "a": "Airbus A350.pdf::0002",
+          "b": "Boeing 787 Dreamliner.pdf::0003",
+          "similarity": 0.9283496141433716,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del CloudElite Business Class, ma forniscono informazioni diverse. Il Testo A elenca le caratteristiche specifiche di ogni elemento, mentre il Testo B riassume in modo più conciso alcune di queste caratteristiche."
+        },
+        {
+          "a": "Airbus A350.pdf::0004",
+          "b": "Boeing 787 Dreamliner.pdf::0005",
+          "similarity": 0.9193443059921265,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del servizio CloudSaver, ma forniscono informazioni diverse. Il Testo A elenca dettagli specifici come la configurazione dei sedili e le prestazioni WiFi, mentre il Testo B menziona l'entertainment e i servizi di bordo generici."
+        },
+        {
+          "a": "Boeing 787 Dreamliner.pdf::0002",
+          "b": "Lounge Access.pdf::0001",
+          "similarity": 0.9172660112380981,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di prima classe CloudLux ma forniscono informazioni diverse. Il Testo A si concentra sul comfort e gli svantaggi, mentre il Testo B sulle politiche di accesso e sulle caratteristiche dei lounge."
+        },
+        {
+          "a": "Airbus A350.pdf::0002",
+          "b": "Airbus A380.pdf::0003",
+          "similarity": 0.910507321357727,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del Business Class di CloudElite, ma forniscono informazioni diverse. Il Testo A elenca dettagli specifici come i letti a schianto e i diversi servizi offerti, mentre il Testo B menziona un layout a disegno di pesci e alcune caratteristiche come i letti a 180° e i servizi di bordo."
+        },
+        {
+          "a": "Airbus A380.pdf::0003",
+          "b": "Boeing 787 Dreamliner.pdf::0003",
+          "similarity": 0.9004399180412292,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero i servizi offerti nella Business Class CloudElite, ma forniscono informazioni diverse. Il Testo A elenca i tipi di sedie e le caratteristiche generali, mentre il Testo B specifica i comfort e i servizi."
+        },
+        {
+          "a": "Airbus A350.pdf::0001",
+          "b": "Lounge Access.pdf::0001",
+          "similarity": 0.8967966437339783,
+          "relation": "non correlato",
+          "explanation": "Il Testo A elenca le caratteristiche delle suite First Class, mentre il Testo B descrive i servizi e le infrastrutture del lounge."
+        },
+        {
+          "a": "Modify Trip Dates.pdf::0005",
+          "b": "Web Check-In Guide.pdf::0006",
+          "similarity": 0.8891839981079102,
+          "relation": "complementare",
+          "explanation": "I due testi forniscono informazioni sulle modalità di contatto per l'aiuto, ma utilizzano diverse terminologie e strutturazioni. Il primo testo elenca diversi canali di supporto, mentre il secondo fornisce link specifici e informazioni orarie."
+        },
+        {
+          "a": "Upgrade Your Seat.pdf::0005",
+          "b": "Web Check-In Guide.pdf::0006",
+          "similarity": 0.8798335790634155,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i metodi di contatto del supporto clienti, inclusi chat, email e telefonata, mentre il Testo B fornisce un link diretto al supporto online e menziona il servizio di assistenza clienti 24 ore su 24."
+        },
+        {
+          "a": "Cancel Your Booking.pdf::0005",
+          "b": "Upgrade Your Seat.pdf::0005",
+          "similarity": 0.8782768845558167,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i metodi di contatto del customer care disponibili 24/7, mentre il Testo B fornisce informazioni sui termini e condizioni e suggerisce di consultare il sito web per ulteriori dettagli."
+        },
+        {
+          "a": "Airbus A380.pdf::0002",
+          "b": "Lounge Access.pdf::0001",
+          "similarity": 0.8741849660873413,
+          "relation": "non correlato",
+          "explanation": "Il Testo A descrive i dettagli dei servizi offerti nella First Class di CloudLux, mentre il Testo B elenca le caratteristiche di un'area lounge privata per First Class, trattando due aree differenti dell'esperienza di viaggio."
+        },
+        {
+          "a": "Cancel Your Booking.pdf::0005",
+          "b": "Web Check-In Guide.pdf::0006",
+          "similarity": 0.8682633638381958,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i metodi di contatto del servizio clienti 24/7, mentre il Testo B fornisce il link specifico per il supporto e menziona il messaggio promozionale della compagnia."
+        },
+        {
+          "a": "Employee Free Tickets & Discounts Policy.pdf::0004",
+          "b": "How to Earn SkyPoints.pdf::0000",
+          "similarity": 0.8583353161811829,
+          "relation": "non correlato",
+          "explanation": "Testo A descrive le condizioni di accumulo di SkyPoints 24 per biglietti a prezzo ridotto, mentre Testo B spiega come si accumulano i SkyPoints 24 per i voli effettuati."
+        },
+        {
+          "a": "Employee Free Tickets & Discounts Policy.pdf::0004",
+          "b": "How to Earn SkyPoints.pdf::0005",
+          "similarity": 0.854520320892334,
+          "relation": "non correlato",
+          "explanation": "Testo A descrive i termini e le condizioni per l'acquisizione di SkyPoints 24 su biglietti a basso costo, mentre Testo B parla di promozioni speciali che offrono bonus di punti durante periodi festivi o per viaggi significativi. I due testi trattano aspetti diversi del programma di fedeltà."
+        },
+        {
+          "a": "Baggage Allowance.pdf::0000",
+          "b": "Special Baggage Policy.pdf::0000",
+          "similarity": 0.8516783118247986,
+          "relation": "complementare",
+          "explanation": "Il Testo A parla delle politiche di bagagli standard per ogni classe di cabina, mentre il Testo B si concentra sulle politiche per bagagli speciali, fornendo dettagli su quanto è consentito per diverse tipologie di oggetti."
+        },
+        {
+          "a": "Modify Trip Dates.pdf::0005",
+          "b": "Upgrade Your Seat.pdf::0005",
+          "similarity": 0.9022313356399536,
+          "relation": "complementare",
+          "explanation": "I due testi forniscono informazioni sulle modalità di contatto del supporto clienti, ma utilizzano strumenti differenti e aggiungono ulteriori opzioni come l'email."
+        },
+        {
+          "a": "Baggage Allowance.pdf::0004",
+          "b": "Special Baggage Policy.pdf::0001",
+          "similarity": 0.8598800897598267,
+          "relation": "complementare",
+          "explanation": "Testo A elenca gli articoli accettati come parte della valigia a bordo, mentre Testo B fornisce dettagli sui vari tipi di valigia speciali consentiti, inclusi gli sportivi e musicali."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0013",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0015",
+          "similarity": 0.9857889413833618,
+          "relation": "non correlato",
+          "explanation": "I due testi descrivono itinerari aerei diversi, con partenze e arrivi in ordine inverso e diverse destinazioni."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0034",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0036",
+          "similarity": 0.9782048463821411,
+          "relation": "non correlato",
+          "explanation": "I due testi presentano informazioni di volo con diverse rotte e orari, non c'è alcuna relazione tra di essi."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0018",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0020",
+          "similarity": 0.9668097496032715,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero i voli da Mumbai, ma contengono informazioni diverse riguardo ai diversi voli e alle diverse compagnie aeree."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0006",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0010",
+          "similarity": 0.9297806024551392,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero viaggi aerei, ma non condividono le stesse informazioni. Il primo elenca tempi di volo per diverse rotte, mentre il secondo fornisce dettagli sugli orari di partenza e arrivo, durata del volo e tipo di aereo per diverse rotte, inclusa la durata del giorno successivo per alcuni voli."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0001",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0003",
+          "similarity": 0.9116502404212952,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di rotte di volo diverse. Il primo elenca le informazioni per diverse destinazioni partendo da BOM, mentre il secondo elenca informazioni per diverse destinazioni partendo da DFW."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0018",
+          "b": "Careers at CloudWay 24.pdf::0023",
+          "similarity": 0.9085721969604492,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di ruoli diversi all'interno della stessa compagnia aerea. Il primo testo descrive le responsabilità di un First Officer, mentre il secondo testo elenca le richieste per un pilota con un ruolo di comando."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0016",
+          "b": "Careers at CloudWay 24.pdf::0023",
+          "similarity": 0.8995295763015747,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di requisiti e paga per posizioni di piloti aerei, ma con profili e responsabilità molto diverse. Il primo si riferisce a piloti commerciali in formazione, mentre il secondo a piloti con esperienza e responsabilità di comando."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0020",
+          "b": "Careers at CloudWay 24.pdf::0023",
+          "similarity": 0.8969943523406982,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di ruoli diversi all'interno della stessa organizzazione, con diverse responsabilità e paga."
+        }
+      ],
+      "judge_error": null,
+      "warnings": [
+        "Coerenza: C calcolato solo sul 62% dei candidati (30/48); aumentare le coppie da giudicare per un valore completo."
+      ],
+      "seconds": 945.0
+    },
+    {
+      "label": "val_coverage",
+      "file": "output\\chunks_val_coverage.jsonl",
+      "summary": {
+        "n_chunks": 327,
+        "n_analyzed": 309,
+        "n_fragments": 18,
+        "n_documents": 34,
+        "n_candidates": 35,
+        "var3": 0.2542456203150667,
+        "seconds": 50.4
+      },
+      "coverage": {
+        "cp_kb": 0.5833333333333334,
+        "n_expected": 12,
+        "n_covered": 7,
+        "missing_topics": [
+          "Airbus and Boeing cabin configuration",
+          "passenger seating capacity and seat pitch features",
+          "frequent flyer card benefits and tiers",
+          "Schengen and international visa requirements",
+          "travel insurance coverage and loss compensation policies"
+        ]
+      },
+      "redundancy": {
+        "R": 0.006472491909385114,
+        "metrics": {
+          "threshold": 0.92,
+          "redundant_chunks": 2,
+          "redundant_chunk_share": 0.006472491909385114,
+          "n_groups": 1,
+          "max_group_size": 2,
+          "mean_group_size": 2.0,
+          "excess_units": 1,
+          "redundancy_rate": 0.003236245954692557,
+          "pairs_cross_doc": 0,
+          "pairs_same_doc": 1
+        }
+      },
+      "coherence": {
+        "coerenza": 0.9666666666666667,
+        "coerenza_chunks": 0.9935275080906149,
+        "C_pairs": 0.03333333333333333,
+        "C_chunks": 0.006472491909385114,
+        "n_candidates": 35,
+        "n_judged": 30,
+        "n_invalid": 0,
+        "n_contradictions": 1,
+        "judged_share": 0.8571428571428571
+      },
+      "judged_pairs": [
+        {
+          "a": "Modify Trip Dates.pdf::0005",
+          "b": "Web Check-In Guide.pdf::0006",
+          "similarity": 0.8891839981079102,
+          "relation": "complementare",
+          "explanation": "I due testi forniscono informazioni sulle modalità di contatto per l'aiuto, ma utilizzano diverse terminologie e strutturazioni. Il primo testo elenca diversi canali di supporto, mentre il secondo fornisce link specifici e informazioni orarie."
+        },
+        {
+          "a": "Upgrade Your Seat.pdf::0005",
+          "b": "Web Check-In Guide.pdf::0006",
+          "similarity": 0.8798336982727051,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i metodi di contatto del supporto clienti, inclusi chat, email e telefonata, mentre il Testo B fornisce un link diretto al supporto online e menziona il servizio di assistenza clienti 24 ore su 24."
+        },
+        {
+          "a": "Cancel Your Booking.pdf::0005",
+          "b": "Upgrade Your Seat.pdf::0005",
+          "similarity": 0.8782769441604614,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i metodi di contatto del customer care disponibili 24/7, mentre il Testo B fornisce informazioni sui termini e condizioni e suggerisce di consultare il sito web per ulteriori dettagli."
+        },
+        {
+          "a": "Cancel Your Booking.pdf::0005",
+          "b": "Web Check-In Guide.pdf::0006",
+          "similarity": 0.8682633638381958,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero come contattare il servizio clienti di CloudWay 24, ma forniscono informazioni diverse. Il primo menziona chat, app e helpline, mentre il secondo suggerisce di visitare un URL specifico."
+        },
+        {
+          "a": "Employee Free Tickets & Discounts Policy.pdf::0004",
+          "b": "How to Earn SkyPoints.pdf::0000",
+          "similarity": 0.8583354949951172,
+          "relation": "non correlato",
+          "explanation": "Testo A descrive le condizioni di accumulo di SkyPoints 24 per biglietti a prezzo ridotto, mentre Testo B spiega come si accumulano i SkyPoints 24 per i voli effettuati."
+        },
+        {
+          "a": "Employee Free Tickets & Discounts Policy.pdf::0004",
+          "b": "How to Earn SkyPoints.pdf::0005",
+          "similarity": 0.8545205593109131,
+          "relation": "non correlato",
+          "explanation": "Testo A descrive i termini e le condizioni per l'acquisizione di SkyPoints 24 su biglietti a basso costo, mentre Testo B parla di promozioni speciali che offrono bonus di punti durante periodi festivi o per viaggi significativi. I due testi trattano aspetti diversi del programma di fedeltà."
+        },
+        {
+          "a": "Baggage Allowance.pdf::0000",
+          "b": "Special Baggage Policy.pdf::0000",
+          "similarity": 0.8516783118247986,
+          "relation": "complementare",
+          "explanation": "Il Testo A parla delle politiche di bagagli standard per ogni classe di cabina, mentre il Testo B si concentra sulle politiche per bagagli speciali, fornendo dettagli su quanto è consentito per diverse tipologie di oggetti."
+        },
+        {
+          "a": "Modify Trip Dates.pdf::0005",
+          "b": "Upgrade Your Seat.pdf::0005",
+          "similarity": 0.9022312760353088,
+          "relation": "complementare",
+          "explanation": "I due testi forniscono informazioni sulle modalità di contatto del supporto clienti, ma utilizzano strumenti differenti e aggiungono ulteriori opzioni come l'email."
+        },
+        {
+          "a": "Baggage Allowance.pdf::0004",
+          "b": "Special Baggage Policy.pdf::0001",
+          "similarity": 0.8598797917366028,
+          "relation": "complementare",
+          "explanation": "Testo A elenca gli articoli accettati come parte della valigia a bordo, mentre Testo B fornisce dettagli sui vari tipi di valigia speciali consentiti, inclusi gli sportivi e musicali."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0013",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0015",
+          "similarity": 0.9857889413833618,
+          "relation": "contraddizione",
+          "explanation": "I due testi mostrano itinerari aerei simili ma con partenze e arrivi invertiti. Ad esempio, il volo CW24201 inizia a Mumbai e arriva a Toronto, mentre il volo CW24202 inizia a Toronto e arriva a Mumbai."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0034",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0036",
+          "similarity": 0.9782048463821411,
+          "relation": "non correlato",
+          "explanation": "I due testi presentano informazioni di volo per diverse rotte e con diversi numeri di volo, non c'è alcuna relazione tra di loro."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0018",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0020",
+          "similarity": 0.9668097496032715,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero i voli da Mumbai, ma contengono informazioni diverse riguardo ai diversi voli e alle diverse compagnie aeree."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0006",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0010",
+          "similarity": 0.9297806024551392,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero viaggi aerei, ma non condividono informazioni specifiche sullo stesso volo o per periodi temporali simili. I codici dei voli e i tempi di partenza/arrivo sono differenti tra i due testi."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0001",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0003",
+          "similarity": 0.9116502404212952,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di rotte di volo diverse. Il primo elenca varie destinazioni con tempi di partenza e arrivo, tipo di aereo e tempo di volo, mentre il secondo elenca solo alcune rotte con tempi di partenza, arrivo e tipo di aereo, ma senza i tempi di volo."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0018",
+          "b": "Careers at CloudWay 24.pdf::0023",
+          "similarity": 0.9085721969604492,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di ruoli diversi all'interno della stessa compagnia aerea. Il primo testo descrive le responsabilità di un First Officer, mentre il secondo testo elenca le richieste per un pilota con un ruolo di comando."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0016",
+          "b": "Careers at CloudWay 24.pdf::0023",
+          "similarity": 0.8995295763015747,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di requisiti e paga per posizioni di piloti aerei, ma con profili e responsabilità molto diverse. Il primo si riferisce a piloti commerciali in formazione, mentre il secondo a piloti con esperienza e responsabilità di comando."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0020",
+          "b": "Careers at CloudWay 24.pdf::0023",
+          "similarity": 0.8969943523406982,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di ruoli diversi all'interno della stessa organizzazione, con diverse responsabilità e paga."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0002",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0020",
+          "similarity": 0.8949458599090576,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di voli diversi, con destinazioni e tipi di aerei differenti. Il primo elenca voli USA a Mumbai, mentre il secondo elenca voli da diversi emiriati a Mumbai."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0016",
+          "b": "Careers at CloudWay 24.pdf::0018",
+          "similarity": 0.8941051959991455,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di requisiti e paga per ruoli diversi all'interno della stessa azienda, senza sovrapposizioni significative."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0002",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0018",
+          "similarity": 0.893151581287384,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di itinerari aerei diversi. Il primo elenca voli in uscita verso Mumbai, mentre il secondo elenca voli in arrivo a vari destinazioni."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0028",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0030",
+          "similarity": 0.8872101306915283,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di voli verso Mumbai e da Mumbai, ma non condividono informazioni sullo stesso volo o per lo stesso destinatario."
+        },
+        {
+          "a": "Cancel Your Booking.pdf::0000",
+          "b": "Cancel Your Booking.pdf::0002",
+          "similarity": 0.8868679404258728,
+          "relation": "complementare",
+          "explanation": "Il Testo A fornisce un'introduzione generale sul processo di annullamento dei biglietti con CloudWay 24, mentre il Testo B dettaglia i passaggi specifici per richiedere un rimborso."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0018",
+          "b": "Careers at CloudWay 24.pdf::0020",
+          "similarity": 0.8844106793403625,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di ruoli diversi all'interno della stessa struttura aziendale, specificando requisiti e compensi per ruoli di First Oﬀicer e Senior First Oﬀicer, rispettivamente."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0002",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0015",
+          "similarity": 0.8642081618309021,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di voli internazionali ma riguardano destinazioni e aerei diversi. Il primo testo parla di voli USA a Mumbai, mentre il secondo riguarda voli da diverse città canadesi a Mumbai."
+        },
+        {
+          "a": "Awards & Recognitions.pdf::0000",
+          "b": "Awards & Recognitions.pdf::0004",
+          "similarity": 0.8578145503997803,
+          "relation": "complementare",
+          "explanation": "Il Testo A enfatizza i premi e le riconoscimenti ottenuti da CloudWay 24 dal 2013, mentre il Testo B evidenzia la dedizione alla sicurezza, comfort e innovazione, ringraziando i passeggeri, i partner e l'industria."
+        },
+        {
+          "a": "How to Earn SkyPoints.pdf::0000",
+          "b": "How to Earn SkyPoints.pdf::0006",
+          "similarity": 0.8540456295013428,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i modi per guadagnare SkyPoints 24 attraverso i voli, mentre il Testo B fornisce informazioni su come accedere al proprio conto e controllare i punti, nonché i requisiti per la loro eligenza."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0008",
+          "b": "Careers at CloudWay 24.pdf::0012",
+          "similarity": 0.8535347580909729,
+          "relation": "complementare",
+          "explanation": "I due testi parlano entrambi di posizioni amministrative in Mumbai, ma la prima riguarda un Senior Manager con requisiti e compensi più elevati, mentre la seconda riguarda un Entry-level Manager con requisiti e compensi più bassi e responsabilità più limitate."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0002",
+          "b": "Mumbai Inbound & Outbound Flights.pdf::0030",
+          "similarity": 0.853149950504303,
+          "relation": "non correlato",
+          "explanation": "I due testi parlano di itinerari aerei diversi. Il primo elenca voli partenza da USA per Mumbai, mentre il secondo elenca voli partenza da Cina e Australia per Mumbai."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0000",
+          "b": "Careers at CloudWay 24.pdf::0006",
+          "similarity": 0.8521044254302979,
+          "relation": "complementare",
+          "explanation": "Il Testo A presenta un'introduzione generale ai posti di lavoro presso CloudWay 24, enfatizzando l'aspetto familiare e l'innovazione. Il Testo B fornisce istruzioni per la candidatura e introduce il dipartimento amministrativo, fornendo dettagli specifici sul processo di assunzione."
+        },
+        {
+          "a": "Feedback or Complaints.pdf::0001",
+          "b": "Feedback or Complaints.pdf::0003",
+          "similarity": 0.9345768690109253,
+          "relation": "non correlato",
+          "explanation": "Il Testo A descrive un form di feedback online con un URL specifico, mentre il Testo B fornisce istruzioni per inviare un'email di feedback o lagnanza tramite un indirizzo email e richiede dettagli diversi."
+        }
+      ],
+      "judge_error": null,
+      "warnings": [
+        "Coerenza: C calcolato solo sul 86% dei candidati (30/35); aumentare le coppie da giudicare per un valore completo."
+      ],
+      "seconds": 842.2
+    },
+    {
+      "label": "val_redundancy",
+      "file": "output\\chunks_val_redundancy.jsonl",
+      "summary": {
+        "n_chunks": 430,
+        "n_analyzed": 411,
+        "n_fragments": 19,
+        "n_documents": 37,
+        "n_candidates": 85,
+        "var3": 0.24331583020852457,
+        "seconds": 64.8
+      },
+      "coverage": {
+        "cp_kb": 0.75,
+        "n_expected": 12,
+        "n_covered": 9,
+        "missing_topics": [
+          "frequent flyer card benefits and tiers",
+          "Schengen and international visa requirements",
+          "travel insurance coverage and loss compensation policies"
+        ]
+      },
+      "redundancy": {
+        "R": 0.40145985401459855,
+        "metrics": {
+          "threshold": 0.92,
+          "redundant_chunks": 165,
+          "redundant_chunk_share": 0.40145985401459855,
+          "n_groups": 82,
+          "max_group_size": 3,
+          "mean_group_size": 2.0121951219512195,
+          "excess_units": 83,
+          "redundancy_rate": 0.20194647201946472,
+          "pairs_cross_doc": 0,
+          "pairs_same_doc": 84
+        }
+      },
+      "coherence": {
+        "coerenza": 1.0,
+        "coerenza_chunks": 1.0,
+        "C_pairs": 0.0,
+        "C_chunks": 0.0,
+        "n_candidates": 85,
+        "n_judged": 30,
+        "n_invalid": 0,
+        "n_contradictions": 0,
+        "judged_share": 0.35294117647058826
+      },
+      "judged_pairs": [
+        {
+          "a": "Airbus A350.pdf::0003",
+          "b": "Boeing 787 Dreamliner.pdf::0004",
+          "similarity": 0.9457693099975586,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio aereotrattato, CloudComfort (Premium Economy), ma forniscono informazioni diverse. Il Testo A elenca i dettagli sulle caratteristiche dei sedili e i servizi offerti, mentre il Testo B menziona gli accessori e gli amenity inclusi."
+        },
+        {
+          "a": "Airbus A350.pdf::0001",
+          "b": "Boeing 787 Dreamliner.pdf::0002",
+          "similarity": 0.9437345266342163,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di First Class, ma forniscono dettagli diversi sui vari aspetti. Il Testo A si concentra sulle suite private, il sistema di divertimento, il servizio personale e i kit di benessere, mentre il Testo B elenca le comodità personali, l'equipaggiamento di divertimento, il servizio di pasto e altri vantaggi."
+        },
+        {
+          "a": "Boeing 787 Dreamliner.pdf::0002",
+          "b": "Airbus A350.pdf::9018",
+          "similarity": 0.9437342882156372,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di prima classe CloudLux ma forniscono informazioni diverse. Il primo elenca dettagli sul comfort e i servizi, mentre il secondo fornisce un riepilogo più sintetico delle caratteristiche principali."
+        },
+        {
+          "a": "Airbus A380.pdf::0004",
+          "b": "Boeing 787 Dreamliner.pdf::0004",
+          "similarity": 0.9424629211425781,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio aereotravel (Premium Economy o CloudComfort) ma forniscono informazioni diverse. Il Testo A si concentra sulle caratteristiche dei sedili e sulle prestazioni, mentre il Testo B elenca gli accessori e i servizi aggiuntivi."
+        },
+        {
+          "a": "Boeing 787 Dreamliner.pdf::0004",
+          "b": "Airbus A380.pdf::9039",
+          "similarity": 0.9424628019332886,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio, CloudComfort, ma forniscono informazioni diverse. Il Testo A si concentra sulle caratteristiche del sedile e sulle comodità, mentre il Testo B elenca ulteriori dettagli sulle dimensioni del sedile, le funzionalità aggiuntive e i servizi offerti."
+        },
+        {
+          "a": "Airbus A380.pdf::0002",
+          "b": "Airbus A350.pdf::9018",
+          "similarity": 0.9404911994934082,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del servizio First Class offerto da CloudLux, ma forniscono informazioni diverse. Il primo testo elenca i servizi e i comfort offerti nelle suite, mentre il secondo testa specifica il numero di posti e i dettagli tecnici dell'entertainment system."
+        },
+        {
+          "a": "Airbus A350.pdf::0001",
+          "b": "Airbus A380.pdf::0002",
+          "similarity": 0.9404909610748291,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del servizio First Class offerto da CloudLux, ma forniscono informazioni diverse. Il primo elenca dettagli specifici come i touchscreens 21” e l'accesso diretto all'isola centrale, mentre il secondo menziona schermi di dimensioni maggiori e un minibar privato."
+        },
+        {
+          "a": "Airbus A350.pdf::0003",
+          "b": "Airbus A380.pdf::0004",
+          "similarity": 0.9345887899398804,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del CloudComfort in Premium Economy, ma forniscono informazioni diverse. Il Testo A si concentra sulle dimensioni e sulle funzionalità specifiche dei sedili, mentre il Testo B elenca ulteriori servizi e comodità offerti."
+        },
+        {
+          "a": "Airbus A350.pdf::0003",
+          "b": "Airbus A380.pdf::9039",
+          "similarity": 0.9345887899398804,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero i dettagli del servizio CloudComfort in Premium Economy, ma forniscono informazioni diverse. Il Testo A si concentra sulle caratteristiche specifiche come il numero di sedili e la disposizione, mentre il Testo B elenca le funzionalità come la larghezza delle sedie, il servizio di pasto e le dimensioni dello schermo personale."
+        },
+        {
+          "a": "Airbus A380.pdf::0002",
+          "b": "Boeing 787 Dreamliner.pdf::0002",
+          "similarity": 0.9342604875564575,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di First Class offerto da CloudLux, ma forniscono dettagli diversi. Il Testo A elenca le caratteristiche del sedile e i servizi offerti, mentre il Testo B elenca gli accessori e i servizi aggiuntivi."
+        },
+        {
+          "a": "Airbus A350.pdf::0002",
+          "b": "Boeing 787 Dreamliner.pdf::0003",
+          "similarity": 0.928349494934082,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del CloudElite Business Class, ma forniscono informazioni diverse. Il Testo A elenca le caratteristiche specifiche di ogni elemento, mentre il Testo B riassume in modo più conciso alcune di queste caratteristiche."
+        },
+        {
+          "a": "Airbus A350.pdf::0004",
+          "b": "Boeing 787 Dreamliner.pdf::0005",
+          "similarity": 0.9193443059921265,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del servizio CloudSaver, ma forniscono informazioni diverse. Il Testo A elenca dettagli specifici come la configurazione dei sedili e le prestazioni WiFi, mentre il Testo B menziona l'entertainment e i servizi di bordo generici."
+        },
+        {
+          "a": "Boeing 787 Dreamliner.pdf::0002",
+          "b": "Lounge Access.pdf::0001",
+          "similarity": 0.9172661304473877,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di prima classe CloudLux ma forniscono informazioni diverse. Il Testo A si concentra sul comfort e gli svantaggi, mentre il Testo B sulle politiche di accesso e sulle caratteristiche dei lounge."
+        },
+        {
+          "a": "Airbus A350.pdf::0002",
+          "b": "Airbus A380.pdf::0003",
+          "similarity": 0.910507321357727,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del Business Class di CloudElite, ma forniscono informazioni diverse. Il Testo A elenca dettagli specifici come i letti a schianto e i diversi servizi offerti, mentre il Testo B menziona un layout a disegno di pesci e alcune caratteristiche come i letti a 180° e i servizi di bordo."
+        },
+        {
+          "a": "Airbus A350.pdf::0002",
+          "b": "Airbus A380.pdf::9040",
+          "similarity": 0.910507321357727,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche della Business Class CloudElite, ma forniscono informazioni diverse. Il Testo A elenca dettagli specifici come i letti a schianto e i diversi servizi offerti, mentre il Testo B menziona un layout a disegno di pesci spennacchiati e alcune caratteristiche come i letti a 180° e i pannelli di alimentazione."
+        },
+        {
+          "a": "Boeing 787 Dreamliner.pdf::0003",
+          "b": "Airbus A380.pdf::9040",
+          "similarity": 0.900439977645874,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero i servizi offerti nella Business Class di CloudElite, ma forniscono informazioni diverse. Il Testo A si concentra sul comfort e sulle comodità, mentre il Testo B elenca i dettagli specifici dei sedili e delle caratteristiche."
+        },
+        {
+          "a": "Airbus A380.pdf::0003",
+          "b": "Boeing 787 Dreamliner.pdf::0003",
+          "similarity": 0.9004398584365845,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero i servizi offerti nella Business Class CloudElite, ma forniscono informazioni diverse. Il Testo A elenca i tipi di sedie e le caratteristiche generali, mentre il Testo B specifica i comfort e i servizi."
+        },
+        {
+          "a": "Airbus A350.pdf::0001",
+          "b": "Lounge Access.pdf::0001",
+          "similarity": 0.8967967629432678,
+          "relation": "non correlato",
+          "explanation": "Il Testo A elenca le caratteristiche delle suite First Class, mentre il Testo B descrive i servizi e le infrastrutture del lounge."
+        },
+        {
+          "a": "Lounge Access.pdf::0001",
+          "b": "Airbus A350.pdf::9018",
+          "similarity": 0.8967967629432678,
+          "relation": "non correlato",
+          "explanation": "Il Testo A elenca i benefici e le caratteristiche dei lounge di CloudLux First Class, mentre il Testo B descrive le caratteristiche dei sedili e dei servizi offerti ai passeggeri in prima classe."
+        },
+        {
+          "a": "Modify Trip Dates.pdf::0005",
+          "b": "Web Check-In Guide.pdf::0006",
+          "similarity": 0.8891839385032654,
+          "relation": "complementare",
+          "explanation": "I due testi forniscono informazioni sulle modalità di contatto per l'aiuto, ma utilizzano diverse terminologie e strutturazioni. Il primo testo elenca diversi canali di supporto, mentre il secondo fornisce link specifici e informazioni orarie."
+        },
+        {
+          "a": "Modify Trip Dates.pdf::0005",
+          "b": "Web Check-In Guide.pdf::9071",
+          "similarity": 0.8891839385032654,
+          "relation": "complementare",
+          "explanation": "I due testi forniscono informazioni sulle modalità di contatto per l'aiuto, ma utilizzano diverse terminologie e strutturazioni. Il primo testo elenca diversi canali di supporto, mentre il secondo fornisce link specifici e menziona l'orario di servizio."
+        },
+        {
+          "a": "Upgrade Your Seat.pdf::0005",
+          "b": "Web Check-In Guide.pdf::0006",
+          "similarity": 0.8798336982727051,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i metodi di contatto del supporto clienti, inclusi chat, email e telefonata, mentre il Testo B fornisce un link diretto al supporto online e menziona il servizio di assistenza clienti 24 ore su 24."
+        },
+        {
+          "a": "Upgrade Your Seat.pdf::0005",
+          "b": "Web Check-In Guide.pdf::9071",
+          "similarity": 0.8798336982727051,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i metodi di contatto per il supporto clienti, inclusi chat, email e telefonata, mentre il Testo B fornisce un link diretto al supporto online e menziona il servizio di assistenza clienti 24x7."
+        },
+        {
+          "a": "Cancel Your Booking.pdf::0005",
+          "b": "Upgrade Your Seat.pdf::0005",
+          "similarity": 0.8782769441604614,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i metodi di contatto del customer care disponibili 24/7, mentre il Testo B fornisce informazioni sui termini e condizioni e suggerisce di consultare il sito web per ulteriori dettagli."
+        },
+        {
+          "a": "Upgrade Your Seat.pdf::0005",
+          "b": "Cancel Your Booking.pdf::9051",
+          "similarity": 0.8782769441604614,
+          "relation": "complementare",
+          "explanation": "I due testi forniscono informazioni sullo stesso argomento, ovvero i modi di contattare il supporto clienti di CloudWay 24, ma con alcune differenze nel dettaglio. Il Testo A menziona anche il numero telefonico (toll-free) disponibile sul sito, mentre il Testo B fa riferimento alle FAQ come fonte di informazioni aggiuntive."
+        },
+        {
+          "a": "Airbus A380.pdf::0002",
+          "b": "Lounge Access.pdf::0001",
+          "similarity": 0.8741850256919861,
+          "relation": "non correlato",
+          "explanation": "Il Testo A descrive i dettagli dei servizi offerti nella First Class di CloudLux, mentre il Testo B elenca le caratteristiche di un'area lounge privata per First Class, trattando due aree differenti dell'esperienza di viaggio."
+        },
+        {
+          "a": "Web Check-In Guide.pdf::0006",
+          "b": "Cancel Your Booking.pdf::9051",
+          "similarity": 0.8682634830474854,
+          "relation": "complementare",
+          "explanation": "Il Testo A elenca i metodi di contatto per il supporto 24x7 e menziona il sito web, mentre il Testo B fornisce ulteriori dettagli sul tipo di supporto disponibile (chat, app, helpline) e suggerisce di visitare le FAQ per ulteriori informazioni."
+        },
+        {
+          "a": "Cancel Your Booking.pdf::0005",
+          "b": "Web Check-In Guide.pdf::0006",
+          "similarity": 0.8682633638381958,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero come contattare il servizio di assistenza CloudWay 24, ma forniscono informazioni diverse. Il primo menziona chat, app e helpline, mentre il secondo suggerisce di visitare un URL specifico."
+        },
+        {
+          "a": "Cancel Your Booking.pdf::0005",
+          "b": "Web Check-In Guide.pdf::9071",
+          "similarity": 0.8682633638381958,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero come contattare il servizio clienti di CloudWay 24, ma forniscono informazioni diverse. Il primo menziona chat, app e helpline, mentre il secondo suggerisce di visitare un URL specifico."
+        },
+        {
+          "a": "Cancel Your Booking.pdf::9051",
+          "b": "Web Check-In Guide.pdf::9071",
+          "similarity": 0.8682633638381958,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero come contattare il servizio clienti di CloudWay 24, ma forniscono informazioni diverse. Il primo menziona chat, app e helpline, mentre il secondo suggerisce di visitare un URL specifico."
+        }
+      ],
+      "judge_error": null,
+      "warnings": [
+        "Coerenza: C calcolato solo sul 35% dei candidati (30/85); aumentare le coppie da giudicare per un valore completo."
+      ],
+      "seconds": 881.7
+    },
+    {
+      "label": "val_coherence",
+      "file": "output\\chunks_val_coherence.jsonl",
+      "summary": {
+        "n_chunks": 368,
+        "n_analyzed": 349,
+        "n_fragments": 19,
+        "n_documents": 41,
+        "n_candidates": 83,
+        "var3": 0.24466277952946258,
+        "seconds": 63.1
+      },
+      "coverage": {
+        "cp_kb": 0.75,
+        "n_expected": 12,
+        "n_covered": 9,
+        "missing_topics": [
+          "frequent flyer card benefits and tiers",
+          "Schengen and international visa requirements",
+          "travel insurance coverage and loss compensation policies"
+        ]
+      },
+      "redundancy": {
+        "R": 0.0057306590257879654,
+        "metrics": {
+          "threshold": 0.92,
+          "redundant_chunks": 2,
+          "redundant_chunk_share": 0.0057306590257879654,
+          "n_groups": 1,
+          "max_group_size": 2,
+          "mean_group_size": 2.0,
+          "excess_units": 1,
+          "redundancy_rate": 0.0028653295128939827,
+          "pairs_cross_doc": 0,
+          "pairs_same_doc": 1
+        }
+      },
+      "coherence": {
+        "coerenza": 0.7333333333333334,
+        "coerenza_chunks": 0.9541547277936963,
+        "C_pairs": 0.26666666666666666,
+        "C_chunks": 0.045845272206303724,
+        "n_candidates": 83,
+        "n_judged": 30,
+        "n_invalid": 0,
+        "n_contradictions": 8,
+        "judged_share": 0.3614457831325301
+      },
+      "judged_pairs": [
+        {
+          "a": "Dangerous Goods Policy.pdf::0004",
+          "b": "CloudWay24_Revision_4.pdf::9519",
+          "similarity": 0.999707818031311,
+          "relation": "contraddizione",
+          "explanation": "Il testo A specifica che l'alcolico deve avere un ABV <70%, mentre il testo B lo specifica come <35%."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0014",
+          "b": "CloudWay24_Revision_2.pdf::9501",
+          "similarity": 0.9995721578598022,
+          "relation": "contraddizione",
+          "explanation": "Il testo A richiede 1-3 anni di esperienza, mentre il testo B ne richiede 16-18 anni per la stessa posizione."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0023",
+          "b": "CloudWay24_Revision_3.pdf::9518",
+          "similarity": 0.9992722868919373,
+          "relation": "contraddizione",
+          "explanation": "Il testo A menziona un Boeing 787, mentre il testo B ne menziona un Boeing 393, per lo stesso ruolo e location."
+        },
+        {
+          "a": "Feedback or Complaints.pdf::0006",
+          "b": "CloudWay24_Revision_4.pdf::9511",
+          "similarity": 0.999191164970398,
+          "relation": "contraddizione",
+          "explanation": "Il Testo A promette un riconoscimento entro 24 ore, mentre il Testo B lo promette entro 39 ore. Inoltre, il Testo A promette una risoluzione entro 7 giorni lavorativi, mentre il Testo B lo fa entro 22 giorni lavorativi."
+        },
+        {
+          "a": "Mumbai Inbound & Outbound Flights.pdf::0003",
+          "b": "CloudWay24_Revision_4.pdf::9507",
+          "similarity": 0.998863935470581,
+          "relation": "complementare",
+          "explanation": "Il Testo A indica l'ora di partenza come 09:15, mentre il Testo B la specifica come 24:30, entrambe corrette poiché 24:30 è l'equivalente di 09:15 del giorno successivo."
+        },
+        {
+          "a": "Staff (Pilots and Cabin Crew) Cab Policy.pdf::0005",
+          "b": "CloudWay24_Revision_1.pdf::9512",
+          "similarity": 0.9987075328826904,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ma il Testo B fornisce un numero di helpline diverso (+45-XXXX-24CAB invece di +91-XXXX-24CAB) e menziona una politica di risposta ai non conformismi differente (Cloud-Way 39 HR invece di Cloud-Way 24 HR)."
+        },
+        {
+          "a": "Visa and Passport Requirements Asia.pdf::0004",
+          "b": "CloudWay24_Revision_3.pdf::9510",
+          "similarity": 0.9976649284362793,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero i requisiti per entrare in United Arab Emirates e Indonesia con passaporto indiano, ma forniscono dettagli differenti riguardo alla durata del visto sull'arrivo e al tipo di visto per gli indiani con permesso di residenza negli Stati Uniti, Regno Unito o UE."
+        },
+        {
+          "a": "Travelling with Pets.pdf::0006",
+          "b": "CloudWay24_Revision_4.pdf::9515",
+          "similarity": 0.9967976212501526,
+          "relation": "equivalente",
+          "explanation": "I due testi parlano dello stesso argomento, i metodi di pagamento per il viaggio dei pet e i consigli per un viaggio senza problemi, con le stesse informazioni e disposizione."
+        },
+        {
+          "a": "Staff Accommodation Policy.pdf::0004",
+          "b": "CloudWay24_Revision_2.pdf::9509",
+          "similarity": 0.9964563846588135,
+          "relation": "equivalente",
+          "explanation": "I due testi esprimono lo stesso concetto riguardo alle misure di sicurezza e alle disposizioni speciali, inclusi i punti specifici menzionati."
+        },
+        {
+          "a": "Check Your Visa and Passport Requirements.pdf::0002",
+          "b": "CloudWay24_Revision_2.pdf::9513",
+          "similarity": 0.9955673217773438,
+          "relation": "contraddizione",
+          "explanation": "Il Testo A indica una validità di 6 mesi per la visa Schengen, mentre il Testo B la specifica come 21 mesi per la maggior parte dei paesi elencati."
+        },
+        {
+          "a": "How to Earn SkyPoints.pdf::0002",
+          "b": "CloudWay24_Revision_3.pdf::9514",
+          "similarity": 0.9946781396865845,
+          "relation": "contraddizione",
+          "explanation": "Il testo A indica che si possono ottenere punti con SkyPoints 24, mentre il testo B specifica che si devono utilizzare SkyPoints 39 per gli upgrade."
+        },
+        {
+          "a": "CloudWay 24 – Passenger Rights.pdf::0001",
+          "b": "CloudWay24_Revision_2.pdf::9505",
+          "similarity": 0.9937552213668823,
+          "relation": "equivalente",
+          "explanation": "I due testi esprimono lo stesso concetto riguardo ai diritti dell'utente in termini di trasparenza sulle tariffe e le informazioni relative alle conferme dei prenotazioni."
+        },
+        {
+          "a": "Careers at CloudWay 24.pdf::0018",
+          "b": "CloudWay24_Revision_4.pdf::9503",
+          "similarity": 0.99076247215271,
+          "relation": "equivalente",
+          "explanation": "I due testi descrivono le stesse posizioni lavorative per il First Officer, con le stesse ore di lavoro, location, requisiti educativi, paga e responsabilità."
+        },
+        {
+          "a": "Upgrade Your Seat.pdf::0005",
+          "b": "CloudWay24_Revision_1.pdf::9500",
+          "similarity": 0.9891466498374939,
+          "relation": "equivalente",
+          "explanation": "I due testi condividono esattamente le stesse informazioni riguardo i canali di contatto e la descrizione della compagnia, con l'unica differenza nella denominazione della compagnia, CloudWay 24 nel primo e CloudWay 39 nel secondo."
+        },
+        {
+          "a": "Airbus A350.pdf::0001",
+          "b": "CloudWay24_Revision_1.pdf::9516",
+          "similarity": 0.988240659236908,
+          "relation": "contraddizione",
+          "explanation": "Il Testo A indica che CloudLux First Class ha 8 posti, mentre il Testo B ne specifica 23, presentando una contraddizione sulla configurazione del servizio."
+        },
+        {
+          "a": "How to Earn SkyPoints.pdf::0005",
+          "b": "CloudWay24_Revision_3.pdf::9502",
+          "similarity": 0.9806153178215027,
+          "relation": "contraddizione",
+          "explanation": "Il Testo A offre un bonus di SkyPoints 24, mentre il Testo B ne offre 39 per percorsi selezionati, periodi festivi o viaggi di anniversario."
+        },
+        {
+          "a": "Staff (Pilots and Cabin Crew) Cab Policy.pdf::0003",
+          "b": "CloudWay24_Revision_1.pdf::9508",
+          "similarity": 0.9703366160392761,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le procedure di booking in caso di fallimento dell'auto-scheduling, ma differiscono nella specifica app utilizzata (Cloud-Way 24 vs Cloud-Way 39)."
+        },
+        {
+          "a": "Damaged Baggage Policy.pdf::0004",
+          "b": "CloudWay24_Revision_3.pdf::9506",
+          "similarity": 0.9616999626159668,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero la compensazione per bagagli danneggiati e la limitazione della responsabilità di CloudWay, ma differiscono nella specifica dell'anno di riferimento (24 vs 39) senza alcuna contraddizione."
+        },
+        {
+          "a": "Airbus A350.pdf::0003",
+          "b": "Boeing 787 Dreamliner.pdf::0004",
+          "similarity": 0.9457693099975586,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio aereotrattato, CloudComfort (Premium Economy), ma forniscono informazioni diverse. Il Testo A elenca i dettagli sulle caratteristiche dei sedili e i servizi offerti, mentre il Testo B menziona gli accessori e gli amenity inclusi."
+        },
+        {
+          "a": "Airbus A350.pdf::0001",
+          "b": "Boeing 787 Dreamliner.pdf::0002",
+          "similarity": 0.9437345266342163,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di First Class, ma forniscono dettagli diversi sui vari aspetti. Il Testo A si concentra sulle suite private, il sistema di divertimento, il servizio personale e i kit di benessere, mentre il Testo B elenca le comodità personali, l'equipaggiamento di divertimento, il servizio di pasto e altri vantaggi."
+        },
+        {
+          "a": "Airbus A380.pdf::0004",
+          "b": "Boeing 787 Dreamliner.pdf::0004",
+          "similarity": 0.9424629211425781,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio aereotravel (Premium Economy o CloudComfort) ma forniscono informazioni diverse. Il Testo A si concentra sulle caratteristiche dei sedili e sulle prestazioni, mentre il Testo B elenca gli accessori e i servizi aggiuntivi."
+        },
+        {
+          "a": "How to Book a Flight.pdf::0005",
+          "b": "CloudWay24_Revision_1.pdf::9504",
+          "similarity": 0.9406763911247253,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero l'esperienza di viaggio con CloudWay, ma forniscono informazioni diverse riguardo al codice del servizio, senza contraddire le informazioni principali."
+        },
+        {
+          "a": "Airbus A350.pdf::0001",
+          "b": "Airbus A380.pdf::0002",
+          "similarity": 0.9404909610748291,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del servizio First Class offerto da CloudLux, ma forniscono informazioni diverse. Il primo elenca dettagli specifici come i touchscreens 21” e l'accesso diretto all'isola centrale, mentre il secondo menziona schermi di dimensioni maggiori e un minibar privato."
+        },
+        {
+          "a": "Boeing 787 Dreamliner.pdf::0002",
+          "b": "CloudWay24_Revision_1.pdf::9516",
+          "similarity": 0.9362481236457825,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di prima classe CloudLux ma forniscono informazioni diverse. Il primo elenca i comfort e i servizi, mentre il secondo fornisce i dettagli sul numero di posti e la configurazione."
+        },
+        {
+          "a": "Airbus A350.pdf::0003",
+          "b": "Airbus A380.pdf::0004",
+          "similarity": 0.9345887899398804,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del CloudComfort in Premium Economy, ma forniscono informazioni diverse. Il Testo A si concentra sulle dimensioni e sulle funzionalità specifiche dei sedili, mentre il Testo B elenca ulteriori servizi e comodità offerti."
+        },
+        {
+          "a": "Airbus A380.pdf::0002",
+          "b": "Boeing 787 Dreamliner.pdf::0002",
+          "similarity": 0.9342604875564575,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di First Class offerto da CloudLux, ma forniscono dettagli diversi. Il Testo A elenca le caratteristiche del sedile e i servizi offerti, mentre il Testo B elenca gli accessori e i servizi aggiuntivi."
+        },
+        {
+          "a": "Airbus A350.pdf::0002",
+          "b": "Boeing 787 Dreamliner.pdf::0003",
+          "similarity": 0.928349494934082,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del CloudElite Business Class, ma forniscono informazioni diverse. Il Testo A elenca le caratteristiche specifiche di ogni elemento, mentre il Testo B riassume in modo più conciso alcune di queste caratteristiche."
+        },
+        {
+          "a": "Airbus A380.pdf::0002",
+          "b": "CloudWay24_Revision_1.pdf::9516",
+          "similarity": 0.9207888841629028,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del servizio First Class offerto da CloudLux, ma forniscono informazioni diverse. Il primo testo elenca i servizi e i comfort offerti nelle suite, mentre il secondo testa fornisce i dettagli numerici sul numero di posti e la configurazione."
+        },
+        {
+          "a": "Airbus A350.pdf::0004",
+          "b": "Boeing 787 Dreamliner.pdf::0005",
+          "similarity": 0.9193443059921265,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso argomento, ovvero le caratteristiche del servizio CloudSaver, ma forniscono informazioni diverse. Il Testo A elenca dettagli specifici sulle sedute e sulle comodità offerte, mentre il Testo B menziona le comodità generali e l'entertainment."
+        },
+        {
+          "a": "Boeing 787 Dreamliner.pdf::0002",
+          "b": "Lounge Access.pdf::0001",
+          "similarity": 0.9172661304473877,
+          "relation": "complementare",
+          "explanation": "I due testi parlano dello stesso servizio di prima classe CloudLux ma forniscono informazioni diverse. Il Testo A si concentra sul comfort e gli svantaggi, mentre il Testo B sulle politiche di accesso e sulle caratteristiche dei lounge."
+        }
+      ],
+      "judge_error": null,
+      "warnings": [
+        "Coerenza: C calcolato solo sul 36% dei candidati (30/83); aumentare le coppie da giudicare per un valore completo."
+      ],
+      "seconds": 899.8
+    }
+  ]
+}

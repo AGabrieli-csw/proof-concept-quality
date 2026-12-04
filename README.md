@@ -40,7 +40,7 @@ Genera i frammenti di testo (chunk) con diverse strategie, calcola indicatori qu
 ```bash
       python3 -m venv venv
       .\venv\Scripts\Activate.ps1
-      pytho3 -m pip install --upgrade pip
+      python3 -m pip install --upgrade pip
       pip install -r requirements.txt
 ```
 
@@ -62,14 +62,28 @@ Genera i frammenti di testo (chunk) con diverse strategie, calcola indicatori qu
       
 - Aprire ```http://127.0.0.1:5000``` nel browser.
 
+## Fase di validazione
+
+Sono stati confrontati `chunks_semantic.jsonl` con i dataset di validazione per copertura, ridondanza, coerenza (a) e q. della segmentazione (b). Dalla directory principale:
+
+```bash
+python3 compare_validating.py
+python3 compare_segmentation.py
+```
+
+Lo script riutilizza gli argomenti attesi in `attesi.txt` e giudica al massimo N coppie candidate per ciascun file. I risultati vengono salvati in `output/validation_comparison/` e `output/segmentation_comparison/`.
+
 ## Struttura del progetto
 
 ```text
 proof-concept-quality/
 ├── dataset/            # dataset
-├── output/             # chunk e report di analisi
-│   ├── chunks_*jsonl
-│   └── analysis/
+├── output/
+│   ├── chunks_*jsonl         # ground-truth
+│   ├── chunks_val_*jsonl     # file di validazione, uno per metrica
+│   ├── segmentation_comparison
+│   ├── validation_comparison
+│   └── analysis/             # risultati dell'analisi del dataset
 ├── src/
 │   ├── static/               # file statici: CSS, JS e immagini
 │   │   ├── css/
@@ -89,7 +103,11 @@ proof-concept-quality/
 │   └── app.py                # server web Flask, api REST
 ├── chunks.py           # estrazione del testo dai pdf e generazione dei chunk (salva chunks_*.jsonl)
 ├── monitoring.py       # analisi del dataset
+├── generate_degraded.py      # generazione dataset di validazione
+├── compare_validating.py     # script validazione (a)
+├── compare_segmentation.py   # script validazione (b)
 ├── README.md
+├── LICENSE
 └── requirements.txt
 ```
 
